@@ -2420,7 +2420,7 @@
    "semana",
    "sucesso"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -2594,7 +2594,7 @@
    "mantém",
    "tradição"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -4122,7 +4122,7 @@
    "terão",
    "usando"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -4741,7 +4741,7 @@
    "potter",
    "série"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -4910,7 +4910,7 @@
    "receber",
    "witcher"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -5144,7 +5144,7 @@
    "streaming",
    "série"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -6443,7 +6443,7 @@
    "hora",
    "verdadeira"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 10
  },
@@ -9192,7 +9192,7 @@
    "pensassem",
    "personagens"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 11
  },
@@ -9256,7 +9256,7 @@
    "perfeita",
    "visitando"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 11
  }
