@@ -744,7 +744,7 @@ def _pick_next(queue: list[dict], today=None, branded_only: bool = False) -> dic
     today = today or datetime.now(BRT).date()
     todo = pending(queue)
     if branded_only and STREAM == "cenas" and _in_quarantine(today):
-        todo = [q for q in todo if q.get("ig_hook") or q.get("kind") == "proprio"]
+        todo = [q for q in todo if q.get("ig_hook") or q.get("asset_url_cartao") or q.get("kind") == "proprio"]
 
     def days_late(q):
         return (today - datetime.strptime(q["scheduled_for"], "%Y-%m-%d").date()).days
@@ -966,6 +966,9 @@ def _upcoming(queue: list[dict], days: int) -> list[dict]:
     by_id = {q["video_id"]: q for q in queue}
     day, out = datetime.now(BRT).date(), []
     for _ in range(days):
+        if REEL_WEEKDAYS_ONLY and day.weekday() >= 5:
+            day += timedelta(days=1)
+            continue
         it = _pick_next(sim, day)
         if it is not None:
             it["posted"] = True
@@ -1092,10 +1095,17 @@ def publish() -> int:
         item.pop("caption_check", None)
         save_queue(queue)
         return 1
-    logger.info(f"Publicando [{item['category']}] {item['title']}\n{caption}")
-    result = publish_reel_from_url(item["asset_url"], caption)
+    # Teste do Cartão Morsa: o dia da semana decide a versão (seg = pergunta de 3 s)
+    if item.get("kind") == "proprio":
+        fmt, asset = "proprio", item["asset_url"]
+    elif item.get("asset_url_cartao") and (datetime.now(BRT).weekday() in CARTAO_DAYS or not item.get("ig_hook")):
+        fmt, asset = "cartao", item["asset_url_cartao"]
+    else:
+        fmt, asset = ("pergunta" if item.get("ig_hook") else "cru"), item["asset_url"]
+    logger.info(f"Publicando [{item['category']}] ({fmt}) {item['title']}\n{caption}")
+    result = publish_reel_from_url(asset, caption)
 
-    item.update(posted=True, posted_at=datetime.now(BRT).isoformat(), media_id=result["id"])
+    item.update(posted=True, posted_at=datetime.now(BRT).isoformat(), media_id=result["id"], ig_format=fmt)
     save_queue(queue)
     record_post(media_id=result["id"], platform="instagram_reel",
                 news_item={"title": item["title"], "source": item["channel"],
@@ -1105,7 +1115,7 @@ def publish() -> int:
     from publishers import tiktok
     if tiktok.enabled() and TIKTOK_VIDEOS and not item.get("tiktok_id"):
         try:
-            tk = tiktok.post_video(item["asset_url"], caption)
+            tk = tiktok.post_video(asset, caption)
             item.update(tiktok_id=tk["id"], tiktok_status=tk["status"], tiktok_url=tk["url"])
             logger.info(f"TikTok: {tk['status']} {tk['url'] or ''}")
         except Exception as e:
@@ -1114,7 +1124,8 @@ def publish() -> int:
         save_queue(queue)
 
     # Instagram e TikTok já copiaram o vídeo; o arquivo na Release não é mais necessário
-    for name in {f"{item['video_id']}.mp4", os.path.basename(item["asset_url"])}:
+    for name in {f"{item['video_id']}.mp4", os.path.basename(item["asset_url"]),
+                 os.path.basename(item.get("asset_url_cartao") or item["asset_url"])}:
         subprocess.run(["gh", "release", "delete-asset", RELEASE_TAG, name,
                         "--repo", REPO, "--yes"], capture_output=True)
     logger.info(f"Reel publicado: {result['id']} | restam {len(pending(queue))} na fila")
@@ -1313,6 +1324,172 @@ def brand(days: int = 6, limit: int = 6) -> int:
     return done
 
 
+# Cartão Morsa (teste aprovado pelo Tulio em 29/11/2026): o formato dos reels que passaram
+# de 1 milhão em 2025. Cartão com o avatar, o nome e uma frase nossa no alto, a cena oficial
+# logo abaixo, durante o vídeo todo. Sai de terça a sexta; segunda fica com a pergunta de
+# 3 s (`brand`) para comparar. `CARTAO_DAYS=off` desliga. A revisão noturna compara os dois.
+_cartao_env = os.environ.get("CARTAO_DAYS", "1,2,3,4")
+CARTAO_DAYS = set() if _cartao_env == "off" else {int(d) for d in _cartao_env.split(",") if d.strip()}
+CARTAO_TEST = ("2026-12-01", "2026-12-12")
+
+CARTAO_SYSTEM = (
+    "Você escreve a frase do cartão de um reel do perfil brasileiro de cultura pop @morsadigital. "
+    "O cartão imita um post: avatar, nome do perfil e uma frase curta em cima da cena. É a frase "
+    "que faz o fã mandar o vídeo para um amigo.\n"
+    "Moldes que passaram de 1 milhão de visualizações na conta (use um deles ou algo no mesmo tom):\n"
+    "- \"Quando te perguntarem por que o Homem-Aranha do Tom Holland é o mais amigo de todos, mostra esse trailer\"\n"
+    "- \"Concorda? Ou vai defender outro Aranha?\"\n"
+    "- \"Temos algum fã da nova trilogia aqui?\"\n"
+    "- \"Você lembrava dessa cena?\"\n"
+    "- \"Marca aquele amigo que chora toda vez nessa parte\"\n"
+    "Devolva JSON {\"nome\": ..., \"frase\": ...}. \"nome\": o nome próprio da obra ou do personagem "
+    "copiado do título, de 1 a 3 palavras. \"frase\": português do Brasil falado, de 25 a 110 "
+    "caracteres, com o nome dentro, falando com o fã. Sem emoji, hashtag, aspas nem travessão. "
+    "Nada que não esteja no título ou na descrição: não invente cena, fala, ator nem data.")
+
+
+def _cartao_text(item: dict) -> str | None:
+    """Frase do cartão, conferida como `_hook_text`: o nome tem de estar no título e na frase."""
+    from content_generator import _call_anthropic, _call_groq_fallback, has_template_echo
+    from editorial_guard import hard_block
+    from pt_names import PROMPT_RULE, fix_names
+    prompt = (f"Título: {item['title']}\nCanal: {item['channel']}\n"
+              f"Descrição: {(item.get('description') or '')[:500]}")
+    for call in (_call_anthropic, _call_groq_fallback, _call_groq_fallback):
+        try:
+            raw = call(CARTAO_SYSTEM + PROMPT_RULE, prompt, max_tokens=300)
+            out = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
+        except Exception as e:
+            logger.warning(f"Sem frase de cartão para {item['video_id']}: {str(e)[:120]}")
+            continue
+        name = str(out.get("nome", "")).strip()
+        text = fix_names(str(out.get("frase", "")).strip().strip('"“”'))
+        if (3 <= len(name) <= 30 and name.lower() in item["title"].lower() and name.lower() in text.lower()
+                and 25 <= len(text) <= 115 and not re.search(r"[#—–]", text)
+                and not has_template_echo(text) and not hard_block(text)):
+            return text
+    return None
+
+
+def _mont(size: int, weight: str):
+    from PIL import ImageFont
+    font = ImageFont.truetype(str(ROOT / "assets" / "fonts" / "Montserrat.ttf"), size)
+    try:
+        font.set_variation_by_name(weight)
+    except Exception:
+        pass
+    return font
+
+
+def _render_cartao(text: str, vertical: bool, workdir: str) -> tuple[str, tuple[int, int, int, int]]:
+    """
+    Moldura 1080x1920: fundo preto, cabeçalho de post (avatar, nome, selo, @) e a frase, com
+    um buraco transparente onde a cena entra. Devolve (png, (x, y, w, h) do buraco).
+    Horizontal segue o molde dos hits de 2025 (cartão a 420 px do topo, cena na largura toda);
+    Short vertical sobe o cartão e a cena ocupa o resto da tela, inteira, sem corte.
+    """
+    from PIL import Image, ImageDraw
+    from image_generator import _round_logo
+    W, H = 1080, 1920
+    phrase = _mont(42, "SemiBold")
+    rows, row = [], ""
+    for w in text.split():
+        if phrase.getlength(f"{row} {w}".strip()) > W - 96 and row:
+            rows.append(row)
+            row = w
+        else:
+            row = f"{row} {w}".strip()
+    rows.append(row)
+    y0 = 190 if vertical else 420
+    top = y0 + 140 + 56 * len(rows) + 28
+    if vertical:
+        h = H - top - 110
+        w = h * 9 // 16 // 2 * 2
+        box, radius = ((W - w) // 2, top, w, h), 28
+    else:
+        box, radius = (0, top, W, 608), 0
+
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    hole = Image.new("L", (W, H), 255)
+    x, y, w, h = box
+    ImageDraw.Draw(hole).rounded_rectangle((x, y, x + w - 1, y + h - 1), radius, fill=0)
+    img.putalpha(hole)
+    img.alpha_composite(_round_logo(96), (48, y0))
+    d = ImageDraw.Draw(img)
+    name_font = _mont(38, "Bold")
+    d.text((166, y0 + 12), "Morsa Digital", font=name_font, fill="white")
+    nx = 166 + int(name_font.getlength("Morsa Digital")) + 12
+    d.ellipse((nx, y0 + 20, nx + 30, y0 + 50), fill=(0, 149, 246))
+    d.line([(nx + 8, y0 + 35), (nx + 13, y0 + 41), (nx + 23, y0 + 28)], fill="white", width=4)
+    d.text((166, y0 + 58), "@morsadigital", font=_mont(30, "Medium"), fill=(150, 150, 150))
+    for i, r in enumerate(rows):
+        d.text((48, y0 + 140 + 56 * i), r, font=phrase, fill="white")
+    path = os.path.join(workdir, "cartao.png")
+    img.save(path)
+    return path, box
+
+
+def _make_cartao(item: dict, text: str, workdir: str) -> str:
+    """Vídeo do cartão. Fonte limpa (sem a logo da conversão) rebaixada do YouTube; o que tem
+    legenda oficial queimada usa o arquivo preparado, recortando só a faixa da cena."""
+    vertical = item.get("layout") == "vertical"
+    src = os.path.join(workdir, "src.mp4")
+    clean = item.get("lang") != "pt-legenda" and _download(item["video_id"], src)
+    if not clean:
+        subprocess.run(["curl", "-sfL", "-o", src, item.get("asset_url_orig") or item["asset_url"]],
+                       check=True, timeout=300)
+    frame, (x, y, w, h) = _render_cartao(text, vertical, workdir)
+    pre = "" if clean or vertical else "crop=1080:608:0:656,"     # faixa da cena no 9:16 preparado
+    out = os.path.join(workdir, f"{item['video_id']}_cartao.mp4")
+    r = subprocess.run(
+        ["ffmpeg", "-y", "-i", src, "-loop", "1", "-i", frame, "-filter_complex",
+         f"[0:v]{pre}scale={w}:{h}:force_original_aspect_ratio=decrease,"
+         f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:black,pad=1080:1920:{x}:{y}:black,setsar=1[b];"
+         f"[b][1:v]overlay=0:0:shortest=1[v]",
+         "-map", "[v]", "-map", "0:a?", "-t", str(TRIM_SECONDS), "-r", "30",
+         "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
+        capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr[-300:])
+    return out
+
+
+def cartao(days: int = 8, limit: int = 5) -> int:
+    """
+    Prepara o Cartão Morsa dos próximos reels (Mac, de madrugada, depois de `brand`). O item
+    ganha `cartao_text` e `asset_url_cartao`; quem escolhe a versão é `publish`, pelo dia da
+    semana, então a ordem da fila pode mudar sem estragar o teste. Frase errada: trocar
+    `cartao_text` e apagar `asset_url_cartao`, que a próxima rodada refaz.
+    """
+    if not CARTAO_DAYS:
+        return 0
+    queue = load_queue()
+    done = 0
+    for item in _upcoming(queue, days):
+        if item.get("asset_url_cartao") or item.get("kind") == "proprio" or done >= limit:
+            continue
+        text = item.get("cartao_text") or _cartao_text(item)
+        if not text:
+            continue
+        item["cartao_text"] = text
+        try:
+            with tempfile.TemporaryDirectory(prefix="morsa_cartao_") as tmp:
+                url = _upload_asset(_make_cartao(item, text, tmp))
+        except YouTubeBlocked:
+            raise
+        except Exception as e:
+            logger.warning(f"[{STREAM}] cartão falhou em {item['video_id']}: {str(e)[:150]}")
+            save_queue(queue)
+            continue
+        item["asset_url_cartao"] = url
+        done += 1
+        save_queue(queue)
+        logger.info(f"[{STREAM}] cartão {item['video_id']}: {text}")
+        time.sleep(20)
+    return done
+
+
 def rehook(limit: int = 12) -> int:
     """
     Estende o teste A/B do texto na tela aos vídeos JÁ baixados do TikTok (pedido
@@ -1378,6 +1555,8 @@ def main():
         logger.info(f"bastidores novos nos planos: {find_backstage()}")
     elif cmd == "brand":
         logger.info(f"[{STREAM}] pergunta na tela aplicada em {brand()} reels")
+    elif cmd == "cartao":
+        logger.info(f"[{STREAM}] Cartão Morsa preparado em {cartao()} reels")
     elif cmd == "rehook":
         logger.info(f"[tiktok] texto na tela aplicado em {rehook()} vídeos já baixados")
     elif cmd == "premap":

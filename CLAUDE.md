@@ -522,6 +522,18 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   - Mídia kit e contatos: ~/Documents/Morsa Digital/midia-kit/ (rascunhos no Gmail, nunca enviar).
   - Metas de 90 dias: 30 mil seguidores, 60% do alcance de não seguidores, 60 interações
     medianas por post. Revisar em 24/02/2027.
+- **Teste do Cartão Morsa (01 a 12/12/2026, aprovado pelo Tulio em 29/11/2026).** Estudo:
+  https://claude.ai/artifact/2Ljutwv6KBc7T19gnir4Zw (2025: 15,9 mi de views, os hits eram cena
+  oficial + frase nossa num cartão de post, com 24,6 envios por mil de alcance; 2026: mediana 0).
+  Reel das 11h de terça a sexta sai com o cartão (avatar, "Morsa Digital", selo, @ e a frase no
+  alto, a cena inteira embaixo, o vídeo todo); segunda fica com a pergunta de 3 s (`brand`).
+  `reel_queue.py cartao` (Mac, na rotina noturna, depois de `brand`) grava `cartao_text` e
+  `asset_url_cartao`; `publish` escolhe a versão pelo dia (`CARTAO_DAYS`, padrão "1,2,3,4";
+  "off" desliga) e grava `ig_format` no item. Frase: a das 2 primeiras semanas foi escrita
+  pelo Claude e mostrada ao Tulio; depois, `_cartao_text` (Claude Haiku, reserva Groq; o nome
+  da obra tem de estar no título). Trocar frase: editar `cartao_text` e apagar
+  `asset_url_cartao`. A revisão noturna compara views, alcance e envios por mil em
+  `_format_ab`. Decidir em 12/12: ganha quem tiver mais envios por mil de alcance.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---

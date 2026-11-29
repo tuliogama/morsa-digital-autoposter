@@ -55,6 +55,9 @@ set +a
   # quarentena de repost (até 25/12/2026): reel do Instagram só sai com a pergunta na tela
   REEL_STREAM=cenas python3 src/reel_queue.py brand
 
+  # teste do Cartão Morsa (ter a sex; seg fica com a pergunta de 3 s): frase + cartão dos próximos reels
+  REEL_STREAM=cenas python3 src/reel_queue.py cartao
+
   # teste do texto na tela: aplica a pergunta em metade dos vídeos já baixados
   python3 src/reel_queue.py rehook
 

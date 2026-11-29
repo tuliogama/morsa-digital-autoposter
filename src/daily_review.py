@@ -18,7 +18,7 @@ import statistics
 import sys
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -355,6 +355,55 @@ def _trailer_ab(rows: list[dict]) -> list[str]:
         for name, v in groups.items())]
 
 
+def _format_ab(now: datetime) -> list[str]:
+    """
+    Teste do Cartão Morsa (01 a 12/12/2026): reel das 11h com o cartão (ter a sex) contra a
+    pergunta de 3 s (seg, e as da semana de 24/11). Views, alcance e envios por mil de alcance,
+    só reels com +20h. Os 14 dias antes da quarentena (vídeo cru) ficam de referência.
+    """
+    try:
+        queue = json.loads((ROOT / "data" / "reel_queue_cenas.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    token = os.environ["FB_ACCESS_TOKEN"]
+    groups = {"cartao": [], "pergunta": [], "cru (antes de 24/11)": []}
+    for q in queue:
+        if not q.get("media_id") or not q.get("posted_at"):
+            continue
+        ts = datetime.fromisoformat(q["posted_at"])
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=BRT)
+        age_h = (now - ts).total_seconds() / 3600
+        if age_h < MATURE_HOURS or age_h > 40 * 24:
+            continue
+        fmt = q.get("ig_format") or ("pergunta" if q.get("ig_hook") else "cru (antes de 24/11)")
+        if fmt.startswith("cru") and ts.date() < date(2026, 11, 10):
+            continue
+        url = (f"https://graph.facebook.com/v19.0/{q['media_id']}/insights"
+               f"?metric=views,reach,shares&access_token={token}")
+        try:
+            with urllib.request.urlopen(url, timeout=15) as r:
+                m = {d["name"]: d["values"][0]["value"] for d in json.loads(r.read()).get("data", [])}
+        except Exception:
+            continue
+        groups[fmt].append(m)
+    if not any(groups.values()):
+        return []
+    lines = ["", "## Teste do Cartão Morsa (reel das 11h, até 12/12/2026)", "",
+             "| Formato | Reels | Views (mediana) | Alcance (mediana) | Envios por mil de alcance |",
+             "|---|---|---|---|---|"]
+    for name, ms in groups.items():
+        if not ms:
+            lines.append(f"| {name} | 0 | - | - | - |")
+            continue
+        pm = [1000 * m.get("shares", 0) / m["reach"] for m in ms if m.get("reach")]
+        lines.append(f"| {name} | {len(ms)} | {statistics.median(m.get('views', 0) for m in ms):.0f} | "
+                     f"{statistics.median(m.get('reach', 0) for m in ms):.0f} | "
+                     f"{statistics.median(pm) if pm else 0:.1f} |")
+    lines.append("Ganha o formato com mais envios por mil de alcance; com empate, o de mais views.")
+    return lines
+
+
 def _facebook_section(now: datetime) -> list[str]:
     """Página do Facebook (desde 23/10/2026): interações por post e seguidores do dia."""
     token, page = os.environ.get("FB_ACCESS_TOKEN"), os.environ.get("FB_PAGE_ID")
@@ -498,6 +547,7 @@ def write_report(rows: list[dict], weights: dict, brief: dict, now: datetime,
                   "(conferir em Configurações > Status da conta)."]
     lines += _tiktok_section(tiktok or [])
     lines += _trailer_ab(rows)
+    lines += _format_ab(now)
     lines += _stories_section(rows, now)
     lines += _facebook_section(now)
     lines += ["", f"## Orientação para {brief['date']}", "", brief["strategy_note"], ""]

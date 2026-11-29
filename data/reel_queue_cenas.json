@@ -891,7 +891,9 @@
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dITdeaQ1wAA.mp4",
     "hook_override": "Qual fala do Shrek você sabe de cor?",
-    "ig_hook": "Qual fala do Shrek você sabe de cor?"
+    "ig_hook": "Qual fala do Shrek você sabe de cor?",
+    "cartao_text": "Só quem sabe completa: ela é minha Fiona. Marca aquele amigo que vive com essa frase na cabeça.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dITdeaQ1wAA_cartao.mp4"
   },
   {
     "video_id": "THg5Ck4fOjI",
@@ -914,7 +916,9 @@
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/THg5Ck4fOjI.mp4",
     "hook_override": "Você lembra do Casamento Vermelho?",
-    "ig_hook": "Você lembra do Casamento Vermelho?"
+    "ig_hook": "Você lembra do Casamento Vermelho?",
+    "cartao_text": "Quando te perguntarem por que ninguém confia em casamento em Game of Thrones, mostra essa cena",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/THg5Ck4fOjI_cartao.mp4"
   },
   {
     "video_id": "zL_DdeLeYTc",
@@ -940,7 +944,9 @@
     "caption_problems": [
       "detalhe sem base: Dá pra acreditar que o próprio irmão dublou o Naruto?",
       "detalhe sem base: Imagina a pressão de gravar uma cena ao lado dele."
-    ]
+    ],
+    "cartao_text": "Temos algum fã do Naruto aqui? Essa é a história de quem dá a voz dele no Brasil",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/zL_DdeLeYTc_cartao.mp4"
   },
   {
     "video_id": "tF2ZHFxeh4E",
@@ -963,7 +969,9 @@
     "caption_problems": [
       "detalhe sem base: Rimuru devorando dragão",
       "detalhe sem base: Rimuru devorando dragão: você acha que ele tá com fome ou só curtindo?"
-    ]
+    ],
+    "cartao_text": "Rimuru vendo um dragão dando sopa. Temos algum fã de Slime aqui?",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E_cartao.mp4"
   },
   {
     "video_id": "Ql63IfPSMCw",
@@ -982,7 +990,9 @@
     "layout": "vertical",
     "lang": "pt",
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw.mp4",
-    "ig_hook": "The Last Of Us: como esquecer o início?"
+    "ig_hook": "The Last Of Us: como esquecer o início?",
+    "cartao_text": "Quando te perguntarem por que The Last of Us destruiu todo mundo logo no começo, mostra essa cena",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw_cartao.mp4"
   },
   {
     "video_id": "OjtAiXZ4WwQ",
@@ -999,7 +1009,9 @@
     "kind": "cena",
     "plan_order": 44,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Nada diz tanto inocência quanto jurar que não está namorando uma criatura de oito braços em The Boys.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/OjtAiXZ4WwQ_cartao.mp4"
   },
   {
     "video_id": "X2o3YWLeXgc",
@@ -1016,7 +1028,9 @@
     "kind": "cena",
     "plan_order": 45,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Você sabia que mãe e filha dublaram a Toph em Avatar?",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/X2o3YWLeXgc_cartao.mp4"
   },
   {
     "video_id": "KrIR5SM7_I0",
@@ -1033,7 +1047,9 @@
     "kind": "cena",
     "plan_order": 46,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Marca aquele amigo que é o Eddie e o Venom ao mesmo tempo",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/KrIR5SM7_I0_cartao.mp4"
   },
   {
     "video_id": "TG16ToqT1HM",
@@ -1050,7 +1066,9 @@
     "kind": "cena",
     "plan_order": 47,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Marca aquele amigo que já viu Shrek mais vezes do que consegue contar",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM_cartao.mp4"
   },
   {
     "video_id": "FVpUp6uzcKk",
@@ -1067,7 +1085,8 @@
     "kind": "cena",
     "plan_order": 48,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Alguém aqui sentiu pena do Joffrey em Game of Thrones? Pode falar"
   },
   {
     "video_id": "-XwI8PkthCk",
