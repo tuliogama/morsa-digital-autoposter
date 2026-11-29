@@ -540,7 +540,8 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   "cartao,proprio") sai também no TikTok (mesmo com `TIKTOK_VIDEOS` off) e no YouTube Shorts
   (`publishers/youtube.py`, via Zernio, `platformSpecificData` com título = `cartao_text`).
   O de segunda (pergunta de 3 s) fica só no Instagram. YouTube só publica quando o canal do
-  Morsa estiver conectado na Zernio (em 29/11 só havia o TikTok). Risco no YouTube: cena de
+  Morsa estiver conectado na Zernio (conectado pelo Tulio em 29/11/2026, conta morsadigital).
+  Instagram NÃO vai para a Zernio: segue direto pela Graph API (lá seria a 3ª conta, paga). Risco no YouTube: cena de
   estúdio costuma levar reivindicação do Content ID; se vier aviso de direitos autorais
   (strike), desligar com `CROSSPOST_FORMATS=proprio` nos secrets/env do workflow.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
