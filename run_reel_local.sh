@@ -58,6 +58,9 @@ set +a
   # teste do Cartão Morsa (ter a sex; seg fica com a pergunta de 3 s): frase + cartão dos próximos reels
   REEL_STREAM=cenas python3 src/reel_queue.py cartao
 
+  # acervo de 2025 no YouTube Shorts e no TikTok: mantém 14 dias agendados na Zernio
+  python3 src/zernio_retro.py schedule
+
   # teste do texto na tela: aplica a pergunta em metade dos vídeos já baixados
   python3 src/reel_queue.py rehook
 

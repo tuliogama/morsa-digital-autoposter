@@ -544,6 +544,15 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   Instagram NÃO vai para a Zernio: segue direto pela Graph API (lá seria a 3ª conta, paga). Risco no YouTube: cena de
   estúdio costuma levar reivindicação do Content ID; se vier aviso de direitos autorais
   (strike), desligar com `CROSSPOST_FORMATS=proprio` nos secrets/env do workflow.
+- **Acervo de 2025 no YouTube Shorts e no TikTok (29/11/2026, pedido do Tulio: "programa tudo
+  lá, retroativo também, mais de um por dia, bora bombar o YouTube").** `src/zernio_retro.py`:
+  os reels do Morsa de 2025 (formato cartão, 15,9 mi de views), do maior para o menor, em
+  `data/zernio_retro.json`. Fora: linha editorial (`hard_block`) e legenda que venceu
+  (`_DATED_RE`: estreia com data, nos cinemas, ingresso...). A Meta entrega em até 360p; o
+  script amplia para 1080x1920 e sobe na Release `zernio-retro`. Horários: YouTube 12h30 e
+  19h30, TikTok 14h e 20h30 (`SLOTS`); 14 dias agendados à frente, completados na rotina da
+  madrugada. Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
+  `DELETE /posts/{id}` na Zernio (ids no json).
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---

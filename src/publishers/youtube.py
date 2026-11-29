@@ -27,8 +27,8 @@ def enabled() -> bool:
         return False
 
 
-def post_short(video_url: str, caption: str, title: str, wait: bool = True) -> dict:
-    """Publica um Short público. Devolve {"id", "status", "url"}."""
+def post_short(video_url: str, caption: str, title: str, scheduled_for: str = None, wait: bool = True) -> dict:
+    """Publica (ou agenda, `scheduled_for` em ISO 8601 BRT) um Short público. Devolve {"id", "status", "url"}."""
     from publishers.instagram import cap_hashtags
     body = {
         "content": cap_hashtags(caption)[:4900],
@@ -38,11 +38,14 @@ def post_short(video_url: str, caption: str, title: str, wait: bool = True) -> d
             "platformSpecificData": {"title": title[:100], "visibility": "public",
                                      "categoryId": "1", "madeForKids": False},
         }],
-        "publishNow": True,
     }
+    if scheduled_for:
+        body.update(scheduledFor=scheduled_for, timezone="America/Sao_Paulo")
+    else:
+        body["publishNow"] = True
     post = _api("POST", "/posts", body).get("post", {})
     result = {"id": post.get("_id"), "status": post.get("status"), "url": None}
-    if not wait or not result["id"]:
+    if scheduled_for or not wait or not result["id"]:
         return result
     for _ in range(30):                       # até ~5 min
         time.sleep(10)
