@@ -1112,8 +1112,11 @@ def publish() -> int:
                            "url": item["youtube_url"]}, caption=caption)
     # Mesmo vídeo e legenda no TikTok (só se a conta estiver ligada via Zernio).
     # Falha aqui nunca derruba o que já saiu no Instagram.
-    from publishers import tiktok
-    if tiktok.enabled() and TIKTOK_VIDEOS and not item.get("tiktok_id"):
+    # O que é nosso (Cartão Morsa e vídeo próprio) vai também ao TikTok e ao YouTube Shorts,
+    # mesmo com os reposts pausados (pedido do Tulio, 29/11/2026: "quero reativar lá").
+    from publishers import tiktok, youtube
+    ours = fmt in CROSSPOST_FORMATS
+    if tiktok.enabled() and (TIKTOK_VIDEOS or ours) and not item.get("tiktok_id"):
         try:
             tk = tiktok.post_video(asset, caption)
             item.update(tiktok_id=tk["id"], tiktok_status=tk["status"], tiktok_url=tk["url"])
@@ -1121,6 +1124,15 @@ def publish() -> int:
         except Exception as e:
             item["tiktok_status"] = f"erro: {str(e)[:200]}"
             logger.error(f"TikTok falhou: {e}")
+        save_queue(queue)
+    if ours and not item.get("youtube_id") and youtube.enabled():
+        try:
+            yt = youtube.post_short(asset, caption, item.get("cartao_text") or caption.split("\n")[0])
+            item.update(youtube_id=yt["id"], youtube_status=yt["status"], youtube_short_url=yt["url"])
+            logger.info(f"YouTube: {yt['status']} {yt['url'] or ''}")
+        except Exception as e:
+            item["youtube_status"] = f"erro: {str(e)[:200]}"
+            logger.error(f"YouTube falhou: {e}")
         save_queue(queue)
 
     # Instagram e TikTok já copiaram o vídeo; o arquivo na Release não é mais necessário
@@ -1331,6 +1343,7 @@ def brand(days: int = 6, limit: int = 6) -> int:
 _cartao_env = os.environ.get("CARTAO_DAYS", "1,2,3,4")
 CARTAO_DAYS = set() if _cartao_env == "off" else {int(d) for d in _cartao_env.split(",") if d.strip()}
 CARTAO_TEST = ("2026-12-01", "2026-12-12")
+CROSSPOST_FORMATS = set(os.environ.get("CROSSPOST_FORMATS", "cartao,proprio").split(","))
 
 CARTAO_SYSTEM = (
     "Você escreve a frase do cartão de um reel do perfil brasileiro de cultura pop @morsadigital. "

@@ -534,6 +534,15 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   da obra tem de estar no título). Trocar frase: editar `cartao_text` e apagar
   `asset_url_cartao`. A revisão noturna compara views, alcance e envios por mil em
   `_format_ab`. Decidir em 12/12: ganha quem tiver mais envios por mil de alcance.
+  Frases das 2 semanas aprovadas pelo Tulio em 29/11/2026.
+- **TikTok e YouTube religados só com o que é nosso (29/11/2026, pedido do Tulio: "quero
+  reativar lá").** Reel com Cartão Morsa ou vídeo próprio (`CROSSPOST_FORMATS`, padrão
+  "cartao,proprio") sai também no TikTok (mesmo com `TIKTOK_VIDEOS` off) e no YouTube Shorts
+  (`publishers/youtube.py`, via Zernio, `platformSpecificData` com título = `cartao_text`).
+  O de segunda (pergunta de 3 s) fica só no Instagram. YouTube só publica quando o canal do
+  Morsa estiver conectado na Zernio (em 29/11 só havia o TikTok). Risco no YouTube: cena de
+  estúdio costuma levar reivindicação do Content ID; se vier aviso de direitos autorais
+  (strike), desligar com `CROSSPOST_FORMATS=proprio` nos secrets/env do workflow.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---
