@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 29/11/2026 06:31 BRT
+# Fila de reels @morsadigital — 29/11/2026 23:34 BRT
 
 ## cenas — a partir das 11h
 
-88 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
+88 na fila | legendas ok: 8 | a revisar: 3 | dias sem reel no calendário: 0
 
 ### 29/11 — só quem sabe completa: ela é minha... 🗣️🗣️🗣️ #Shrek #Fiona #Burro #Humor #Comédi
 Prime Video Brasil · vertical · pt · legenda: ok
@@ -39,44 +39,50 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 01/12 — FOI O NARUTO QUE DEU A FORÇA QUE ELA PRECISAVA
-Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: Dá pra acreditar que o próprio irmão dublou o Naruto?; detalhe sem base: Imagina a pressão de gravar uma cena ao lado dele.)
+Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: a voz do Naruto veio de uma família; detalhe sem base: gravando ao lado do próprio irmão)
 
 ```
-Dá pra acreditar que o próprio irmão dublou o Naruto?
+Você sabia que a voz do Naruto veio de uma família?
 
-Imagina a pressão de gravar uma cena ao lado dele.
-Parece roteiro de anime, mas é a história real de Úrsula Bezerra.
-Ela conta os desafios por trás das câmeras e a força que o personagem deu pra ela.
+A trajetória da dubladora que deu vida ao personagem e os bastidores de gravar ao lado do próprio irmão mostram a força por trás das câmeras.
 
-Comenta aí se você lembra dessa performance dela.
+Comenta aí: qual foi a primeira dublagem que você levou a sério?
 
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
-#Naruto #UrsulaBezerra #Dublagem #Netflix #MorsaDigital
+#Naruto #Dublagem #UrsulaBezerra #Anime #MorsaDigital
 ```
 
 ### 02/12 — Rimuru devora outro dragão 🐉 I That Time I Got Reincarnated as a Slime 4ª Tempor
-Crunchyroll Brasil · vertical · pt · legenda: revisar (detalhe sem base: Rimuru devorando dragão; detalhe sem base: Rimuru devorando dragão: você acha que ele tá com fome ou só curtindo?)
+Crunchyroll Brasil · vertical · pt · legenda: revisar (detalhe sem base: Rimuru come mais um dragão; detalhe sem base: NHAC)
 
 ```
-Rimuru devorando dragão: você acha que ele tá com fome ou só curtindo?
+Rimuru come mais um dragão e você acha normal?
 
-Essa cena de Rimuru e o dragão é pura satisfação visual.
-Nada como ver o slime agir com aquela tranquilidade absurda.
-O contraste entre a ameaça e a reação dele é inigualável.
-
-Comenta aí se você já tentou imitar essa coragem.
+É tipo o momento em que a fome vence a lógica.
+O NHAC de quem virou slime não tem limites, né?
+Comenta aí qual foi a primeira vez que você viu ele se alimentar.
 
 Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 
-#TenseiShitaraSlimeDattaKen #Rimuru #ThatTimeIGotReincarnatedAsASlime #CrunchyrollBrasil #MorsaDigital
+#ThatTimeIGotReincarnatedAsASlime #RimuruTempest #TenseiShitaraSlimeDattaKen #MorsaDigital
 ```
 
 ### 03/12 — Como esquecer do início de The Last Of Us? 🔥
-HBO Brasil · vertical · pt · legenda: ainda não gerada
+HBO Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+O início de The Last Of Us ainda te dá arrepios ou já virou memória?
+
+Essa cena é o tipo de coisa que grava na cabeça.
+É difícil não sentir o peso do que está por vir.
+Tem uma tensão que te prende na tela na hora.
+
+Comenta aí: qual foi a primeira imagem que veio na sua mente?
+
+Vídeo: HBO Brasil (canal oficial no YouTube)
+
+#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital
 ```
 
 ### 04/12 — Ashley entrevista The Deep | The Boys | Prime Video

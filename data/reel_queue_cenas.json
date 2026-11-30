@@ -939,11 +939,11 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/zL_DdeLeYTc.mp4",
     "hook_override": "Naruto deu a força que ela precisava?",
     "ig_hook": "Naruto deu a força que ela precisava?",
-    "caption": "Dá pra acreditar que o próprio irmão dublou o Naruto?\n\nImagina a pressão de gravar uma cena ao lado dele.\nParece roteiro de anime, mas é a história real de Úrsula Bezerra.\nEla conta os desafios por trás das câmeras e a força que o personagem deu pra ela.\n\nComenta aí se você lembra dessa performance dela.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#Naruto #UrsulaBezerra #Dublagem #Netflix #MorsaDigital",
+    "caption": "Você sabia que a voz do Naruto veio de uma família?\n\nA trajetória da dubladora que deu vida ao personagem e os bastidores de gravar ao lado do próprio irmão mostram a força por trás das câmeras.\n\nComenta aí: qual foi a primeira dublagem que você levou a sério?\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#Naruto #Dublagem #UrsulaBezerra #Anime #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Dá pra acreditar que o próprio irmão dublou o Naruto?",
-      "detalhe sem base: Imagina a pressão de gravar uma cena ao lado dele."
+      "detalhe sem base: a voz do Naruto veio de uma família",
+      "detalhe sem base: gravando ao lado do próprio irmão"
     ],
     "cartao_text": "Temos algum fã do Naruto aqui? Essa é a história de quem dá a voz dele no Brasil",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/zL_DdeLeYTc_cartao.mp4"
@@ -957,21 +957,23 @@
     "description": "Dragão: dando sopa\nRimuru: NHAC 😋\n\nAnime: That Time I Got Reincarnated as a Slime",
     "published": "2026-07-09",
     "youtube_url": "https://www.youtube.com/watch?v=tF2ZHFxeh4E",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E_ig.mp4",
     "added_at": "2026-10-07T03:08:54.738912-03:00",
     "posted": false,
     "kind": "cena",
     "plan_order": 42,
     "layout": "vertical",
     "lang": "pt",
-    "caption": "Rimuru devorando dragão: você acha que ele tá com fome ou só curtindo?\n\nEssa cena de Rimuru e o dragão é pura satisfação visual.\nNada como ver o slime agir com aquela tranquilidade absurda.\nO contraste entre a ameaça e a reação dele é inigualável.\n\nComenta aí se você já tentou imitar essa coragem.\n\nVídeo: Crunchyroll Brasil (canal oficial no YouTube)\n\n#TenseiShitaraSlimeDattaKen #Rimuru #ThatTimeIGotReincarnatedAsASlime #CrunchyrollBrasil #MorsaDigital",
+    "caption": "Rimuru come mais um dragão e você acha normal?\n\nÉ tipo o momento em que a fome vence a lógica.\nO NHAC de quem virou slime não tem limites, né?\nComenta aí qual foi a primeira vez que você viu ele se alimentar.\n\nVídeo: Crunchyroll Brasil (canal oficial no YouTube)\n\n#ThatTimeIGotReincarnatedAsASlime #RimuruTempest #TenseiShitaraSlimeDattaKen #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Rimuru devorando dragão",
-      "detalhe sem base: Rimuru devorando dragão: você acha que ele tá com fome ou só curtindo?"
+      "detalhe sem base: Rimuru come mais um dragão",
+      "detalhe sem base: NHAC"
     ],
     "cartao_text": "Rimuru vendo um dragão dando sopa. Temos algum fã de Slime aqui?",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E_cartao.mp4",
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E.mp4",
+    "ig_hook": "Rimuru come mais um dragão e você acha normal?"
   },
   {
     "video_id": "Ql63IfPSMCw",
@@ -992,7 +994,10 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw.mp4",
     "ig_hook": "The Last Of Us: como esquecer o início?",
     "cartao_text": "Quando te perguntarem por que The Last of Us destruiu todo mundo logo no começo, mostra essa cena",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw_cartao.mp4",
+    "caption": "O início de The Last Of Us ainda te dá arrepios ou já virou memória?\n\nEssa cena é o tipo de coisa que grava na cabeça.\nÉ difícil não sentir o peso do que está por vir.\nTem uma tensão que te prende na tela na hora.\n\nComenta aí: qual foi a primeira imagem que veio na sua mente?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": []
   },
   {
     "video_id": "OjtAiXZ4WwQ",
