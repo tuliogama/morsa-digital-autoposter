@@ -8,17 +8,17 @@
       "adjust": 0
     },
     "dc": {
-      "n": 11,
-      "median": 8,
+      "n": 10,
+      "median": 8.0,
       "adjust": 0
     },
     "gta": {
-      "n": 30,
-      "median": 13.0,
-      "adjust": 0
+      "n": 29,
+      "median": 14,
+      "adjust": -1
     },
     "marvel": {
-      "n": 12,
+      "n": 14,
       "median": 21.0,
       "adjust": -1
     },
@@ -39,9 +39,9 @@
     },
     "starwars": {
       "n": 2,
-      "median": 7.5,
+      "median": 8.0,
       "adjust": 0
     }
   },
-  "generated_at": "2026-11-29T05:21:43.349320-03:00"
+  "generated_at": "2026-11-30T06:30:56.827443-03:00"
 }
