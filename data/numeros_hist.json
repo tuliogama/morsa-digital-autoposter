@@ -1,0 +1,286 @@
+[
+ {
+  "quando": "2026-11-30T08:15-03:00",
+  "seguidores": {
+   "tiktok": 121,
+   "youtube": 1000,
+   "instagram": 25825
+  },
+  "posts": {
+   "youtube": [
+    {
+     "id": "6b0c301482dd224546974cf9",
+     "quando": "2026-11-29T22:30:39.000Z",
+     "titulo": "Antes do streaming, descubra os extras épicos do DVD de Shrek 2",
+     "views": 1148,
+     "curtidas": 61,
+     "comentarios": 1,
+     "envios": 0,
+     "acervo": true
+    },
+    {
+     "id": "6b0c300271544bbd726650b9",
+     "quando": "2026-11-29T15:30:23.000Z",
+     "titulo": "Temos algum fã da nova trilogia aqui? Star Wars divide opiniões",
+     "views": 1358,
+     "curtidas": 52,
+     "comentarios": 1,
+     "envios": 0,
+     "acervo": true
+    }
+   ],
+   "tiktok": [
+    {
+     "id": "6b0c301cde0d3c634d72567a",
+     "quando": "2026-11-29T23:30:58.000Z",
+     "titulo": "Antes do streaming dominar tudo, os DVDs vinham cheios de extras incrí",
+     "views": 3369,
+     "curtidas": 407,
+     "comentarios": 6,
+     "envios": 52,
+     "acervo": true
+    },
+    {
+     "id": "6b0c78d1136cdadfc461f6f0",
+     "quando": "2026-11-29T19:11:18.000Z",
+     "titulo": "Yuji Itadori voltou a ser um desastre no estúdio da MAPPA. Adam McArth",
+     "views": 224,
+     "curtidas": 3,
+     "comentarios": 1,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b0c30188898b70e9138f59f",
+     "quando": "2026-11-29T17:02:07.000Z",
+     "titulo": "Temos algum fã da nova trilogia aqui? A última trilogia de Star Wars d",
+     "views": 577,
+     "curtidas": 34,
+     "comentarios": 4,
+     "envios": 0,
+     "acervo": true
+    },
+    {
+     "id": "6b0c153504cfb8db6745c47b",
+     "quando": "2026-11-29T12:06:15.000Z",
+     "titulo": "Channing Tatum admitiu que se sente velho demais para ser o Gambit no ",
+     "views": 386,
+     "curtidas": 4,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b0b6b704765bb09ffefdd84",
+     "quando": "2026-11-29T00:01:54.000Z",
+     "titulo": "Sebastian Stan defende Thunderbolts* dizendo que o filme \"se sentiu co",
+     "views": 371,
+     "curtidas": 27,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b0b20bd2bebacc7c05440d2",
+     "quando": "2026-11-28T18:43:12.000Z",
+     "titulo": "Dragon Ball Super voltou a zoar com os fãs sobre o Frieza Negro. A con",
+     "views": 296,
+     "curtidas": 6,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b09d581b9b221a61e547cd1",
+     "quando": "2026-11-27T19:09:56.000Z",
+     "titulo": "Chegou a resposta definitiva: não, você não vai comprar imóveis em GTA",
+     "views": 381,
+     "curtidas": 2,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b09a0e2a51e7793b4b194d4",
+     "quando": "2026-11-27T15:25:25.000Z",
+     "titulo": "Robert Downey Jr. finalmente revelou o nome do filho de Doutor Destino",
+     "views": 390,
+     "curtidas": 4,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b08833b086bd3ed908bdcb4",
+     "quando": "2026-11-26T19:06:37.000Z",
+     "titulo": "SPIDER-MAN: BRAND NEW DAY volta aos cinemas com uma cena de Vingadores",
+     "views": 358,
+     "curtidas": 8,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b083c57da6a939ef7a91175",
+     "quando": "2026-11-26T14:04:11.000Z",
+     "titulo": "Sauron olhou para a câmera no final da terceira temporada e o sorriso ",
+     "views": 398,
+     "curtidas": 14,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b0737436c734d60aab6a38a",
+     "quando": "2026-11-25T19:30:14.000Z",
+     "titulo": "A mecânica de fones de ouvido de GTA 6 quase fez sua estreia décadas a",
+     "views": 370,
+     "curtidas": 4,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b06cf5bc49debdf1ab0c9a6",
+     "quando": "2026-11-25T12:07:00.000Z",
+     "titulo": "O Batmobile de Michael Keaton trocou de dono por 4,39 milhões de dólar",
+     "views": 385,
+     "curtidas": 1,
+     "comentarios": 0,
+     "envios": 1,
+     "acervo": false
+    },
+    {
+     "id": "6b0586984e44811a7e1eb2a5",
+     "quando": "2026-11-24T12:44:10.000Z",
+     "titulo": "GTA 6 Online ainda não existe oficialmente, e a Rockstar não confirmou",
+     "views": 396,
+     "curtidas": 1,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b04d96d5d0c7b0137d84698",
+     "quando": "2026-11-24T00:25:20.000Z",
+     "titulo": "Hailee Steinfeld acabou de confirmar que Kate Bishop vai entrar em Ave",
+     "views": 528,
+     "curtidas": 29,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b048df93c26731414700f68",
+     "quando": "2026-11-23T19:03:24.000Z",
+     "titulo": "Avengers: Doomsday confirma o time de X-Men que vai brigar contra o Do",
+     "views": 427,
+     "curtidas": 14,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    },
+    {
+     "id": "6b042d47d3619246d4c5a296",
+     "quando": "2026-11-23T12:10:51.000Z",
+     "titulo": "GTA 6 já tem aquela vibe de San Andreas com vizinhos que viram missões",
+     "views": 1167,
+     "curtidas": 3,
+     "comentarios": 0,
+     "envios": 0,
+     "acervo": false
+    }
+   ],
+   "instagram": [
+    {
+     "id": "17923393050245952",
+     "quando": "2026-11-27T17:06:15Z",
+     "titulo": "Qual teorista já viu o Batman Cruzado Encapuzado?",
+     "views": 90,
+     "alcance": 55,
+     "envios": 0
+    },
+    {
+     "id": "18136510030753611",
+     "quando": "2026-11-27T15:24:45Z",
+     "titulo": "Qual teorista já viu o Batman Cruzado Encapuzado?",
+     "views": 100,
+     "alcance": 64,
+     "envios": 0
+    },
+    {
+     "id": "18074461406786039",
+     "quando": "2026-11-26T14:02:49Z",
+     "titulo": "Joffrey apanhando nos dois universos: qual versão te impressiona mais?",
+     "views": 305,
+     "alcance": 196,
+     "envios": 1
+    },
+    {
+     "id": "18088661327539000",
+     "quando": "2026-11-25T14:46:50Z",
+     "titulo": "Caramelo nos bastidores: qual cena te fez sorrir?",
+     "views": 119,
+     "alcance": 84,
+     "envios": 0
+    },
+    {
+     "id": "18501021565105534",
+     "quando": "2026-11-24T19:25:38Z",
+     "titulo": "Duna: Parte Três fecha a trilogia de Denis Villeneuve, e o trailer fin",
+     "views": 83,
+     "alcance": 49,
+     "envios": 7
+    },
+    {
+     "id": "17885237361652203",
+     "quando": "2026-11-24T18:59:05Z",
+     "titulo": "Steve Rogers e Peggy Carter estão de volta, e o novo trailer de Vingad",
+     "views": 71,
+     "alcance": 45,
+     "envios": 0
+    },
+    {
+     "id": "18173977111485731",
+     "quando": "2026-11-24T18:44:44Z",
+     "titulo": "O elenco de Vingadores: Doutor Destino atravessou o salão do trono, e ",
+     "views": 69,
+     "alcance": 45,
+     "envios": 0
+    },
+    {
+     "id": "18106421231565993",
+     "quando": "2026-11-24T16:23:37Z",
+     "titulo": "Aulas com Rochelle: você lembra como era?",
+     "views": 64,
+     "alcance": 43,
+     "envios": 0
+    },
+    {
+     "id": "17941490157122164",
+     "quando": "2026-11-24T14:07:12Z",
+     "titulo": "Quem foi o dono da bola mais bonita até agora na Blue Lock?",
+     "views": 83,
+     "alcance": 41,
+     "envios": 0
+    },
+    {
+     "id": "18131845420836498",
+     "quando": "2026-11-23T17:10:30Z",
+     "titulo": "Oda no set de One Piece: A Série te pegou de surpresa?",
+     "views": 165,
+     "alcance": 109,
+     "envios": 0
+    },
+    {
+     "id": "18128535254286626",
+     "quando": "2026-11-23T14:13:24Z",
+     "titulo": "Você curtiu essa transformação do Jacob Bertrand?",
+     "views": 186,
+     "alcance": 110,
+     "envios": 0
+    }
+   ]
+  }
+ }
+]
