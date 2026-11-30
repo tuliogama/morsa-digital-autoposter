@@ -117,10 +117,16 @@ def boletim(snap: dict, antes: dict | None) -> str:
         for pl in SLOTS:
             agendados = sorted(i[pl]["when"] for i in itens if i.get(pl) and i[pl]["when"] >= hoje)
             resta = sum(1 for i in itens if not i.get("skip") and not i.get(pl))
-            fim = (datetime.fromisoformat(agendados[-1]) if agendados else datetime.now(BRT).replace(tzinfo=None)) \
-                + timedelta(days=resta / len(SLOTS[pl]))
-            aviso = " · ACABANDO" if (fim - datetime.now(BRT).replace(tzinfo=None)).days < 10 else ""
-            out.append(f"Acervo {pl}: {len(agendados)} agendados, {resta} na fila, dura até {fim:%d/%m}{aviso}")
+            # último dia com todos os horários cheios, contando de hoje (avulso de data especial não conta)
+            por_dia = {}
+            for w in agendados:
+                por_dia[w[:10]] = por_dia.get(w[:10], 0) + 1
+            dia = datetime.now(BRT).date() + timedelta(days=1)
+            while por_dia.get(str(dia), 0) >= len(SLOTS[pl]):
+                dia += timedelta(days=1)
+            fim = dia - timedelta(days=1) + timedelta(days=resta / len(SLOTS[pl]))
+            aviso = " · ACABANDO" if (fim - datetime.now(BRT).date()).days < 10 else ""
+            out.append(f"Acervo {pl}: {len(agendados)} agendados, {resta} na fila, dias cheios até {fim:%d/%m}{aviso}")
     return "\n".join(out)
 
 

@@ -555,7 +555,12 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   07/12 pela tarefa agendada `revisar-volume-morsa` (regras: 3º horário <50% dos outros ou
   fadiga >50% volta para 2; nunca sobe para 4 sem o Tulio). 14 dias agendados à frente,
   completados na rotina da madrugada. Boletim de números às 9h e 21h: `src/numeros.py`
-  (tarefa `numeros-morsa`), com quantos dias o acervo ainda dura. Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
+  (tarefa `numeros-morsa`), com quantos dias o acervo ainda dura. Revisão à mão em 30/11:
+  muitas legendas de 2025 são hype de lançamento que já passou ("tá chegando", "primeiro
+  trailer", Oscar, "acabou de ser confirmado") ou têm nome apagado; cancelados ou corrigidos
+  via `PUT /posts/{id}` (a Zernio não aceita PATCH). Títulos do modelo erraram fato (Alan
+  Cumming "como Doutor Destino"): conferir título a título antes de agendar lote novo. Sobrou
+  acervo só até 14/12, mais La La Land no Natal (24/12). Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
   `DELETE /posts/{id}` na Zernio (ids no json).
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 

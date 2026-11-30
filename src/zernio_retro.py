@@ -40,12 +40,18 @@ SLOTS = {"youtube": ["12:30", "16:30", "19:30"], "tiktok": ["14:00", "17:30", "2
 
 logger = logging.getLogger(__name__)
 
-# Legenda de 2025 que fala de data ("estreia amanhã", "já nos cinemas") ficou velha
+# Legenda de 2025 que fala de data ("estreia amanhã", "já nos cinemas") ficou velha. 30/11/2026:
+# entrou o hype de lançamento ("tá chegando", "primeiro trailer", "chegará"), que escapava
 _MES = r"(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
 _DATED_RE = re.compile(r"(?<!até )(?<!de )\bhoje\b(?! em dia)|\bamanh[ãa]\b|\bontem\b|\bnesta (semana|sexta|quinta)|"
                        r"\bsemana que vem\b|\bestreia (hoje|amanh|nest|dia|em \d|no dia|na pr[óo]xima|semana)|"
                        r"\bestreou (hoje|ontem|nest)|\bnos cinemas\b|\bem cartaz\b|\bjá disponível\b|"
                        r"\bchega (aos|às) (cinemas|telas)|\bingressos?\b|\bpré-venda\b|"
+                       r"\bt[áa] chegando|\bvem a[íi]\b|\bretorna\w* (às|aos) (telonas|cinemas)|"
+                       r"\bj[áa] t[áa] dispon[íi]vel|\bser[áa] lan[çc]ad|\bchegar[áa]\b|\bvai estrear|"
+                       r"\bganhou (mais um|um novo|novo|seu primeiro) trailer|\bprimeiro trailer|\bteaser\b|"
+                       r"\bconseguir[áa]\b|\bnovo epis[óo]dio|\bacabou de ser (confirmad|anunciad|lan[çc]ad)|"
+                       r"\bfeliz ano novo\b|\bsem data pra estreia|"
                        r"(estreia|chega|lança\w*|disponível|volta)[^.!?]{0,50}\b\d{1,2} de " + _MES,
                        re.IGNORECASE)
 
