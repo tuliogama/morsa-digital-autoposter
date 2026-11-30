@@ -31,8 +31,12 @@ REPO = "tuliogama/morsa-digital-autoposter"
 RELEASE_TAG = "zernio-retro"
 BRT = timezone(timedelta(hours=-3))
 DAYS_AHEAD = int(os.environ.get("RETRO_DAYS_AHEAD", "14"))
-# Fora do reel das 11h (Instagram) e do horário em que o cartão do dia chega ao YouTube/TikTok
-SLOTS = {"youtube": ["12:30", "19:30"], "tiktok": ["14:00", "20:30"]}
+# Fora do reel das 11h (Instagram) e do horário em que o cartão do dia chega ao YouTube/TikTok.
+# 30/11/2026: de 2 para 3 por dia nas duas redes. No 1º dia o acervo fez 1.358 e 1.148 views
+# no YouTube e mediana de 1.973 no TikTok, contra 386 das fotos. No TikTok o 3º vídeo entra
+# no lugar de 2 fotos do acervo (tiktok_photos.py), porque em out/2026 volume alto derrubou a
+# mediana por post. Revisão marcada para 07/12 (tarefa "revisar-volume-morsa").
+SLOTS = {"youtube": ["12:30", "16:30", "19:30"], "tiktok": ["14:00", "17:30", "20:30"]}
 
 logger = logging.getLogger(__name__)
 

@@ -39,7 +39,9 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "tuliogama/morsa-digital-autoposter")
 RELEASE_TAG = "tiktok-fotos"
 # 10 por dia, fora dos minutos dos vídeos (11h, 13h, 13h30, 15h, 16h30, 17h15, 18h,
 # 19h30, 21h, 22h30) e longe das notícias do dia (9h, 16h, 21h)
-PHOTO_SLOTS_BRT = ["12:00", "14:00", "18:30"]
+# 30/11/2026: de 3 para 1 por dia. O acervo em vídeo (zernio_retro.py) passou a ocupar
+# 14h, 17h30 e 20h30 e rende 5x mais que a foto; somar tudo voltaria ao excesso de out/2026.
+PHOTO_SLOTS_BRT = ["12:00"]
 # 22/10/2026: de 10 para 3 por dia (com as 3 notícias do dia, 6 fotos). Com 23 posts por
 # dia a conta não ganhou seguidor (105 → 106 em 8 dias) e a mediana por foto caiu de 64
 # para 18; foto a 30-60 min do post anterior rendeu 58, a menos de 30 min, 35. Os

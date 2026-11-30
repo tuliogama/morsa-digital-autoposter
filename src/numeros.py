@@ -110,6 +110,17 @@ def boletim(snap: dict, antes: dict | None) -> str:
         if outros:
             out.append(f"\nTikTok, mediana de views: acervo em vídeo {statistics.median(p['views'] for p in pl_acervo):.0f} "
                        f"x posts de foto {statistics.median(p['views'] for p in outros):.0f}")
+    if RETRO.exists():
+        from zernio_retro import SLOTS
+        itens = json.loads(RETRO.read_text(encoding="utf-8"))
+        hoje = datetime.now(BRT).strftime("%Y-%m-%d")
+        for pl in SLOTS:
+            agendados = sorted(i[pl]["when"] for i in itens if i.get(pl) and i[pl]["when"] >= hoje)
+            resta = sum(1 for i in itens if not i.get("skip") and not i.get(pl))
+            fim = (datetime.fromisoformat(agendados[-1]) if agendados else datetime.now(BRT).replace(tzinfo=None)) \
+                + timedelta(days=resta / len(SLOTS[pl]))
+            aviso = " · ACABANDO" if (fim - datetime.now(BRT).replace(tzinfo=None)).days < 10 else ""
+            out.append(f"Acervo {pl}: {len(agendados)} agendados, {resta} na fila, dura até {fim:%d/%m}{aviso}")
     return "\n".join(out)
 
 

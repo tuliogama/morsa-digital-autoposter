@@ -549,9 +549,13 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   os reels do Morsa de 2025 (formato cartão, 15,9 mi de views), do maior para o menor, em
   `data/zernio_retro.json`. Fora: linha editorial (`hard_block`) e legenda que venceu
   (`_DATED_RE`: estreia com data, nos cinemas, ingresso...). A Meta entrega em até 360p; o
-  script amplia para 1080x1920 e sobe na Release `zernio-retro`. Horários: YouTube 12h30 e
-  19h30, TikTok 14h e 20h30 (`SLOTS`); 14 dias agendados à frente, completados na rotina da
-  madrugada. Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
+  script amplia para 1080x1920 e sobe na Release `zernio-retro`. Horários (30/11/2026, 3 por
+  dia): YouTube 12h30, 16h30 e 19h30; TikTok 14h, 17h30 e 20h30 (`SLOTS`). No TikTok a foto
+  do acervo caiu para 1 por dia (12h) para não voltar ao excesso de out/2026. Revisão em
+  07/12 pela tarefa agendada `revisar-volume-morsa` (regras: 3º horário <50% dos outros ou
+  fadiga >50% volta para 2; nunca sobe para 4 sem o Tulio). 14 dias agendados à frente,
+  completados na rotina da madrugada. Boletim de números às 9h e 21h: `src/numeros.py`
+  (tarefa `numeros-morsa`), com quantos dias o acervo ainda dura. Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
   `DELETE /posts/{id}` na Zernio (ids no json).
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
