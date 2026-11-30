@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 30/11/2026 01:33 BRT
+# Fila de reels @morsadigital — 30/11/2026 03:33 BRT
 
 ## cenas — a partir das 11h
 
@@ -39,16 +39,15 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 02/12 — FOI O NARUTO QUE DEU A FORÇA QUE ELA PRECISAVA
-Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: Ver como ela gravou cenas ao lado do próprio irmão mostra o quanto esse universo é pessoal.)
+Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: Úrsula Bezerra conta como foi sua trajetória dando voz ao Naruto; detalhe sem base: gravou cenas ao lado do próprio irmão)
 
 ```
-Você lembra da primeira vez que ouviu a voz do Naruto?
+A voz do Naruto te acompanha até hoje?
 
-A trajetória da Úrsula Bezerra na dublagem é daquelas histórias que misturam paixão e desafio.
-Ver como ela gravou cenas ao lado do próprio irmão mostra o quanto esse universo é pessoal.
-É lindo ver como o personagem que a marcou também a fortaleceu.
+A trajetória de Úrsula Bezerra na dublagem é daqueles bastidores que grudam na memória.
+Ver como ela gravou cenas ao lado do próprio irmão e os desafios por trás das câmeras muda a forma como a gente ouve a animação.
 
-Comenta aí o que essa história te fez sentir.
+Comenta aí: quem mais sentiu a energia do Naruto nessa história?
 
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
