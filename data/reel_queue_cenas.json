@@ -881,7 +881,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=dITdeaQ1wAA",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dITdeaQ1wAA_ig.mp4",
     "added_at": "2026-10-07T01:48:19.456359-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 37,
     "layout": "vertical",
@@ -893,7 +893,10 @@
     "hook_override": "Qual fala do Shrek você sabe de cor?",
     "ig_hook": "Qual fala do Shrek você sabe de cor?",
     "cartao_text": "Só quem sabe completa: ela é minha Fiona. Marca aquele amigo que vive com essa frase na cabeça.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dITdeaQ1wAA_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dITdeaQ1wAA_cartao.mp4",
+    "posted_at": "2026-11-30T11:09:52.139883-03:00",
+    "media_id": "18130155682888483",
+    "ig_format": "pergunta"
   },
   {
     "video_id": "THg5Ck4fOjI",
