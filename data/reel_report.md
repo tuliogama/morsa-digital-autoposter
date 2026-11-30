@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 30/11/2026 03:33 BRT
+# Fila de reels @morsadigital — 30/11/2026 05:33 BRT
 
 ## cenas — a partir das 11h
 
@@ -39,19 +39,20 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 02/12 — FOI O NARUTO QUE DEU A FORÇA QUE ELA PRECISAVA
-Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: Úrsula Bezerra conta como foi sua trajetória dando voz ao Naruto; detalhe sem base: gravou cenas ao lado do próprio irmão)
+Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: dubladora que deu voz ao protagonista; detalhe sem base: gravando cenas ao lado do próprio irmão)
 
 ```
-A voz do Naruto te acompanha até hoje?
+Naruto te marcou mais que qualquer outro anime?
 
-A trajetória de Úrsula Bezerra na dublagem é daqueles bastidores que grudam na memória.
-Ver como ela gravou cenas ao lado do próprio irmão e os desafios por trás das câmeras muda a forma como a gente ouve a animação.
+A trajetória da dubladora que deu voz ao protagonista é daquelas que a gente guarda no peito.
+Ver a história real por trás das câmeras e a conexão com a família dela muda a forma como a gente ouve aquelas falas.
+É tipo rever um amigo de infância que virou lenda.
 
-Comenta aí: quem mais sentiu a energia do Naruto nessa história?
+Comenta aí: qual foi a primeira vez que você sentiu uma emoção real assistindo a um anime?
 
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
-#Naruto #UrsulaBezerra #Dublagem #Anime #MorsaDigital
+#Naruto #Animes #Dublagem #UrsulaBezerra #MorsaDigital
 ```
 
 ### 03/12 — Rimuru devora outro dragão 🐉 I That Time I Got Reincarnated as a Slime 4ª Tempor
