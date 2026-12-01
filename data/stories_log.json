@@ -2425,34 +2425,39 @@
   "story_id": "18144953302620842",
   "at": "2026-12-01T08:05:57-03:00",
   "insights": {
-   "reach": 14,
-   "views": 15,
+   "reach": 20,
+   "views": 21,
    "replies": 0,
    "shares": 0,
    "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 12,
-   "tap_exit": 1
+   "tap_exit": 2,
+   "tap_forward": 16
   },
-  "insights_at": "2026-12-01T14:03:46-03:00"
+  "insights_at": "2026-12-01T18:05:58-03:00"
  },
  {
   "media_id": "18057480680813686",
   "story_id": "17956718028302157",
   "at": "2026-12-01T12:05:29-03:00",
   "insights": {
-   "reach": 8,
-   "views": 11,
+   "reach": 15,
+   "views": 18,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "tap_exit": 3,
-   "tap_forward": 6,
+   "tap_exit": 4,
+   "tap_forward": 12,
    "tap_back": 1
   },
-  "insights_at": "2026-12-01T14:03:46-03:00"
+  "insights_at": "2026-12-01T18:05:58-03:00"
+ },
+ {
+  "media_id": "18031439435931792",
+  "story_id": "17919024480553507",
+  "at": "2026-12-01T18:05:42-03:00"
  }
 ]
