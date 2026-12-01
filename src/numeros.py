@@ -110,6 +110,12 @@ def boletim(snap: dict, antes: dict | None) -> str:
         if outros:
             out.append(f"\nTikTok, mediana de views: acervo em vídeo {statistics.median(p['views'] for p in pl_acervo):.0f} "
                        f"x posts de foto {statistics.median(p['views'] for p in outros):.0f}")
+    try:
+        from trial_reels import report as trial_report, _load as trial_load
+        if trial_load():
+            out.append("\n**Reels de teste no Instagram** (só para quem não segue)\n" + trial_report())
+    except Exception as e:
+        out.append(f"\nReels de teste: sem dados ({str(e)[:80]})")
     if RETRO.exists():
         from zernio_retro import SLOTS
         itens = json.loads(RETRO.read_text(encoding="utf-8"))

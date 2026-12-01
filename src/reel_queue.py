@@ -702,11 +702,13 @@ def premap() -> int:
 def _minutes_since_last_reel() -> float:
     token, ig = os.environ["FB_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
     url = (f"https://graph.facebook.com/v19.0/{ig}/media"
-           f"?fields=timestamp,media_type&limit=15&access_token={token}")
+           f"?fields=id,timestamp,media_type&limit=15&access_token={token}")
     with urllib.request.urlopen(url, timeout=15) as r:
         media = json.loads(r.read()).get("data", [])
+    from trial_reels import trial_ids
+    trial = trial_ids()          # reel de teste só vai para não seguidor: não conta no intervalo
     times = [datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-             for m in media if m.get("media_type") == "VIDEO"]
+             for m in media if m.get("media_type") == "VIDEO" and m.get("id") not in trial]
     if not times:
         return 1e9
     return (datetime.now(timezone.utc) - max(times)).total_seconds() / 60

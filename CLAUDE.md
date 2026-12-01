@@ -562,6 +562,16 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   Cumming "como Doutor Destino"): conferir título a título antes de agendar lote novo. Sobrou
   acervo só até 14/12, mais La La Land no Natal (24/12). Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
   `DELETE /posts/{id}` na Zernio (ids no json).
+- **Reels de teste do Instagram (01/12/2026, ok do Tulio: "começa hoje... errar rápido e acertar
+  rápido").** Diagnóstico de 01/12: saem ~11 seguidores/dia constante, entram ~5; em 28 dias só
+  5,3 mil não seguidores viram a conta (90% das views são de seguidor). `src/trial_reels.py`
+  publica o acervo de 2025 (Release `zernio-retro`) como reel de teste (`trial_params`,
+  graduação MANUAL): vai só para não seguidor, não aparece no perfil (`is_shared_to_feed`
+  false). Ordem: o que mais rendeu no TikTok/YouTube na semana, depois views de 2025. 2 por
+  dia (`TRIAL_SLOTS`, 8h e 20h), chamado pelo `tick_local.sh`; estado em
+  `data/trial_reels.json`, que o `_minutes_since_last_reel` usa para não contar teste no
+  intervalo entre reels. Resultado no boletim (`numeros.py`) e em `trial_reels.py report`.
+  Graduar (mandar para os seguidores) só à mão, no app, se o teste for muito bem.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---
