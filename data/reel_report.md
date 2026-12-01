@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 01/12/2026 03:24 BRT
+# Fila de reels @morsadigital — 01/12/2026 06:28 BRT
 
 ## cenas — a partir das 11h
 
@@ -22,16 +22,15 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 02/12 — FOI O NARUTO QUE DEU A FORÇA QUE ELA PRECISAVA
-Netflix Brasil · vertical · pt · legenda: revisar (checagem indisponível (The read operation timed out))
+Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: gravar cenas com o próprio irmão)
 
 ```
-Naruto foi a força que faltava pra você também?
+Naruto foi a força que faltou pra ela?
 
-Quem acompanhou a trajetória da dublagem sabe que por trás da voz do ninja cor-de-laranja existe muito mais que técnica.
-É uma história real de persistência e família, mostrando como o personagem marcou a vida pessoal de quem o interpreta.
-Relembre esse bastidor especial e veja o impacto que essa jornada teve na carreira dela.
+Imagina a pressão de dar voz a um personagem tão icônico e ainda gravar cenas com o próprio irmão.
+A trajetória de Úrsula Bezerra na dublagem mostra o quanto esse anime marcou a carreira dela.
 
-Comenta aí: qual foi o momento em que o Naruto te deu essa mesma força?
+Conte nos comentários: você lembra da voz original do Naruto?
 
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
