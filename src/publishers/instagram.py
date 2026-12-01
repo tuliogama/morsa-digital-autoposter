@@ -77,14 +77,14 @@ def _clean_caption(caption: str) -> str:
     return cap_hashtags(fix_names(caption))
 
 
-def _post(url: str, params: dict) -> dict:
+def _post(url: str, params: dict, timeout: int = 15) -> dict:
     body = urllib.parse.urlencode(params).encode("utf-8")
     req = urllib.request.Request(
         url, data=body, method="POST",
         headers={"Content-Type": "application/x-www-form-urlencoded"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         # sem isto o log só dizia "400 Bad Request"; o motivo vem no corpo
@@ -109,11 +109,32 @@ def _create_container(ig_user_id: str, token: str, caption: str, image_url: str)
 
 
 def _publish_container(ig_user_id: str, token: str, container_id: str) -> str:
-    result = _post(f"{GRAPH_URL}/{ig_user_id}/media_publish", {
-        "creation_id": container_id,
-        "access_token": token,
-    })
-    return result["id"]
+    # 27/11/2026: a resposta do media_publish estourou o tempo, o post tinha saído e o
+    # watchdog publicou de novo (reel do Batman duplicado). Agora, se a chamada falhar,
+    # pergunta ao container se ele já foi publicado antes de dar erro.
+    try:
+        result = _post(f"{GRAPH_URL}/{ig_user_id}/media_publish", {
+            "creation_id": container_id,
+            "access_token": token,
+        }, timeout=90)
+        return result["id"]
+    except Exception as e:
+        for _ in range(6):
+            time.sleep(10)
+            try:
+                with urllib.request.urlopen(f"{GRAPH_URL}/{container_id}?fields=status_code"
+                                            f"&access_token={token}", timeout=20) as r:
+                    status = json.loads(r.read()).get("status_code")
+                if status != "PUBLISHED":
+                    continue
+                with urllib.request.urlopen(f"{GRAPH_URL}/{ig_user_id}/media?fields=id,timestamp&limit=1"
+                                            f"&access_token={token}", timeout=20) as r:
+                    media_id = json.loads(r.read())["data"][0]["id"]
+                logger.warning(f"media_publish falhou ({str(e)[:80]}), mas o post saiu: {media_id}")
+                return media_id
+            except Exception:
+                continue
+        raise
 
 
 def _disable_like_count(media_id: str, token: str) -> bool:

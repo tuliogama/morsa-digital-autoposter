@@ -736,6 +736,11 @@ def is_due() -> tuple[bool, str]:
         return False, f"{tag} falha ao consultar o Instagram ({e})"
     if gap < MIN_GAP_MIN:
         return False, f"{tag} último reel há {gap:.0f} min (mínimo {MIN_GAP_MIN})"
+    # 27/11/2026: a publicação estourou o tempo depois de o reel sair, a fila não marcou e o
+    # watchdog publicou de novo. Reel no Instagram depois do horário deste fluxo = já saiu.
+    slot = now.replace(hour=REEL_SLOT_BRT, minute=0, second=0, microsecond=0)
+    if gap < (now - slot).total_seconds() / 60:
+        return False, f"{tag} já tem reel no Instagram hoje depois das {REEL_SLOT_BRT}h (há {gap:.0f} min)"
     return True, f"{tag} reel devido ({n} na fila)"
 
 
