@@ -115,6 +115,10 @@ def publish() -> dict:
 
 
 def is_due(now: datetime = None) -> bool:
+    # 01/12/2026: o 1º teste ficou 10 h com zero view. Pausado até saber se a conta
+    # está fora das recomendações (Status da conta) ou se o vídeo repetido foi barrado.
+    if (ROOT / "data" / "trial_reels_off").exists():
+        return False
     now = now or datetime.now(BRT)
     today = [t for t in _load() if t["posted_at"][:10] == now.date().isoformat()]
     passed = [s for s in SLOTS if now.strftime("%H:%M") >= s]
