@@ -105,6 +105,17 @@ def boletim(snap: dict, antes: dict | None) -> str:
             tag = " · acervo" if p.get("acervo") else ""
             extra = f", {p['envios']} envios" if p.get("envios") else ""
             out.append(f"- {_n(p['views'])} views{extra} · {_brt(p['quando'])}{tag} · {p['titulo']}")
+    # 01/12/2026: o TikTok derrubou o Ted 2 por direito autoral e a Zernio seguiu dizendo
+    # "published"; o sinal é o post sumir do analytics. Avisa no topo do boletim.
+    if RETRO.exists():
+        vistos = {p["id"] for p in snap["posts"].get("tiktok", [])}
+        limite = (datetime.now(BRT) - timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M")
+        hoje = (datetime.now(BRT) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
+        sumidos = [i.get("title") or i["caption"][:50] for i in json.loads(RETRO.read_text(encoding="utf-8"))
+                   if i.get("tiktok") and hoje <= i["tiktok"]["when"] <= limite and i["tiktok"]["id"] not in vistos]
+        if sumidos:
+            out.insert(1, "**ALERTA TikTok:** sem dados há mais de 6 h (pode ter sido derrubado por direito autoral): "
+                       + "; ".join(sumidos))
     if pl_acervo := [p for p in snap["posts"].get("tiktok", []) if p.get("acervo")]:
         outros = [p for p in snap["posts"]["tiktok"] if not p.get("acervo")]
         if outros:
