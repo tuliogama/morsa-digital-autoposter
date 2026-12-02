@@ -2476,6 +2476,24 @@
  {
   "media_id": "18123505967071307",
   "story_id": "17932827645181921",
-  "at": "2026-12-02T08:55:07-03:00"
+  "at": "2026-12-02T08:55:07-03:00",
+  "insights": {
+   "reach": 14,
+   "views": 15,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "tap_exit": 2,
+   "swipe_forward": 1,
+   "tap_forward": 11
+  },
+  "insights_at": "2026-12-02T19:09:32-03:00"
+ },
+ {
+  "media_id": "17999183646018856",
+  "story_id": "18091184903710436",
+  "at": "2026-12-02T19:08:40-03:00"
  }
 ]
