@@ -1452,21 +1452,33 @@ def _render_cartao(text: str, vertical: bool, workdir: str) -> tuple[str, tuple[
 def _make_cartao(item: dict, text: str, workdir: str) -> str:
     """Vídeo do cartão. Fonte limpa (sem a logo da conversão) rebaixada do YouTube; o que tem
     legenda oficial queimada usa o arquivo preparado, recortando só a faixa da cena."""
-    vertical = item.get("layout") == "vertical"
+    # 02/12/2026: a Meta apontou a retenção do começo; o reel de out-nov tinha ~60% de pulo.
+    # `cartao_crop` recorta a cena de dentro de um Short que é horizontal com barras (ex.:
+    # Crunchyroll) e `cartao_cut` [[ini, fim], ...] em segundos começa no momento forte e tira
+    # pausa morta. Ambos escolhidos olhando o vídeo, item a item.
+    crop, cuts = item.get("cartao_crop"), item.get("cartao_cut")
+    vertical = item.get("layout") == "vertical" and not crop
     src = os.path.join(workdir, "src.mp4")
     clean = item.get("lang") != "pt-legenda" and _download(item["video_id"], src)
     if not clean:
         subprocess.run(["curl", "-sfL", "-o", src, item.get("asset_url_orig") or item["asset_url"]],
                        check=True, timeout=300)
     frame, (x, y, w, h) = _render_cartao(text, vertical, workdir)
-    pre = "" if clean or vertical else "crop=1080:608:0:656,"     # faixa da cena no 9:16 preparado
+    pre = f"crop={crop}," if crop else ("" if clean or vertical else "crop=1080:608:0:656,")
     out = os.path.join(workdir, f"{item['video_id']}_cartao.mp4")
+    vin, ain, cut_graph = "[0:v]", "0:a?", ""
+    if cuts:
+        parts = "".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[a{i}];"
+                        for i, (a, b) in enumerate(cuts))
+        joined = "".join(f"[v{i}][a{i}]" for i in range(len(cuts)))
+        cut_graph = f"{parts}{joined}concat=n={len(cuts)}:v=1:a=1[vc][ac];"
+        vin, ain = "[vc]", "[ac]"
     r = subprocess.run(
         ["ffmpeg", "-y", "-i", src, "-loop", "1", "-i", frame, "-filter_complex",
-         f"[0:v]{pre}scale={w}:{h}:force_original_aspect_ratio=decrease,"
+         f"{cut_graph}{vin}{pre}scale={w}:{h}:force_original_aspect_ratio=decrease,"
          f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:black,pad=1080:1920:{x}:{y}:black,setsar=1[b];"
          f"[b][1:v]overlay=0:0:shortest=1[v]",
-         "-map", "[v]", "-map", "0:a?", "-t", str(TRIM_SECONDS), "-r", "30",
+         "-map", "[v]", "-map", ain, "-t", str(TRIM_SECONDS), "-r", "30",
          "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
         capture_output=True, text=True)
