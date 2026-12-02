@@ -69,13 +69,14 @@ def coletar() -> dict:
         if m.get("media_product_type") != "REELS" or m["timestamp"] < since:
             continue
         try:
-            ins = _get(f"{GRAPH}/{m['id']}/insights?metric=views,reach,shares&access_token={tok}")["data"]
+            ins = _get(f"{GRAPH}/{m['id']}/insights?metric=views,reach,shares,reels_skip_rate,ig_reels_avg_watch_time&access_token={tok}")["data"]
             v = {x["name"]: x["values"][0]["value"] for x in ins}
         except Exception:
             v = {}
         reels.append({"id": m["id"], "quando": m["timestamp"].replace("+0000", "Z"),
                       "titulo": (m.get("caption") or "").split("\n")[0][:70],
-                      "views": v.get("views", 0), "alcance": v.get("reach", 0), "envios": v.get("shares", 0)})
+                      "views": v.get("views", 0), "alcance": v.get("reach", 0), "envios": v.get("shares", 0),
+                      "pulo": v.get("reels_skip_rate"), "assistido": (v.get("ig_reels_avg_watch_time") or 0) / 1000})
     snap["posts"]["instagram"] = reels
     return snap
 
@@ -104,6 +105,10 @@ def boletim(snap: dict, antes: dict | None) -> str:
         for p in posts[:5]:
             tag = " · acervo" if p.get("acervo") else ""
             extra = f", {p['envios']} envios" if p.get("envios") else ""
+            # 02/12/2026: a Meta apontou a retenção do início como o freio do alcance. Hits de
+            # 2025: 30% de pulo e 25 s assistidos; out-nov/2026: ~60% e 8 s.
+            if p.get("pulo") is not None:
+                extra += f", {p['pulo']:.0f}% pularam, {p['assistido']:.1f} s assistidos"
             out.append(f"- {_n(p['views'])} views{extra} · {_brt(p['quando'])}{tag} · {p['titulo']}")
     # 01/12/2026: o TikTok derrubou o Ted 2 por direito autoral e a Zernio seguiu dizendo
     # "published"; o sinal é o post sumir do analytics. Avisa no topo do boletim.
