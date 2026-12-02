@@ -535,6 +535,14 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   `asset_url_cartao`. A revisão noturna compara views, alcance e envios por mil em
   `_format_ab`. Decidir em 12/12: ganha quem tiver mais envios por mil de alcance.
   Frases das 2 semanas aprovadas pelo Tulio em 29/11/2026.
+  **Retenção (02/12/2026):** a Meta encerrou o caso 1158453696595200 dizendo que não há restrição
+  nem sinalização; o freio é o começo do vídeo. Hits de 2025: 30% de pulo e 25 s assistidos;
+  out-nov/2026: ~60% e 8 s (`reels_skip_rate`, `ig_reels_avg_watch_time`, no boletim). Todo
+  cartão passa por revisão do começo antes da fila: `cartao_crop` (Short com barras, ex.
+  Crunchyroll, vira cena em largura cheia) e `cartao_cut` [[ini, fim], ...] começa no momento
+  forte, tira silêncio e o "assista já" do fim. Rimuru (03/12) e TLOU (04/12) refeitos assim,
+  aprovados pelo Tulio. Upload por `gh release upload --clobber` pode dar 404 e deixar o asset
+  travado: conferir o download (tamanho e md5) e, se preciso, apagar o asset e subir de novo.
 - **TikTok e YouTube religados só com o que é nosso (29/11/2026, pedido do Tulio: "quero
   reativar lá").** Reel com Cartão Morsa ou vídeo próprio (`CROSSPOST_FORMATS`, padrão
   "cartao,proprio") sai também no TikTok (mesmo com `TIKTOK_VIDEOS` off) e no YouTube Shorts
