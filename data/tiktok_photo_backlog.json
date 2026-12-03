@@ -1990,7 +1990,7 @@
    "thor",
    "tornar"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
@@ -2007,7 +2007,7 @@
    "vader",
    "vilão"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
@@ -2438,7 +2438,7 @@
    "tempestade",
    "todas"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
