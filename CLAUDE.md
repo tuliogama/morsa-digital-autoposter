@@ -596,6 +596,12 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
     cancelados voltaram para a fila.
   - **Reel das 11h:** reel manual depois das 11h trava o reel automático do dia (regra contra
     duplicado). Por isso o Cartão do Rimuru não saiu em 03/12.
+  - **Checagem e prioridade:** a cada 30 min. O reel que mais bomba no Instagram (views por hora
+    + 100 x envios) sai primeiro.
+  - **Reserva:** `.github/workflows/ccxp-live.yml`, a cada 30 min. Só age se o Mac não roda há
+    mais de 75 min (`mac_batida.txt`).
+  - **Registro compartilhado:** fica como asset `ccxp_live.json` da Release, unido nos dois lados
+    (`_juntar`). Não usa o git, para não conflitar com a fila.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---
