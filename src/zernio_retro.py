@@ -37,6 +37,9 @@ DAYS_AHEAD = int(os.environ.get("RETRO_DAYS_AHEAD", "14"))
 # no lugar de 2 fotos do acervo (tiktok_photos.py), porque em out/2026 volume alto derrubou a
 # mediana por post. Revisão marcada para 07/12 (tarefa "revisar-volume-morsa").
 SLOTS = {"youtube": ["12:30", "16:30", "19:30"], "tiktok": ["14:00", "17:30", "20:30"]}
+# 04/12/2026: acervo pausado durante a CCXP26 para a cobertura ao vivo (ccxp_live.py) caber
+# no limite de ~15 vídeos/24h do TikTok.
+PAUSA = ("2026-12-04", "2026-12-06")
 
 logger = logging.getLogger(__name__)
 
@@ -161,6 +164,8 @@ def schedule(days: int = DAYS_AHEAD) -> dict:
     live = {"youtube": youtube.enabled(), "tiktok": tiktok.enabled()}
     for offset in range(days + 1):
         day = (now + timedelta(days=offset)).date()
+        if PAUSA[0] <= str(day) <= PAUSA[1]:
+            continue
         for pl, slots in SLOTS.items():
             if not live[pl]:
                 continue

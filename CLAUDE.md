@@ -580,6 +580,22 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   `data/trial_reels.json`, que o `_minutes_since_last_reel` usa para não contar teste no
   intervalo entre reels. Resultado no boletim (`numeros.py`) e em `trial_reels.py report`.
   Graduar (mandar para os seguidores) só à mão, no app, se o teste for muito bem.
+- **CCXP26 ao vivo no TikTok e no YouTube (04/12/2026, pedido do Tulio: "a cada 1h30, verificar
+  no meu Instagram o que foi postado... bem same time").** `src/ccxp_live.py`, via launchd
+  `com.morsa.ccxplive` (`run_ccxp_live.sh`, a cada 90 min, se desliga sozinho em 07/12 6h; um
+  `caffeinate` mantém o Mac acordado até lá).
+  - **O que reposta:** os reels e stories em vídeo que o Tulio posta pelo app. Ficam de fora o reel
+    da automação (o Cartão já cruza sozinho), o story igual a um reel (mesma duração) e o vídeo
+    com música do Instagram (a Meta não libera o arquivo).
+  - **Como sobe:** pela Release `ccxp26-ao-vivo`, com 12 min entre um envio e outro.
+  - **Teto em 24 h corridas:** TikTok 13 (o limite da API é ~15/24h) e YouTube 15. No TikTok, story
+    só entra se saiu no Instagram há menos de 3 h. Vídeo com mais de 179 s vai só para o TikTok.
+  - **Falhas:** envio que falhou volta na rodada seguinte.
+  - **Estado:** `data/ccxp_live.json`. Ver com `python3 src/ccxp_live.py status`.
+  - **Acervo pausado:** o de 2025 fica parado de 04 a 06/12 (`zernio_retro.PAUSA`); os 18 envios
+    cancelados voltaram para a fila.
+  - **Reel das 11h:** reel manual depois das 11h trava o reel automático do dia (regra contra
+    duplicado). Por isso o Cartão do Rimuru não saiu em 03/12.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---

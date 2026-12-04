@@ -1,0 +1,257 @@
+"""
+Cobertura da CCXP26 ao vivo: o que o Tulio posta no Instagram pelo app (reels e stories em
+vídeo) vai também para o TikTok e o YouTube Shorts do Morsa, via Zernio (pedido de
+04/12/2026: "a cada 1h30, verificar no meu Instagram o que foi postado... bem same time").
+
+Roda pelo launchd `com.morsa.ccxplive` a cada 90 min até domingo 06/12. Cada vídeo sai uma
+vez só (estado em data/ccxp_live.json). Não entram: reel publicado pela automação (o Cartão
+já cruza sozinho), story que é o mesmo vídeo de um reel (mesma duração), vídeo sem arquivo
+liberado pela Meta (música do Instagram) e foto. Os envios saem espaçados para não despejar
+tudo de uma vez, com teto diário por rede.
+
+  python3 src/ccxp_live.py           # verifica e reposta
+  python3 src/ccxp_live.py --dry     # só mostra o que faria
+  python3 src/ccxp_live.py status
+"""
+import json
+import logging
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+
+ROOT = Path(__file__).parent.parent
+STATE = ROOT / "data" / "ccxp_live.json"
+REPO = "tuliogama/morsa-digital-autoposter"
+RELEASE_TAG = "ccxp26-ao-vivo"
+BRT = timezone(timedelta(hours=-3))
+GRAPH = "https://graph.facebook.com/v22.0"
+DESDE = "2026-12-03T00:00:00-03:00"
+ATE = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
+# por rede, em 24 h corridas. O TikTok aceita ~15 vídeos/24h pela API e o Cartão das 11h também
+# vai para lá; o acervo de 2025 fica pausado de 04 a 06/12 (zernio_retro.PAUSA).
+TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "13")), "youtube": int(os.environ.get("CCXP_TETO_YT", "15"))}
+INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
+HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
+DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+
+logger = logging.getLogger("ccxp_live")
+
+
+def _load() -> dict:
+    return json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+
+
+def _save(st: dict):
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def _get(url: str) -> dict:
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        return {"error": e.read().decode()[:200]}
+
+
+def _quando(ts: str) -> datetime:
+    return datetime.fromisoformat(ts.replace("+0000", "+00:00")).astimezone(BRT)
+
+
+def _automaticos() -> set:
+    log = ROOT / "logs" / "posts_log.json"
+    try:
+        return {e.get("media_id") for e in json.loads(log.read_text(encoding="utf-8"))}
+    except Exception:
+        return set()
+
+
+def _legenda(texto: str, story: bool, quando: datetime) -> tuple[str, str]:
+    """(legenda, título do Short). Reel usa a legenda do Tulio; story ganha uma nossa."""
+    from publishers.instagram import cap_hashtags
+    if story or not texto.strip():
+        hora = f"{quando.hour}h{quando.minute:02d}"
+        titulo = f"CCXP26 ao vivo no São Paulo Expo, {DIAS[quando.weekday()]} {hora}"
+        corpo = (f"Direto da CCXP26 no São Paulo Expo, {DIAS[quando.weekday()]} às {hora}. "
+                 "Segue o Morsa pra acompanhar a cobertura completa.")
+        return f"{corpo}\n\n{HASHTAGS}", titulo
+    corpo = re.sub(r"(?<!\w)@[\w.]+", "", texto)           # @ do Instagram não existe igual lá
+    corpo = re.sub(r"\s*[—–]\s*", ", ", corpo)
+    corpo = re.sub(r"[ \t]+\n", "\n", re.sub(r"[ \t]{2,}", " ", corpo)).strip()
+    linha = re.sub(r"\s{2,}", " ", corpo.split("\n")[0].replace("#", "")).strip(" .")
+    if "#ccxp26" not in corpo.lower():
+        corpo += " #CCXP26"
+    titulo = (linha or "CCXP26 ao vivo no São Paulo Expo")[:95]
+    if "ccxp" not in titulo.lower():
+        titulo = f"{titulo} na CCXP26"[:100]
+    return cap_hashtags(corpo), titulo
+
+
+def _candidatos() -> list[dict]:
+    tok, ig = os.environ["FB_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
+    auto = _automaticos()
+    feitos = _load()
+    out = []
+    reels = _get(f"{GRAPH}/{ig}/media?fields=id,timestamp,media_type,media_product_type,caption,media_url"
+                 f"&limit=40&access_token={tok}").get("data", [])
+    for m in reels:
+        if m["timestamp"] < DESDE[:10] or m.get("media_product_type") != "REELS" or m["id"] in auto:
+            continue
+        out.append({"id": m["id"], "tipo": "reel", "quando": _quando(m["timestamp"]),
+                    "url": m.get("media_url"), "texto": m.get("caption") or ""})
+    for m in _get(f"{GRAPH}/{ig}/stories?fields=id,timestamp,media_type,media_url&access_token={tok}").get("data", []):
+        if m.get("media_type") != "VIDEO":
+            continue
+        out.append({"id": m["id"], "tipo": "story", "quando": _quando(m["timestamp"]),
+                    "url": m.get("media_url"), "texto": ""})
+    def pendente(c):
+        v = feitos.get(c["id"])
+        if not v:
+            return True
+        if v.get("pulado"):
+            return False
+        return any("erro" in (v.get(r) or {}) for r in ("tiktok", "youtube"))
+    out = [c for c in out if pendente(c)]
+    # reel primeiro (em ordem); story do mais novo para o mais antigo, que é o mais "ao vivo"
+    reels = sorted((c for c in out if c["tipo"] == "reel"), key=lambda c: c["quando"])
+    stories = sorted((c for c in out if c["tipo"] == "story"), key=lambda c: c["quando"], reverse=True)
+    return reels + stories
+
+
+def _duracao(path: str) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+
+def _hospedar(path: str, nome: str) -> str:
+    env = {**os.environ}
+    if subprocess.run(["gh", "release", "view", RELEASE_TAG, "--repo", REPO], capture_output=True, env=env).returncode:
+        subprocess.run(["gh", "release", "create", RELEASE_TAG, "--repo", REPO, "--title", "CCXP26 ao vivo",
+                        "--notes", "Reels e stories do Tulio na CCXP26, repostados no TikTok e no YouTube (ccxp_live.py)"],
+                       capture_output=True, env=env)
+    alvo = os.path.join(os.path.dirname(path), nome)        # o nome do asset é o nome do arquivo
+    os.replace(path, alvo)
+    for _ in range(3):
+        r = subprocess.run(["gh", "release", "upload", RELEASE_TAG, alvo, "--repo", REPO, "--clobber"],
+                           capture_output=True, text=True, env=env)
+        if r.returncode == 0:
+            break
+    url = f"https://github.com/{REPO}/releases/download/{RELEASE_TAG}/{nome}"
+    ok = subprocess.run(["curl", "-sIL", "-o", "/dev/null", "-w", "%{http_code}", url], capture_output=True, text=True)
+    if ok.stdout.strip() != "200":
+        raise RuntimeError(f"arquivo não ficou disponível na Release ({ok.stdout.strip()})")
+    return url
+
+
+def _enviados_24h(st: dict, rede: str, quando: str) -> int:
+    fim = datetime.fromisoformat(quando).replace(tzinfo=BRT)
+    ini = fim - timedelta(hours=24)
+    n = 0
+    for v in st.values():
+        q = (v.get(rede) or {}).get("quando")
+        if q and ini < datetime.fromisoformat(q).replace(tzinfo=BRT) <= fim:
+            n += 1
+    return n
+
+
+def rodar(dry: bool = False) -> dict:
+    from publishers import tiktok, youtube
+    if datetime.now(BRT) > ATE:
+        logger.info("CCXP acabou: nada a fazer")
+        return {}
+    st = _load()
+    cands = _candidatos()
+    resumo = {"tiktok": 0, "youtube": 0, "pulados": 0}
+    duracoes_reels = [v.get("dur") for v in st.values() if v.get("tipo") == "reel" and v.get("dur")]
+    proximo = datetime.now(BRT) + timedelta(minutes=2)
+    for c in cands:
+        item = {"tipo": c["tipo"], "postado_ig": c["quando"].isoformat(timespec="minutes")}
+        if not c["url"]:
+            item["pulado"] = "a Meta não libera o arquivo (música do Instagram)"
+            st[c["id"]] = item
+            resumo["pulados"] += 1
+            continue
+        with tempfile.TemporaryDirectory(prefix="ccxp_") as tmp:
+            arq = os.path.join(tmp, "v.mp4")
+            subprocess.run(["curl", "-sfL", "-o", arq, c["url"]], check=True, timeout=300)
+            dur = _duracao(arq)
+            item["dur"] = round(dur, 1)
+            if c["tipo"] == "story" and any(abs(dur - d) < 0.6 for d in duracoes_reels):
+                item["pulado"] = "mesmo vídeo de um reel"
+                st[c["id"]] = item
+                resumo["pulados"] += 1
+                continue
+            redes = ("tiktok", "youtube") if dur <= 179 else ("tiktok",)   # Short vai até 3 min
+            # TikTok tem ~15 vídeos/24h: story só entra lá se for "ao vivo" (até 3 h do Instagram)
+            if c["tipo"] == "story" and datetime.now(BRT) - c["quando"] > timedelta(hours=3):
+                redes = tuple(r for r in redes if r != "tiktok")
+                item["tiktok"] = {"pulado": "story antigo: só YouTube"}
+            anterior = st.get(c["id"], {})
+            for r in ("tiktok", "youtube"):
+                if (anterior.get(r) or {}).get("id"):
+                    item[r] = anterior[r]
+            redes = tuple(r for r in redes if not (item.get(r) or {}).get("id"))
+            legenda, titulo = _legenda(c["texto"], c["tipo"] == "story", c["quando"])
+            if dry:
+                print(f"[dry] {c['tipo']} {c['quando']:%d/%m %H:%M} {dur:.0f}s {'+'.join(redes)} → {titulo}")
+                continue
+            url = _hospedar(arq, f"{c['tipo']}_{c['id']}.mp4")
+        quando = proximo.strftime("%Y-%m-%dT%H:%M:00")
+        cheias = [r for r in redes if _enviados_24h(st, r, quando) >= TETO_24H[r]]
+        for r in cheias:
+            item[r] = {"erro": "teto de 24 h; tenta na próxima rodada"}   # "erro" = volta depois
+        redes = tuple(r for r in redes if r not in cheias)
+        if not redes:
+            st[c["id"]] = {**st.get(c["id"], {}), **item}
+            _save(st)
+            continue
+        for rede in redes:
+            try:
+                if rede == "tiktok":
+                    r = tiktok.post_video(url, legenda, scheduled_for=quando)
+                else:
+                    r = youtube.post_short(url, legenda, titulo, scheduled_for=quando)
+                item[rede] = {"id": r.get("id"), "quando": quando}
+                resumo[rede] += 1
+            except Exception as e:
+                item[rede] = {"erro": str(e)[:150]}
+                logger.warning(f"{rede} falhou em {c['id']}: {str(e)[:150]}")
+        item["titulo"] = titulo
+        st[c["id"]] = item
+        if c["tipo"] == "reel":
+            duracoes_reels.append(item["dur"])
+        _save(st)
+        logger.info(f"{c['tipo']} {c['quando']:%d/%m %H:%M} → {quando[11:16]} · {titulo}")
+        proximo += timedelta(minutes=INTERVALO_MIN)
+    if not dry:
+        _save(st)
+    return resumo
+
+
+def status():
+    st = _load()
+    for k, v in sorted(st.items(), key=lambda kv: kv[1].get("postado_ig", "")):
+        destino = v.get("pulado") or " / ".join(
+            f"{r}: {(v.get(r) or {}).get('quando', '')[11:16] or (v.get(r) or {}).get('erro') or (v.get(r) or {}).get('pulado')}"
+            for r in ("tiktok", "youtube"))
+        print(f"{v.get('postado_ig','')[5:16]} {v['tipo']:5} {destino} · {v.get('titulo','')[:60]}")
+
+
+def main():
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
+    if len(sys.argv) > 1 and sys.argv[1] == "status":
+        status()
+    else:
+        print(rodar(dry="--dry" in sys.argv))
+
+
+if __name__ == "__main__":
+    main()
