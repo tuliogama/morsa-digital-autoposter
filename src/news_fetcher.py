@@ -322,7 +322,9 @@ CCXP_QUERIES = ["CCXP26", "CCXP 2026 novidade", "CCXP 2026 estande", "CCXP 2026 
                 "CCXP 2026 Artists Valley", "CCXP26 painel anuncia", "CCXP26 trailer"]
 _CCXP_SERVICO_RE = re.compile(r"como chegar|ingresso|onde assistir|ao vivo na|guia completo|"
                               r"programação|horários?|mapa oficial|o que esperar|dicas? para|vale a pena ir|"
-                              r"que horas|como assistir|transmiss", re.IGNORECASE)
+                              r"que horas|como assistir|transmiss|"
+                              # ação de marca não é notícia (04/12: o Jeep Avenger Marvel ia sair no lugar do Stallone)
+                              r"\bjeep\b|série especial|e-commerce|patrocin", re.IGNORECASE)
 
 
 def fetch_ccxp_news(max_age_hours: int = 30) -> list[dict]:
