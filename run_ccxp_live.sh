@@ -1,5 +1,5 @@
 #!/bin/bash
-# CCXP26 ao vivo: a cada 90 min (launchd com.morsa.ccxplive) reposta no TikTok e no YouTube
+# CCXP26 ao vivo: a cada 30 min (era 90; mudou em 04/12 para pegar o hype) (launchd com.morsa.ccxplive) reposta no TikTok e no YouTube
 # Shorts o que o Tulio postou no Instagram pelo app. Se desliga sozinho depois de domingo.
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:$PATH"
 cd /Users/tuliogama/Code/Omni/morsa-digital-autoposter
@@ -11,4 +11,4 @@ if [ "$(date +%Y%m%d%H)" -ge 2026120706 ]; then
   exit 0
 fi
 echo "== $(date '+%d/%m %H:%M')" >> logs/ccxp_live.log
-python3 src/ccxp_live.py >> logs/ccxp_live.log 2>&1
+python3 src/ccxp_live.py --mac >> logs/ccxp_live.log 2>&1

@@ -1,0 +1,50 @@
+name: CCXP26 ao vivo (reserva)
+
+# Reserva do Mac (com.morsa.ccxplive): reposta no TikTok e no YouTube Shorts o que o Tulio
+# postou no Instagram durante a CCXP26. Só age se o Mac não roda há mais de 75 min; o
+# registro do que já saiu fica na Release ccxp26-ao-vivo e é o mesmo dos dois lados.
+# Para de valer sozinho depois de 07/12/2026 6h (ccxp_live.ATE).
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+env:
+  FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  repost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: morsa-ccxp-live
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: O Mac está parado?
+        id: gate
+        run: python3 src/ccxp_live.py reserva
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.devida == 'true'
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - if: steps.gate.outputs.devida == 'true'
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+
+      - name: Repostar
+        if: steps.gate.outputs.devida == 'true'
+        run: python src/ccxp_live.py

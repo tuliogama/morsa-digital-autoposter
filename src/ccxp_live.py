@@ -104,8 +104,12 @@ def _candidatos() -> list[dict]:
     for m in reels:
         if m["timestamp"] < DESDE[:10] or m.get("media_product_type") != "REELS" or m["id"] in auto:
             continue
+        ins = {x["name"]: x["values"][0]["value"] for x in
+               _get(f"{GRAPH}/{m['id']}/insights?metric=views,shares&access_token={tok}").get("data", [])}
+        horas = max((datetime.now(BRT) - _quando(m["timestamp"])).total_seconds() / 3600, 0.25)
         out.append({"id": m["id"], "tipo": "reel", "quando": _quando(m["timestamp"]),
-                    "url": m.get("media_url"), "texto": m.get("caption") or ""})
+                    "url": m.get("media_url"), "texto": m.get("caption") or "",
+                    "hype": (ins.get("views", 0) + 100 * ins.get("shares", 0)) / horas})
     for m in _get(f"{GRAPH}/{ig}/stories?fields=id,timestamp,media_type,media_url&access_token={tok}").get("data", []):
         if m.get("media_type") != "VIDEO":
             continue
@@ -120,7 +124,8 @@ def _candidatos() -> list[dict]:
         return any("erro" in (v.get(r) or {}) for r in ("tiktok", "youtube"))
     out = [c for c in out if pendente(c)]
     # reel primeiro (em ordem); story do mais novo para o mais antigo, que é o mais "ao vivo"
-    reels = sorted((c for c in out if c["tipo"] == "reel"), key=lambda c: c["quando"])
+    # 04/12: o que está bombando no Instagram (views por hora + envios) sai primeiro
+    reels = sorted((c for c in out if c["tipo"] == "reel"), key=lambda c: -c.get("hype", 0))
     stories = sorted((c for c in out if c["tipo"] == "story"), key=lambda c: c["quando"], reverse=True)
     return reels + stories
 
@@ -236,6 +241,57 @@ def rodar(dry: bool = False) -> dict:
     return resumo
 
 
+def _gh(*args, **kw):
+    return subprocess.run(["gh", *args, "--repo", REPO], capture_output=True, text=True, **kw)
+
+
+def _juntar(a: dict, b: dict) -> dict:
+    """Une dois registros: por vídeo e por rede, vale o que tem envio feito (id)."""
+    out = dict(a)
+    for k, vb in b.items():
+        va = out.get(k)
+        if not va:
+            out[k] = vb
+            continue
+        m = {**vb, **va}
+        for r in ("tiktok", "youtube"):
+            ra, rb = va.get(r) or {}, vb.get(r) or {}
+            if rb.get("id") and not ra.get("id"):
+                m[r] = rb
+        out[k] = m
+    return out
+
+
+def sincronizar_baixar():
+    """Registro compartilhado entre o Mac e o reserva do GitHub: fica na Release, não no git."""
+    with tempfile.TemporaryDirectory() as tmp:
+        if _gh("release", "download", RELEASE_TAG, "-p", "ccxp_live.json", "-D", tmp).returncode == 0:
+            remoto = json.loads(Path(tmp, "ccxp_live.json").read_text(encoding="utf-8"))
+            _save(_juntar(_load(), remoto))
+
+
+def sincronizar_subir(mac: bool):
+    with tempfile.TemporaryDirectory() as tmp:
+        arq = Path(tmp, "ccxp_live.json")
+        arq.write_text(json.dumps(_load(), ensure_ascii=False, indent=1), encoding="utf-8")
+        _gh("release", "upload", RELEASE_TAG, str(arq), "--clobber")
+        if mac:
+            bat = Path(tmp, "mac_batida.txt")
+            bat.write_text(datetime.now(BRT).isoformat(timespec="minutes"))
+            _gh("release", "upload", RELEASE_TAG, str(bat), "--clobber")
+
+
+def reserva_devida() -> bool:
+    """O GitHub só age se o Mac não roda há mais de 75 min (dormiu ou foi fechado)."""
+    if datetime.now(BRT) > ATE:
+        return False
+    with tempfile.TemporaryDirectory() as tmp:
+        if _gh("release", "download", RELEASE_TAG, "-p", "mac_batida.txt", "-D", tmp).returncode:
+            return True
+        ultima = datetime.fromisoformat(Path(tmp, "mac_batida.txt").read_text().strip())
+    return datetime.now(BRT) - ultima > timedelta(minutes=75)
+
+
 def status():
     st = _load()
     for k, v in sorted(st.items(), key=lambda kv: kv[1].get("postado_ig", "")):
@@ -247,10 +303,21 @@ def status():
 
 def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
-    if len(sys.argv) > 1 and sys.argv[1] == "status":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "status":
         status()
+    elif cmd == "reserva":                 # GitHub Actions: só roda se o Mac estiver parado
+        devida = reserva_devida()
+        print(f"reserva devida: {devida}")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"devida={'true' if devida else 'false'}\n")
     else:
+        mac = "--mac" in sys.argv
+        sincronizar_baixar()
         print(rodar(dry="--dry" in sys.argv))
+        if "--dry" not in sys.argv:
+            sincronizar_subir(mac)
 
 
 if __name__ == "__main__":
