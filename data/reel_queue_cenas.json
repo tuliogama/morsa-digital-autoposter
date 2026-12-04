@@ -979,7 +979,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=tF2ZHFxeh4E",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tF2ZHFxeh4E_ig.mp4",
     "added_at": "2026-10-07T03:08:54.738912-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 42,
     "layout": "vertical",
@@ -997,7 +997,14 @@
         62,
         99
       ]
-    ]
+    ],
+    "posted_at": "2026-12-04T11:09:52.995238-03:00",
+    "media_id": "18130091707904336",
+    "ig_format": "cartao_teste",
+    "tiktok_id": "6b12c9b15465a3d630cb70fc",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_status": "erro: YouTube recusou o post: {\"_id\": \"6b12c9cc5465a3d630cb719f\", \"platform\": \"youtube\", \"accountId\": {\"_id\": \"6b0c2ee93c7c3780d52f0111\", \"platform\": \"youtube\", \"username\": \"morsadigital\", \"displayName\": \"M"
   },
   {
     "video_id": "Ql63IfPSMCw",
