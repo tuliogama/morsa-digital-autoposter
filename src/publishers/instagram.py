@@ -640,19 +640,24 @@ def publish_video_reel(video_path: str, caption: str) -> dict:
     return publish_reel_from_url(_upload_video_to_github(video_path), caption)
 
 
-def publish_reel_from_url(video_url: str, caption: str) -> dict:
-    """Publica como Reel um MP4 já hospedado em URL pública."""
+def publish_reel_from_url(video_url: str, caption: str, trial: bool = False) -> dict:
+    """Publica como Reel um MP4 já hospedado em URL pública. `trial`: reel de teste (só não
+    seguidor, fora do perfil; o Tulio joga no perfil pelo app quando quiser)."""
     ig_user_id = os.environ["IG_USER_ID"]
     token      = os.environ["FB_ACCESS_TOKEN"]
 
     # 2. Container REELS com video_url
-    container_id = _post(f"{GRAPH_URL}/{ig_user_id}/media", {
+    params = {
         "media_type": "REELS",
         "video_url": video_url,
         "caption": _clean_caption(caption),
-        "share_to_feed": "true",
         "access_token": token,
-    })["id"]
+    }
+    if trial:
+        params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+    else:
+        params["share_to_feed"] = "true"
+    container_id = _post(f"{GRAPH_URL}/{ig_user_id}/media", params)["id"]
     logger.info(f"Container REELS criado: {container_id}")
 
     # 3. Poll até o vídeo estar pronto (máx 3 min)
@@ -676,9 +681,10 @@ def publish_reel_from_url(video_url: str, caption: str) -> dict:
     logger.info(f"Reel de trailer publicado: {media_id}")
 
     time.sleep(3)
-    _post_to_broadcast_channel(token, media_id)
+    if not trial:
+        _post_to_broadcast_channel(token, media_id)
 
-    return {"platform": "instagram", "format": "reel", "id": media_id}
+    return {"platform": "instagram", "format": "reel_teste" if trial else "reel", "id": media_id}
 
 
 def post_to_facebook_page(image_urls: list, caption: str) -> Optional[str]:

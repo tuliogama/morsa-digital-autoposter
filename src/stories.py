@@ -60,13 +60,15 @@ def recent_posts(hours: int = 24) -> list[dict]:
     """Posts e reels da própria conta nas últimas horas, do mais novo ao mais antigo."""
     token, ig = os.environ["FB_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
     fields = ("id,timestamp,media_type,media_product_type,media_url,thumbnail_url,caption,"
-              "children{media_type,media_url,thumbnail_url}")
+              "is_shared_to_feed,children{media_type,media_url,thumbnail_url}")
     data = _get(f"{GRAPH_URL}/{ig}/media?fields={fields}&limit=15&access_token={token}").get("data", [])
     cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
     out = []
     for p in data:
         if datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z") < cutoff:
             continue
+        if p.get("media_type") == "VIDEO" and p.get("is_shared_to_feed") is False:
+            continue        # reel de teste: só para não seguidor, não vira story
         if p.get("media_type") == "VIDEO":
             image = p.get("thumbnail_url")
         elif p.get("media_type") == "CAROUSEL_ALBUM":

@@ -714,6 +714,17 @@ def _minutes_since_last_reel() -> float:
     return (datetime.now(timezone.utc) - max(times)).total_seconds() / 60
 
 
+# CCXP26 (04 a 06/12/2026, pedido do Tulio: "manter os reels programados mas como reels
+# teste, que passando a CCXP jogo no perfil"): o reel da fila sai só para não seguidor e não
+# disputa espaço com os vídeos dele do evento; por isso o intervalo entre reels não vale.
+REELS_TESTE = ("2026-12-04", "2026-12-06")
+
+
+def _em_teste(now=None) -> bool:
+    d = (now or datetime.now(BRT)).strftime("%Y-%m-%d")
+    return REELS_TESTE[0] <= d <= REELS_TESTE[1]
+
+
 def is_due() -> tuple[bool, str]:
     """Um reel por dia por fluxo, a partir do horário do fluxo."""
     now = datetime.now(BRT)
@@ -736,6 +747,8 @@ def is_due() -> tuple[bool, str]:
         gap = _minutes_since_last_reel()
     except Exception as e:
         return False, f"{tag} falha ao consultar o Instagram ({e})"
+    if _em_teste(now):
+        return True, f"{tag} reel devido como reel de teste (CCXP26, {n} na fila)"
     if gap < MIN_GAP_MIN:
         return False, f"{tag} último reel há {gap:.0f} min (mínimo {MIN_GAP_MIN})"
     # 27/11/2026: a publicação estourou o tempo depois de o reel sair, a fila não marcou e o
@@ -1110,7 +1123,10 @@ def publish() -> int:
     else:
         fmt, asset = ("pergunta" if item.get("ig_hook") else "cru"), item["asset_url"]
     logger.info(f"Publicando [{item['category']}] ({fmt}) {item['title']}\n{caption}")
-    result = publish_reel_from_url(asset, caption)
+    teste = _em_teste()
+    result = publish_reel_from_url(asset, caption, trial=teste)
+    if teste:
+        fmt = f"{fmt}_teste"
 
     item.update(posted=True, posted_at=datetime.now(BRT).isoformat(), media_id=result["id"], ig_format=fmt)
     save_queue(queue)
@@ -1122,7 +1138,7 @@ def publish() -> int:
     # O que é nosso (Cartão Morsa e vídeo próprio) vai também ao TikTok e ao YouTube Shorts,
     # mesmo com os reposts pausados (pedido do Tulio, 29/11/2026: "quero reativar lá").
     from publishers import tiktok, youtube
-    ours = fmt in CROSSPOST_FORMATS
+    ours = fmt.removesuffix("_teste") in CROSSPOST_FORMATS
     if tiktok.enabled() and (TIKTOK_VIDEOS or ours) and not item.get("tiktok_id"):
         try:
             tk = tiktok.post_video(asset, caption)
