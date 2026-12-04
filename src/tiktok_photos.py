@@ -36,7 +36,9 @@ ROOT = Path(__file__).parent.parent
 BACKLOG_PATH = ROOT / "data" / "tiktok_photo_backlog.json"
 START = "2026-05-29"
 REPO = os.environ.get("GITHUB_REPOSITORY", "tuliogama/morsa-digital-autoposter")
-RELEASE_TAG = "tiktok-fotos"
+# Release tem teto de 1.000 arquivos: em 04/12/2026 "tiktok-fotos" encheu e todo post de foto
+# do TikTok falhou. Agora é uma Release por mês; as antigas ficam (agendado aponta para elas).
+RELEASE_TAG = f"tiktok-fotos-{datetime.now():%Y-%m}"
 # 10 por dia, fora dos minutos dos vídeos (11h, 13h, 13h30, 15h, 16h30, 17h15, 18h,
 # 19h30, 21h, 22h30) e longe das notícias do dia (9h, 16h, 21h)
 # 30/11/2026: de 3 para 1 por dia. O acervo em vídeo (zernio_retro.py) passou a ocupar

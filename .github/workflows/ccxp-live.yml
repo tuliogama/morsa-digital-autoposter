@@ -7,7 +7,7 @@ name: CCXP26 ao vivo (reserva)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,22,37,52 * * * *"   # minuto quebrado: o GitHub pula muito o :00 e o :30
   workflow_dispatch:
 
 env:
