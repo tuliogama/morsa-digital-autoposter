@@ -37,7 +37,9 @@ DESDE = "2026-12-03T00:00:00-03:00"
 ATE = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
 # por rede, em 24 h corridas. O TikTok aceita ~15 vídeos/24h pela API e o Cartão das 11h também
 # vai para lá; o acervo de 2025 fica pausado de 04 a 06/12 (zernio_retro.PAUSA).
-TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "13")), "youtube": int(os.environ.get("CCXP_TETO_YT", "15"))}
+# 04/12: o YouTube recusou tudo depois de 10 Shorts em 2 h ("uploadLimitExceeded"), então o teto
+# é 10 e só conta o que publicou de fato (_conferir troca o que falhou por "erro" e reenvia).
+TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "10"))}
 INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
 HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
@@ -99,10 +101,12 @@ def _candidatos() -> list[dict]:
     auto = _automaticos()
     feitos = _load()
     out = []
-    reels = _get(f"{GRAPH}/{ig}/media?fields=id,timestamp,media_type,media_product_type,caption,media_url"
+    reels = _get(f"{GRAPH}/{ig}/media?fields=id,timestamp,media_type,media_product_type,caption,media_url,is_shared_to_feed"
                  f"&limit=40&access_token={tok}").get("data", [])
     for m in reels:
         if m["timestamp"] < DESDE[:10] or m.get("media_product_type") != "REELS" or m["id"] in auto:
+            continue
+        if m.get("is_shared_to_feed") is False:   # reel de teste é sempre nosso (o Cartão já vai às redes)
             continue
         ins = {x["name"]: x["values"][0]["value"] for x in
                _get(f"{GRAPH}/{m['id']}/insights?metric=views,shares&access_token={tok}").get("data", [])}
@@ -167,12 +171,36 @@ def _enviados_24h(st: dict, rede: str, quando: str) -> int:
     return n
 
 
+def _conferir(st: dict):
+    """Pergunta à Zernio se o que mandamos publicou; o que falhou volta a "erro" e sai de novo."""
+    from publishers import tiktok
+    for v in st.values():
+        for rede in ("tiktok", "youtube"):
+            e = v.get(rede) or {}
+            if not e.get("id") or e.get("ok"):
+                continue
+            try:
+                p = tiktok._api("GET", f"/posts/{e['id']}")
+            except Exception:
+                continue
+            p = p.get("post", p)
+            pl = next((x for x in p.get("platforms", []) if x.get("platform") == rede), {})
+            if pl.get("status") == "published":
+                e["ok"] = pl.get("platformPostUrl") or True
+            elif pl.get("status") == "failed" or p.get("status") == "failed":
+                msg = str(pl.get("errorMessage") or "falhou")
+                v[rede] = {"erro": "limite de envios do YouTube" if "uploadLimit" in msg else msg[:150],
+                           "falhou": e["id"]}
+
+
 def rodar(dry: bool = False) -> dict:
     from publishers import tiktok, youtube
     if datetime.now(BRT) > ATE:
         logger.info("CCXP acabou: nada a fazer")
         return {}
     st = _load()
+    _conferir(st)
+    _save(st)
     cands = _candidatos()
     resumo = {"tiktok": 0, "youtube": 0, "pulados": 0}
     duracoes_reels = [v.get("dur") for v in st.values() if v.get("tipo") == "reel" and v.get("dur")]
@@ -198,7 +226,11 @@ def rodar(dry: bool = False) -> dict:
             # TikTok tem ~15 vídeos/24h: story só entra lá se for "ao vivo" (até 3 h do Instagram)
             if c["tipo"] == "story" and datetime.now(BRT) - c["quando"] > timedelta(hours=3):
                 redes = tuple(r for r in redes if r != "tiktok")
-                item["tiktok"] = {"pulado": "story antigo: só YouTube"}
+                item["tiktok"] = {"pulado": "story antigo"}
+            # o YouTube só aceita ~10 por dia: fica para os reels do Tulio
+            if c["tipo"] == "story" and "youtube" in redes:
+                redes = tuple(r for r in redes if r != "youtube")
+                item["youtube"] = {"pulado": "story não vai ao YouTube"}
             anterior = st.get(c["id"], {})
             for r in ("tiktok", "youtube"):
                 if (anterior.get(r) or {}).get("id"):
@@ -256,7 +288,7 @@ def _juntar(a: dict, b: dict) -> dict:
         m = {**vb, **va}
         for r in ("tiktok", "youtube"):
             ra, rb = va.get(r) or {}, vb.get(r) or {}
-            if rb.get("id") and not ra.get("id"):
+            if rb.get("id") and not ra.get("id") and ra.get("falhou") != rb["id"]:
                 m[r] = rb
         out[k] = m
     return out
