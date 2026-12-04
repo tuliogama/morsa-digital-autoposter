@@ -17,6 +17,9 @@ from datetime import datetime, timedelta, timezone
 
 BRT = timezone(timedelta(hours=-3))
 SLOTS_BRT = [int(h) for h in os.environ.get("FEED_SLOTS_BRT", "9,16").split(",")]
+# CCXP26 (04 a 06/12/2026): feed focado no evento, 5 por dia, cada um com busca nova
+if "2026-12-04" <= datetime.now(BRT).strftime("%Y-%m-%d") <= "2026-12-06":
+    SLOTS_BRT = [9, 12, 15, 18, 21]
 MIN_GAP_MIN = int(os.environ.get("FEED_MIN_GAP_MIN", "90"))
 
 

@@ -602,6 +602,16 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
     mais de 75 min (`mac_batida.txt`).
   - **Registro compartilhado:** fica como asset `ccxp_live.json` da Release, unido nos dois lados
     (`_juntar`). Não usa o git, para não conflitar com a fila.
+- **Feed focado na CCXP26 (04 a 06/12/2026, pedido do Tulio: "colecionáveis, artistas,
+  novidades, stands").**
+  - **Busca:** `news_fetcher.fetch_ccxp_news` procura no Bing Notícias em RSS (traz o link real da
+    matéria; o Google News esconde atrás de redirecionamento), em 7 buscas (`CCXP_QUERIES`), com
+    matérias das últimas 30 h.
+  - **Fora:** matéria de serviço (ingresso, como chegar, onde assistir, programação).
+  - **Prioridade:** `main.py` põe até 8 pautas da CCXP na frente da fila, antes do GTA.
+  - **Volume:** `slot_gate` abre 5 horários nesses dias (9h, 12h, 15h, 18h, 21h); cada horário faz
+    uma busca nova.
+  - **Fim:** desliga sozinho em 07/12 (`CCXP_ATE`), e o feed volta para 9h e 16h.
 - `editorial.run_reel` e `data/trailer_backlog.json` são o fluxo antigo, sem uso.
 
 ---

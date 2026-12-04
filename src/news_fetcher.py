@@ -314,6 +314,58 @@ def fetch_gta_news(max_age_days: int = 5) -> list[dict]:
     return unique
 
 
+# CCXP26 (03 a 06/12/2026, pedido do Tulio em 04/12: "feed focado em CCXP 26: colecionáveis,
+# artistas, novidades, stands"). Bing Notícias em RSS traz o link real da matéria (o Google
+# News esconde atrás de redirecionamento). Serviço (como chegar, ingresso, onde assistir) fica fora.
+CCXP_ATE = "2026-12-07"
+CCXP_QUERIES = ["CCXP26", "CCXP 2026 novidade", "CCXP 2026 estande", "CCXP 2026 colecionáveis",
+                "CCXP 2026 Artists Valley", "CCXP26 painel anuncia", "CCXP26 trailer"]
+_CCXP_SERVICO_RE = re.compile(r"como chegar|ingresso|onde assistir|ao vivo na|guia completo|"
+                              r"programação|horários?|mapa oficial|o que esperar|dicas? para|vale a pena ir|"
+                              r"que horas|como assistir|transmiss", re.IGNORECASE)
+
+
+def fetch_ccxp_news(max_age_hours: int = 30) -> list[dict]:
+    """Matérias da CCXP26 das últimas horas, uma por assunto, mais recentes primeiro."""
+    if datetime.now().strftime("%Y-%m-%d") >= CCXP_ATE:
+        return []
+    seen, out = set(), []
+    limite = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
+    for q in CCXP_QUERIES:
+        url = "https://www.bing.com/news/search?" + urllib.parse.urlencode(
+            {"q": q, "format": "rss", "setlang": "pt-br", "cc": "BR"})
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            root = ET.fromstring(urllib.request.urlopen(req, timeout=20).read())
+        except Exception as e:
+            logger.warning(f"CCXP: busca '{q}' falhou: {e}")
+            continue
+        for it in root.findall(".//item"):
+            titulo = (it.findtext("title") or "").strip()
+            link = it.findtext("link") or ""
+            real = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+            try:
+                ts = datetime.strptime(it.findtext("pubDate") or "", "%a, %d %b %Y %H:%M:%S %Z").replace(tzinfo=timezone.utc)
+            except ValueError:
+                ts = None
+            if not titulo or "ccxp" not in titulo.lower() + (it.findtext("description") or "").lower():
+                continue
+            if _CCXP_SERVICO_RE.search(titulo) or (ts and ts < limite):
+                continue
+            chave = re.sub(r"\W+", " ", titulo.lower())[:50]
+            if chave in seen or real in seen:
+                continue
+            seen.update({chave, real})
+            fonte = urllib.parse.urlparse(real).netloc.replace("www.", "")
+            out.append({"source": fonte, "title": titulo, "url": real,
+                        "description": (it.findtext("description") or "")[:300], "score": 0,
+                        "published_at": ts.isoformat() if ts else "", "ccxp": True})
+        time.sleep(0.5)
+    out.sort(key=lambda i: i["published_at"], reverse=True)
+    logger.info(f"CCXP26: {len(out)} matérias novas")
+    return out
+
+
 def fetch_all_news(limit: int = 40) -> list[dict]:
     """
     Agrega notícias nerd/geek/pop dos 13 feeds RSS.

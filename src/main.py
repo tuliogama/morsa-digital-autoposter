@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from news_fetcher import fetch_all_news, fetch_gta_news
+from news_fetcher import fetch_all_news, fetch_gta_news, fetch_ccxp_news
 from publishers import twitter, instagram, facebook
 
 logging.basicConfig(
@@ -152,6 +152,16 @@ def main():
         else:
             logger.warning("Cota de GTA em aberto, mas sem notícia nova de GTA — segue pauta normal")
 
+    # CCXP26 (até 06/12/2026): matéria do evento vai na frente de tudo
+    try:
+        ccxp_first = _dedup(fetch_ccxp_news())[:8]
+    except Exception as e:
+        ccxp_first = []
+        logger.warning(f"Busca da CCXP falhou: {e}")
+    if ccxp_first:
+        logger.info(f"CCXP26: {len(ccxp_first)} candidatos na frente da fila")
+    gta_first = ccxp_first + gta_first
+
     # Selecionar 4× candidatos para cobrir possíveis falhas de imagem
     candidates_count = posts_per_run * 4
     logger.info(f"Selecionando até {candidates_count} candidatos de {len(news)} notícias...")
@@ -202,7 +212,7 @@ def main():
         if published >= posts_per_run:
             break
 
-        if _categorize(n) == "gta":
+        if _categorize(n) == "gta" and not n.get("ccxp"):
             if gta_done:
                 continue
 
