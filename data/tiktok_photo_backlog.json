@@ -4494,7 +4494,7 @@
    "rivals",
    "temporada"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
@@ -4612,7 +4612,7 @@
    "poderosos",
    "superman"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
@@ -5918,7 +5918,7 @@
    "tornar",
    "venom"
   ],
-  "tiktok_id": null,
+  "tiktok_id": "erro: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "scheduled_for": null,
   "ig_score": 7
  },
