@@ -106,7 +106,9 @@ def _candidatos() -> list[dict]:
     for m in reels:
         if m["timestamp"] < DESDE[:10] or m.get("media_product_type") != "REELS" or m["id"] in auto:
             continue
-        if m.get("is_shared_to_feed") is False:   # reel de teste é sempre nosso (o Cartão já vai às redes)
+        # reel de teste até 04/12 era nosso (Cartão, acervo). A partir de 05/12 o Tulio testa reel de
+        # teste nativo pelo app (Harry Potter), e esse vai às redes como os outros reels dele.
+        if m.get("is_shared_to_feed") is False and m["timestamp"] < "2026-12-05T03:00":
             continue
         ins = {x["name"]: x["values"][0]["value"] for x in
                _get(f"{GRAPH}/{m['id']}/insights?metric=views,shares&access_token={tok}").get("data", [])}
