@@ -153,13 +153,22 @@ def main():
             logger.warning("Cota de GTA em aberto, mas sem notícia nova de GTA — segue pauta normal")
 
     # CCXP26 (até 06/12/2026): matéria do evento vai na frente de tudo
+    # 05/12, pedido do Tulio: busca de notícia a cada hora. Fora dos 5 horários fixos
+    # (slot_gate.CCXP_FIXOS) só sai matéria da CCXP das últimas 3 h; notícia genérica, não.
+    from slot_gate import CCXP_FIXOS
+    so_ccxp = bool(CCXP_FIXOS) and datetime.now(BRT).hour not in CCXP_FIXOS
     try:
-        ccxp_first = _dedup(fetch_ccxp_news())[:8]
+        ccxp_first = _dedup(fetch_ccxp_news(max_age_hours=3 if so_ccxp else 30))[:8]
     except Exception as e:
         ccxp_first = []
         logger.warning(f"Busca da CCXP falhou: {e}")
     if ccxp_first:
         logger.info(f"CCXP26: {len(ccxp_first)} candidatos na frente da fila")
+    if so_ccxp:
+        if not ccxp_first:
+            logger.info("CCXP26: rodada de hora em hora sem matéria nova do evento; nada a publicar")
+            return
+        news, gta_first = [], []
     gta_first = ccxp_first + gta_first
 
     # Selecionar 4× candidatos para cobrir possíveis falhas de imagem
@@ -168,7 +177,7 @@ def main():
     if brief:
         logger.info(f"Estratégia do dia: {brief.get('strategy_note', '')}")
     best_news = select_best_news(news, count=candidates_count, brief=brief,
-                                 today_cats=today_cats + (["gta"] if gta_first else []))
+                                 today_cats=today_cats + (["gta"] if gta_first else [])) if news else []
 
     if not best_news and not gta_first:
         logger.error("Nenhuma notícia selecionada. Abortando.")
