@@ -68,11 +68,18 @@ def _quando(ts: str) -> datetime:
 
 
 def _automaticos() -> set:
-    log = ROOT / "logs" / "posts_log.json"
-    try:
-        return {e.get("media_id") for e in json.loads(log.read_text(encoding="utf-8"))}
-    except Exception:
-        return set()
+    """Posts e stories que o robô publicou: nada disso é do Tulio, então não vai ao TikTok/YouTube.
+
+    05/12: o story automático ("NOVO REEL · assista completo no perfil", data/stories_log.json)
+    passava por story do Tulio e ia ao TikTok.
+    """
+    ids = set()
+    for arq, campo in ((ROOT / "logs" / "posts_log.json", "media_id"), (ROOT / "data" / "stories_log.json", "story_id")):
+        try:
+            ids |= {e.get(campo) for e in json.loads(arq.read_text(encoding="utf-8"))}
+        except Exception:
+            pass
+    return ids
 
 
 def _legenda(texto: str, story: bool, quando: datetime) -> tuple[str, str]:
@@ -117,7 +124,7 @@ def _candidatos() -> list[dict]:
                     "url": m.get("media_url"), "texto": m.get("caption") or "",
                     "hype": (ins.get("views", 0) + 100 * ins.get("shares", 0)) / horas})
     for m in _get(f"{GRAPH}/{ig}/stories?fields=id,timestamp,media_type,media_url&access_token={tok}").get("data", []):
-        if m.get("media_type") != "VIDEO":
+        if m.get("media_type") != "VIDEO" or m["id"] in auto:
             continue
         out.append({"id": m["id"], "tipo": "story", "quando": _quando(m["timestamp"]),
                     "url": m.get("media_url"), "texto": ""})
