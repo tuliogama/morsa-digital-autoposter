@@ -4,6 +4,7 @@ Reddit é usado APENAS como sinal de tendência no CMO Brain — nunca como font
 """
 import json
 import re
+from pathlib import Path
 import time
 import logging
 import urllib.request
@@ -319,12 +320,30 @@ def fetch_gta_news(max_age_days: int = 5) -> list[dict]:
 # News esconde atrás de redirecionamento). Serviço (como chegar, ingresso, onde assistir) fica fora.
 CCXP_ATE = "2026-12-07"
 CCXP_QUERIES = ["CCXP26", "CCXP 2026 novidade", "CCXP 2026 estande", "CCXP 2026 colecionáveis",
-                "CCXP 2026 Artists Valley", "CCXP26 painel anuncia", "CCXP26 trailer"]
+                "CCXP 2026 Artists Valley", "CCXP26 painel anuncia", "CCXP26 trailer",
+                # 05/12, pedido do Tulio: painel é o coração da CCXP (Aranhaverso, Christopher Lloyd,
+                # Sociedade do Anel, Jumanji). Busca o que rolou em cada palco e o resumo do dia.
+                "CCXP26 Palco Thunder", "CCXP26 Palco Omelete", "CCXP26 painel elenco",
+                "o que rolou CCXP26", "CCXP26 pôster inédito"]
+# Painel, elenco no palco e anúncio vão na frente de estande e colecionável
+_CCXP_PAINEL_RE = re.compile(r"painel|palco|elenco|trailer|teaser|p[ôo]ster|anuncia|estreia|revela|"
+                             r"homenage|surpresa|re[úu]ne|plateia|f[ãa]s brasileiros", re.IGNORECASE)
 _CCXP_SERVICO_RE = re.compile(r"como chegar|ingresso|onde assistir|ao vivo na|guia completo|"
                               r"programação|horários?|mapa oficial|o que esperar|dicas? para|vale a pena ir|"
                               r"que horas|como assistir|transmiss|"
                               # ação de marca não é notícia (04/12: o Jeep Avenger Marvel ia sair no lugar do Stallone)
                               r"\bjeep\b|série especial|e-commerce|patrocin", re.IGNORECASE)
+
+
+def _reservado(titulo: str) -> bool:
+    """Tema guardado para carrossel com foto do Tulio (data/ccxp_reservado.txt, uma regex por linha)."""
+    arq = Path(__file__).resolve().parent.parent / "data" / "ccxp_reservado.txt"
+    try:
+        linhas = [l.strip() for l in arq.read_text(encoding="utf-8").splitlines()
+                  if l.strip() and not l.startswith("#")]
+    except OSError:
+        return False
+    return any(re.search(l, titulo, re.IGNORECASE) for l in linhas)
 
 
 def fetch_ccxp_news(max_age_hours: int = 30) -> list[dict]:
@@ -352,7 +371,7 @@ def fetch_ccxp_news(max_age_hours: int = 30) -> list[dict]:
                 ts = None
             if not titulo or "ccxp" not in titulo.lower() + (it.findtext("description") or "").lower():
                 continue
-            if _CCXP_SERVICO_RE.search(titulo) or (ts and ts < limite):
+            if _CCXP_SERVICO_RE.search(titulo) or (ts and ts < limite) or _reservado(titulo):
                 continue
             chave = re.sub(r"\W+", " ", titulo.lower())[:50]
             if chave in seen or real in seen:
@@ -364,6 +383,7 @@ def fetch_ccxp_news(max_age_hours: int = 30) -> list[dict]:
                         "published_at": ts.isoformat() if ts else "", "ccxp": True})
         time.sleep(0.5)
     out.sort(key=lambda i: i["published_at"], reverse=True)
+    out.sort(key=lambda i: not _CCXP_PAINEL_RE.search(i["title"]))   # estável: painel primeiro, mais novo primeiro
     logger.info(f"CCXP26: {len(out)} matérias novas")
     return out
 
