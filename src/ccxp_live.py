@@ -43,7 +43,10 @@ FIM_CCXP = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
 # 04/12: o YouTube recusou tudo depois de 10 Shorts em 2 h ("uploadLimitExceeded"), então o teto
 # é 10 e só conta o que publicou de fato (_conferir troca o que falhou por "erro" e reenvia).
 TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "10")),
-            "facebook": int(os.environ.get("CCXP_TETO_FB", "3"))}
+            "facebook": int(os.environ.get("CCXP_TETO_FB", "4"))}
+# 07/12: bônus do Facebook (US$ 12) pede 30 Reels de 10 s ou mais de 06 a 12/12; o vídeo do Tulio é o
+# que tem chance de ganhar "visualização qualificada" (o acervo antigo agendado está zerado).
+FB_INTERVALO_H = float(os.environ.get("CCXP_FB_INTERVALO_H", "2"))
 REDES = ("tiktok", "youtube", "facebook")
 INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
 HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
@@ -243,10 +246,10 @@ def rodar(dry: bool = False) -> dict:
                 resumo["pulados"] += 1
                 continue
             redes = ("tiktok", "youtube") if dur <= 179 else ("tiktok",)   # Short vai até 3 min
-            if c["tipo"] == "reel" and dur <= 90:        # Reel do Facebook: só vídeo do Tulio, até 90 s
+            if c["tipo"] == "reel" and 10 <= dur <= 90:  # Reel do Facebook: vídeo do Tulio, 10 a 90 s (bônus pede 10 s)
                 redes += ("facebook",)
             elif c["tipo"] == "reel":
-                item["facebook"] = {"pulado": "mais de 90 s"}
+                item["facebook"] = {"pulado": "fora de 10 a 90 s"}
             # TikTok tem ~15 vídeos/24h: story só entra lá se for "ao vivo" (até 3 h do Instagram)
             if c["tipo"] == "story" and datetime.now(BRT) - c["quando"] > timedelta(hours=3):
                 redes = tuple(r for r in redes if r != "tiktok")
@@ -267,11 +270,11 @@ def rodar(dry: bool = False) -> dict:
             url = _hospedar(arq, f"{c['tipo']}_{c['id']}.mp4")
         quando = proximo.strftime("%Y-%m-%dT%H:%M:00")
         cheias = [r for r in redes if _enviados_24h(st, r, quando) >= TETO_24H[r]]
-        # Facebook publica na hora (sem agendamento): no mínimo 3 h entre um Reel e outro
+        # Facebook publica na hora (sem agendamento): intervalo mínimo entre um Reel e outro
         ult_fb = max((v["facebook"]["quando"] for v in st.values() if (v.get("facebook") or {}).get("quando")), default="")
         if "facebook" in redes and "facebook" not in cheias and (resumo["facebook"] or (
                 ult_fb and datetime.fromisoformat(quando).replace(tzinfo=BRT)
-                - datetime.fromisoformat(ult_fb).replace(tzinfo=BRT) < timedelta(hours=3))):
+                - datetime.fromisoformat(ult_fb).replace(tzinfo=BRT) < timedelta(hours=FB_INTERVALO_H))):
             cheias.append("facebook")
         for r in cheias:
             item[r] = {"erro": "teto ou intervalo; tenta na próxima rodada"}   # "erro" = volta depois
