@@ -34,7 +34,8 @@ RELEASE_TAG = "ccxp26-ao-vivo"
 BRT = timezone(timedelta(hours=-3))
 GRAPH = "https://graph.facebook.com/v22.0"
 DESDE = "2026-12-03T00:00:00-03:00"
-ATE = datetime(2026, 12, 14, 6, 0, tzinfo=BRT)
+# 07/12: virou o repasse fixo dos vídeos do Tulio (2 por dia, pedido dele) para TikTok, YouTube e Facebook.
+ATE = datetime(2027, 3, 1, 6, 0, tzinfo=BRT)
 # 07/12: a CCXP acabou, mas o repasse segue uma semana como teste dos Reels no Facebook (pedido do
 # Tulio). Depois dela, story não sai mais (a legenda automática fala da CCXP ao vivo).
 FIM_CCXP = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
@@ -42,7 +43,7 @@ FIM_CCXP = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
 # vai para lá; o acervo de 2025 fica pausado de 04 a 06/12 (zernio_retro.PAUSA).
 # 04/12: o YouTube recusou tudo depois de 10 Shorts em 2 h ("uploadLimitExceeded"), então o teto
 # é 10 e só conta o que publicou de fato (_conferir troca o que falhou por "erro" e reenvia).
-TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "10")),
+TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "3")),
             "facebook": int(os.environ.get("CCXP_TETO_FB", "4"))}
 # 07/12: bônus do Facebook (US$ 12) pede 30 Reels de 10 s ou mais de 06 a 12/12; o vídeo do Tulio é o
 # que tem chance de ganhar "visualização qualificada" (o acervo antigo agendado está zerado).

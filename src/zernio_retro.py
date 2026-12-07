@@ -36,7 +36,10 @@ DAYS_AHEAD = int(os.environ.get("RETRO_DAYS_AHEAD", "14"))
 # no YouTube e mediana de 1.973 no TikTok, contra 386 das fotos. No TikTok o 3º vídeo entra
 # no lugar de 2 fotos do acervo (tiktok_photos.py), porque em out/2026 volume alto derrubou a
 # mediana por post. Revisão marcada para 07/12 (tarefa "revisar-volume-morsa").
-SLOTS = {"youtube": ["12:30", "16:30", "19:30"], "tiktok": ["14:00", "17:30", "20:30"]}
+# 07/12/2026 (estudo das redes): no YouTube o acervo repostado fez mediana de 9 views e saiu;
+# o canal recebe só os vídeos do Tulio (2 por dia, pelo repasse). No TikTok fica em 2 por dia,
+# nos horários que renderam (14h e 20h30; o das 17h30 tinha mediana de 213 contra 7.115).
+SLOTS = {"youtube": [], "tiktok": ["14:00", "20:30"]}
 # 04/12/2026: acervo pausado durante a CCXP26 para a cobertura ao vivo (ccxp_live.py) caber
 # no limite de ~15 vídeos/24h do TikTok.
 PAUSA = ("2026-12-04", "2026-12-06")
