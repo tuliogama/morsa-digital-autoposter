@@ -137,6 +137,9 @@ def boletim(snap: dict, antes: dict | None) -> str:
         itens = json.loads(RETRO.read_text(encoding="utf-8"))
         hoje = datetime.now(BRT).strftime("%Y-%m-%d")
         for pl in SLOTS:
+            if not SLOTS[pl]:  # rede sem acervo (ex.: YouTube desde 07/12/2026)
+                out.append(f"Acervo {pl}: desligado")
+                continue
             agendados = sorted(i[pl]["when"] for i in itens if i.get(pl) and i[pl]["when"] >= hoje)
             resta = sum(1 for i in itens if not i.get("skip") and not i.get(pl))
             # último dia com todos os horários cheios, contando de hoje (avulso de data especial não conta)
