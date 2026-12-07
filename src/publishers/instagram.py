@@ -101,7 +101,7 @@ def _create_container(ig_user_id: str, token: str, caption: str, image_url: str)
     }
     # Cross-post para Facebook se pages_manage_posts estiver disponível
     fb_page_id = os.environ.get("FB_PAGE_ID", "")
-    if fb_page_id:
+    if fb_page_id and os.environ.get("FACEBOOK_POSTS", "off") != "off":
         params["publish_to_facebook"] = "true"
         params["facebook_page_id"] = fb_page_id
     result = _post(f"{GRAPH_URL}/{ig_user_id}/media", params)
@@ -695,7 +695,9 @@ def post_to_facebook_page(image_urls: list, caption: str) -> Optional[str]:
     """
     import json as _json
     page_id, token = os.environ.get("FB_PAGE_ID"), os.environ["FB_ACCESS_TOKEN"]
-    if not page_id or os.environ.get("FACEBOOK_POSTS", "on") == "off":
+    # 07/12/2026: espelho de notícia desligado por padrão. Em 30 dias foram 219 posts e 13
+    # interações; o Facebook passa a receber os vídeos do Tulio como Reels (ccxp_live.py).
+    if not page_id or os.environ.get("FACEBOOK_POSTS", "off") == "off":
         return None
     ids = []
     for u in [u for u in image_urls if u][:10]:

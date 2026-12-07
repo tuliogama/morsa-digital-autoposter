@@ -34,12 +34,17 @@ RELEASE_TAG = "ccxp26-ao-vivo"
 BRT = timezone(timedelta(hours=-3))
 GRAPH = "https://graph.facebook.com/v22.0"
 DESDE = "2026-12-03T00:00:00-03:00"
-ATE = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
+ATE = datetime(2026, 12, 14, 6, 0, tzinfo=BRT)
+# 07/12: a CCXP acabou, mas o repasse segue uma semana como teste dos Reels no Facebook (pedido do
+# Tulio). Depois dela, story não sai mais (a legenda automática fala da CCXP ao vivo).
+FIM_CCXP = datetime(2026, 12, 7, 6, 0, tzinfo=BRT)
 # por rede, em 24 h corridas. O TikTok aceita ~15 vídeos/24h pela API e o Cartão das 11h também
 # vai para lá; o acervo de 2025 fica pausado de 04 a 06/12 (zernio_retro.PAUSA).
 # 04/12: o YouTube recusou tudo depois de 10 Shorts em 2 h ("uploadLimitExceeded"), então o teto
 # é 10 e só conta o que publicou de fato (_conferir troca o que falhou por "erro" e reenvia).
-TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "10"))}
+TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": int(os.environ.get("CCXP_TETO_YT", "10")),
+            "facebook": int(os.environ.get("CCXP_TETO_FB", "3"))}
+REDES = ("tiktok", "youtube", "facebook")
 INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
 HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
@@ -134,7 +139,9 @@ def _candidatos() -> list[dict]:
             return True
         if v.get("pulado"):
             return False
-        return any("erro" in (v.get(r) or {}) for r in ("tiktok", "youtube"))
+        if c["tipo"] == "reel" and not v.get("facebook"):       # 07/12: falta o Reel do Facebook
+            return True
+        return any("erro" in (v.get(r) or {}) for r in REDES)
     out = [c for c in out if pendente(c)]
     # reel primeiro (em ordem); story do mais novo para o mais antigo, que é o mais "ao vivo"
     # 04/12: o que está bombando no Instagram (views por hora + envios) sai primeiro
@@ -211,11 +218,15 @@ def rodar(dry: bool = False) -> dict:
     _conferir(st)
     _save(st)
     cands = _candidatos()
-    resumo = {"tiktok": 0, "youtube": 0, "pulados": 0}
+    resumo = {"tiktok": 0, "youtube": 0, "facebook": 0, "pulados": 0}
     duracoes_reels = [v.get("dur") for v in st.values() if v.get("tipo") == "reel" and v.get("dur")]
     proximo = datetime.now(BRT) + timedelta(minutes=2)
     for c in cands:
         item = {"tipo": c["tipo"], "postado_ig": c["quando"].isoformat(timespec="minutes")}
+        if c["tipo"] == "story" and c["quando"] > FIM_CCXP:
+            st[c["id"]] = {**item, "pulado": "story depois da CCXP"}
+            resumo["pulados"] += 1
+            continue
         if not c["url"]:
             item["pulado"] = "a Meta não libera o arquivo (música do Instagram)"
             st[c["id"]] = item
@@ -232,6 +243,10 @@ def rodar(dry: bool = False) -> dict:
                 resumo["pulados"] += 1
                 continue
             redes = ("tiktok", "youtube") if dur <= 179 else ("tiktok",)   # Short vai até 3 min
+            if c["tipo"] == "reel" and dur <= 90:        # Reel do Facebook: só vídeo do Tulio, até 90 s
+                redes += ("facebook",)
+            elif c["tipo"] == "reel":
+                item["facebook"] = {"pulado": "mais de 90 s"}
             # TikTok tem ~15 vídeos/24h: story só entra lá se for "ao vivo" (até 3 h do Instagram)
             if c["tipo"] == "story" and datetime.now(BRT) - c["quando"] > timedelta(hours=3):
                 redes = tuple(r for r in redes if r != "tiktok")
@@ -241,10 +256,10 @@ def rodar(dry: bool = False) -> dict:
                 redes = tuple(r for r in redes if r != "youtube")
                 item["youtube"] = {"pulado": "story não vai ao YouTube"}
             anterior = st.get(c["id"], {})
-            for r in ("tiktok", "youtube"):
-                if (anterior.get(r) or {}).get("id"):
+            for r in REDES:
+                if (anterior.get(r) or {}).get("id") or (anterior.get(r) or {}).get("pulado"):
                     item[r] = anterior[r]
-            redes = tuple(r for r in redes if not (item.get(r) or {}).get("id"))
+            redes = tuple(r for r in redes if not (item.get(r) or {}).get("id") and not (item.get(r) or {}).get("pulado"))
             legenda, titulo = _legenda(c["texto"], c["tipo"] == "story", c["quando"])
             if dry:
                 print(f"[dry] {c['tipo']} {c['quando']:%d/%m %H:%M} {dur:.0f}s {'+'.join(redes)} → {titulo}")
@@ -252,8 +267,14 @@ def rodar(dry: bool = False) -> dict:
             url = _hospedar(arq, f"{c['tipo']}_{c['id']}.mp4")
         quando = proximo.strftime("%Y-%m-%dT%H:%M:00")
         cheias = [r for r in redes if _enviados_24h(st, r, quando) >= TETO_24H[r]]
+        # Facebook publica na hora (sem agendamento): no mínimo 3 h entre um Reel e outro
+        ult_fb = max((v["facebook"]["quando"] for v in st.values() if (v.get("facebook") or {}).get("quando")), default="")
+        if "facebook" in redes and "facebook" not in cheias and (resumo["facebook"] or (
+                ult_fb and datetime.fromisoformat(quando).replace(tzinfo=BRT)
+                - datetime.fromisoformat(ult_fb).replace(tzinfo=BRT) < timedelta(hours=3))):
+            cheias.append("facebook")
         for r in cheias:
-            item[r] = {"erro": "teto de 24 h; tenta na próxima rodada"}   # "erro" = volta depois
+            item[r] = {"erro": "teto ou intervalo; tenta na próxima rodada"}   # "erro" = volta depois
         redes = tuple(r for r in redes if r not in cheias)
         if not redes:
             st[c["id"]] = {**st.get(c["id"], {}), **item}
@@ -261,11 +282,15 @@ def rodar(dry: bool = False) -> dict:
             continue
         for rede in redes:
             try:
-                if rede == "tiktok":
+                if rede == "facebook":
+                    from publishers import facebook
+                    r = facebook.post_reel(url, legenda)
+                    r = {**r, "ok": True}
+                elif rede == "tiktok":
                     r = tiktok.post_video(url, legenda, scheduled_for=quando)
                 else:
                     r = youtube.post_short(url, legenda, titulo, scheduled_for=quando)
-                item[rede] = {"id": r.get("id"), "quando": quando}
+                item[rede] = {"id": r.get("id"), "quando": quando, **({"ok": True} if r.get("ok") else {})}
                 resumo[rede] += 1
             except Exception as e:
                 item[rede] = {"erro": str(e)[:150]}
@@ -295,7 +320,7 @@ def _juntar(a: dict, b: dict) -> dict:
             out[k] = vb
             continue
         m = {**vb, **va}
-        for r in ("tiktok", "youtube"):
+        for r in REDES:
             ra, rb = va.get(r) or {}, vb.get(r) or {}
             if rb.get("id") and not ra.get("id") and ra.get("falhou") != rb["id"]:
                 m[r] = rb
