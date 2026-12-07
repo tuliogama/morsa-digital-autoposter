@@ -1017,7 +1017,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=Ql63IfPSMCw",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Ql63IfPSMCw_ig.mp4",
     "added_at": "2026-10-07T03:11:14.796892-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 43,
     "layout": "vertical",
@@ -1038,7 +1038,10 @@
         31.3,
         50.5
       ]
-    ]
+    ],
+    "posted_at": "2026-12-07T11:03:35.985200-03:00",
+    "media_id": "18081853076430029",
+    "ig_format": "pergunta"
   },
   {
     "video_id": "OjtAiXZ4WwQ",
