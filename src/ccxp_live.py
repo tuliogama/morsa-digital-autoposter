@@ -48,6 +48,7 @@ TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": 
 # 07/12: bônus do Facebook (US$ 12) pede 30 Reels de 10 s ou mais de 06 a 12/12; o vídeo do Tulio é o
 # que tem chance de ganhar "visualização qualificada" (o acervo antigo agendado está zerado).
 FB_INTERVALO_H = float(os.environ.get("CCXP_FB_INTERVALO_H", "2"))
+AUTO_FB_DESDE = datetime(2026, 12, 7, 8, 0, tzinfo=BRT)
 REDES = ("tiktok", "youtube", "facebook")
 INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
 HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
@@ -247,10 +248,12 @@ def rodar(dry: bool = False) -> dict:
                 resumo["pulados"] += 1
                 continue
             redes = ("tiktok", "youtube") if dur <= 179 else ("tiktok",)   # Short vai até 3 min
-            if c["tipo"] == "reel" and 10 <= dur <= 90:  # Reel do Facebook: vídeo do Tulio, 10 a 90 s (bônus pede 10 s)
+            # 07/12 ~9h: o Tulio ligou o compartilhamento automático do Instagram para o Facebook (conta no
+            # bônus de US$ 50). Reel novo já chega lá sozinho; o repasse manda só os da CCXP, de antes disso.
+            if c["tipo"] == "reel" and 10 <= dur <= 90 and c["quando"] < AUTO_FB_DESDE:
                 redes += ("facebook",)
             elif c["tipo"] == "reel":
-                item["facebook"] = {"pulado": "fora de 10 a 90 s"}
+                item["facebook"] = {"pulado": "fora de 10 a 90 s" if not 10 <= dur <= 90 else "vai pelo compartilhamento do Instagram"}
             # TikTok tem ~15 vídeos/24h: story só entra lá se for "ao vivo" (até 3 h do Instagram)
             if c["tipo"] == "story" and datetime.now(BRT) - c["quando"] > timedelta(hours=3):
                 redes = tuple(r for r in redes if r != "tiktok")
