@@ -2715,24 +2715,24 @@
    "tap_forward": 22,
    "tap_back": 1
   },
-  "insights_at": "2026-12-07T15:48:35-03:00"
+  "insights_at": "2026-12-07T16:49:52-03:00"
  },
  {
   "media_id": "18081853076430029",
   "story_id": "18122750770772545",
   "at": "2026-12-07T12:04:15-03:00",
   "insights": {
-   "reach": 17,
-   "views": 21,
+   "reach": 20,
+   "views": 23,
    "replies": 1,
    "shares": 0,
    "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 13,
-   "swipe_forward": 2,
+   "tap_forward": 14,
+   "swipe_forward": 3,
    "tap_exit": 3
   },
-  "insights_at": "2026-12-07T15:48:35-03:00"
+  "insights_at": "2026-12-07T16:49:52-03:00"
  }
 ]
