@@ -1054,7 +1054,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=OjtAiXZ4WwQ",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/OjtAiXZ4WwQ_ig.mp4",
     "added_at": "2026-10-07T03:13:00.460863-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 44,
     "layout": "vertical",
@@ -1065,7 +1065,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/OjtAiXZ4WwQ.mp4",
-    "ig_hook": "The Deep merece mais destaque?"
+    "ig_hook": "The Deep merece mais destaque?",
+    "posted_at": "2026-12-08T11:02:22.679734-03:00",
+    "media_id": "18087949145366961",
+    "ig_format": "cartao",
+    "tiktok_id": "6b180deffecbba175c3acef0",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b180e02fbbc4275ff033c7d",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=5R9p2SLDJtg"
   },
   {
     "video_id": "X2o3YWLeXgc",
