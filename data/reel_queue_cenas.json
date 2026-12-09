@@ -1182,7 +1182,9 @@
     "kind": "cena",
     "plan_order": 49,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "A dublagem do Minecraft em português salvou a cena do frango montado. Marca aquele amigo que vai rir junto.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_cartao.mp4"
   },
   {
     "video_id": "cKCjqbOMHfI",
