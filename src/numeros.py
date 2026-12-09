@@ -141,6 +141,9 @@ def boletim(snap: dict, antes: dict | None) -> str:
                 out.append(f"Acervo {pl}: desligado")
                 continue
             agendados = sorted(i[pl]["when"] for i in itens if i.get(pl) and i[pl]["when"] >= hoje)
+            if pl == "youtube":  # desde 09/12/2026: só entra o que passou de 1.000 views no TikTok
+                out.append(f"Acervo youtube: {len(agendados)} agendados (só vídeo com 1.000+ views no TikTok, 1 por dia)")
+                continue
             resta = sum(1 for i in itens if not i.get("skip") and not i.get(pl))
             # último dia com todos os horários cheios, contando de hoje (avulso de data especial não conta)
             por_dia = {}

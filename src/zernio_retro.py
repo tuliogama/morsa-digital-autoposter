@@ -40,7 +40,12 @@ DAYS_AHEAD = int(os.environ.get("RETRO_DAYS_AHEAD", "14"))
 # 07/12/2026 (estudo das redes): no YouTube o acervo repostado fez mediana de 9 views e saiu;
 # o canal recebe só os vídeos do Tulio (2 por dia, pelo repasse). No TikTok fica em 2 por dia,
 # nos horários que renderam (14h e 20h30; o das 17h30 tinha mediana de 213 contra 7.115).
-SLOTS = {"youtube": [], "tiktok": ["14:00", "20:30"]}
+# 09/12/2026 (Tulio, sem vídeo novo gravado): "religa e coloca só o que deu certo lá". O YouTube
+# volta com 1 por dia, às 19h30, e só recebe vídeo do acervo que já provou no TikTok: 1.000+ views
+# depois de 48 h lá. No 1º lote (29/11 a 03/12) só 3 de 14 passaram de mil views no YouTube.
+SLOTS = {"youtube": ["19:30"], "tiktok": ["14:00", "20:30"]}
+YT_MIN_TIKTOK_VIEWS = int(os.environ.get("RETRO_YT_MIN_VIEWS", "1000"))
+YT_MIN_HOURS = 48
 # 04/12/2026: acervo pausado durante a CCXP26 para a cobertura ao vivo (ccxp_live.py) caber
 # no limite de ~15 vídeos/24h do TikTok.
 PAUSA = ("2026-12-04", "2026-12-06")
@@ -159,6 +164,30 @@ def _host(item: dict) -> str:
     return f"https://github.com/{REPO}/releases/download/{RELEASE_TAG}/retro_{item['ig_id']}.mp4"
 
 
+def _tiktok_views() -> dict:
+    """Views no TikTok de cada post feito pela Zernio, pelo id do post (analytics, todas as páginas)."""
+    views, page, pages = {}, 1, 1
+    while page <= pages and page <= 10:
+        req = urllib.request.Request(f"https://zernio.com/api/v1/analytics?platform=tiktok&limit=100&page={page}",
+                                     headers={"Authorization": f"Bearer {os.environ['ZERNIO_API_KEY']}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.loads(r.read())
+        for p in data.get("posts", []):
+            views[p.get("latePostId") or p["_id"]] = (p.get("analytics") or {}).get("views", 0)
+        pages = (data.get("pagination") or {}).get("pages", 1)
+        page += 1
+    return views
+
+
+def _provou_no_tiktok(item: dict, views: dict, now: datetime) -> bool:
+    tt = item.get("tiktok")
+    if not tt:
+        return False
+    if datetime.fromisoformat(tt["when"]).replace(tzinfo=BRT) > now - timedelta(hours=YT_MIN_HOURS):
+        return False
+    return views.get(tt["id"], 0) >= YT_MIN_TIKTOK_VIEWS
+
+
 def schedule(days: int = DAYS_AHEAD) -> dict:
     from publishers import tiktok, youtube
     items = _load()
@@ -166,6 +195,12 @@ def schedule(days: int = DAYS_AHEAD) -> dict:
     taken = {pl: {i[pl]["when"] for i in items if i.get(pl)} for pl in SLOTS}
     stats = {"youtube": 0, "tiktok": 0, "pulados": 0}
     live = {"youtube": youtube.enabled(), "tiktok": tiktok.enabled()}
+    tt_views = {}
+    if live["youtube"] and SLOTS["youtube"]:
+        try:
+            tt_views = _tiktok_views()
+        except Exception as e:  # sem dados do TikTok, o YouTube não recebe nada nesta rodada
+            logger.warning(f"views do TikTok indisponíveis, YouTube fica para a próxima: {e}")
     for offset in range(days + 1):
         day = (now + timedelta(days=offset)).date()
         if PAUSA[0] <= str(day) <= PAUSA[1]:
@@ -179,6 +214,8 @@ def schedule(days: int = DAYS_AHEAD) -> dict:
                     continue
                 for item in items:
                     if item.get("skip") or item.get(pl):
+                        continue
+                    if pl == "youtube" and not _provou_no_tiktok(item, tt_views, now):
                         continue
                     try:
                         if not item.get("asset_url"):
