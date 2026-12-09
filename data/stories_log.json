@@ -2769,7 +2769,7 @@
    "tap_exit": 3,
    "tap_forward": 21
   },
-  "insights_at": "2026-12-08T21:29:37-03:00"
+  "insights_at": "2026-12-08T22:10:47-03:00"
  },
  {
   "media_id": "18087949145366961",
@@ -2788,7 +2788,7 @@
    "tap_exit": 4,
    "tap_back": 1
   },
-  "insights_at": "2026-12-08T21:29:37-03:00"
+  "insights_at": "2026-12-08T22:10:47-03:00"
  },
  {
   "media_id": "17876620815643453",
@@ -2796,7 +2796,7 @@
   "at": "2026-12-08T18:07:24-03:00",
   "insights": {
    "reach": 10,
-   "views": 10,
+   "views": 12,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -2805,6 +2805,6 @@
    "tap_forward": 8,
    "tap_exit": 2
   },
-  "insights_at": "2026-12-08T21:29:37-03:00"
+  "insights_at": "2026-12-08T22:10:47-03:00"
  }
 ]
