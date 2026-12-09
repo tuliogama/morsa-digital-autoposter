@@ -386,13 +386,16 @@ def _format_ab(now: datetime) -> list[str]:
                 m = {d["name"]: d["values"][0]["value"] for d in json.loads(r.read()).get("data", [])}
         except Exception:
             continue
-        groups[fmt].append(m)
+        # o reel_queue também grava "proprio", "cru" e o sufixo "_teste" (reel de teste do
+        # Instagram, que só aparece para quem não segue): cada um vira uma linha própria
+        groups.setdefault(fmt, []).append(m)
     if not any(groups.values()):
         return []
     lines = ["", "## Teste do Cartão Morsa (reel das 11h, até 12/12/2026)", "",
              "| Formato | Reels | Views (mediana) | Alcance (mediana) | Envios por mil de alcance |",
              "|---|---|---|---|---|"]
-    for name, ms in groups.items():
+    for fmt, ms in groups.items():
+        name = fmt.replace("_teste", " (reel de teste)")
         if not ms:
             lines.append(f"| {name} | 0 | - | - | - |")
             continue
