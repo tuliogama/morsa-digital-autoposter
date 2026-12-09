@@ -1133,7 +1133,7 @@
     "description": "Inscreva-se no canal do YouTube: https://bit.ly/35FaAo8 \n\nSobre o #PrimeVideo: Assine Prime Video para assistir a filmes e séries populares, incluindo Amazon Originals premiados. Além de um catálogo cheio de títulos, membros Prime têm acesso a benefícios, como frete GRÁTIS e rápido em milhares de produtos na Amazon.com.br, músicas sem anúncios na Amazon Music, Prime Gaming na Twitch e e-books e revistas no Prime Reading. Tudo na mesma assinatura, por apenas R$ 14,90/mês. Teste Grátis por 30 dias. \n\nSiga nossas redes sociais: \n\nInstagram: https://www.instagram.com/primevideobr/ \n\nFacebook: https://www.facebook.com/PrimeVideoBR/ \n\nTwitter: https://twitter.com/PrimeVideoBR \n\nTikTok: https://www",
     "published": "2026-07-29",
     "youtube_url": "https://www.youtube.com/watch?v=TG16ToqT1HM",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM_ig.mp4",
     "added_at": "2026-10-07T04:33:48.283716-03:00",
     "posted": false,
     "kind": "cena",
@@ -1141,7 +1141,12 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Marca aquele amigo que já viu Shrek mais vezes do que consegue contar",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM_cartao.mp4",
+    "caption": "O Burro é o melhor personagem de Shrek ou você tá sendo ingênuo?\n\nÉ impossível não rir da voz e da energia dele.\nToda vez que ele abre a boca, a cena ganha uma vida nova.\nÉ aquele tipo de momento que nunca perde o efeito.\n\nComenta aí qual frase do Burro é a sua favorita.\n\nVídeo: Prime Video Brasil (canal oficial no YouTube)\n\n#Shrek #Burro #DreamWorks #Animação #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM.mp4",
+    "ig_hook": "Shrek ainda te faz rir?"
   },
   {
     "video_id": "FVpUp6uzcKk",
@@ -3133,5 +3138,30 @@
     "ig_hook": "Caramelo nos bastidores: qual cena te fez sorrir?",
     "posted_at": "2026-11-25T11:46:58.581343-03:00",
     "media_id": "18088661327539000"
+  },
+  {
+    "video_id": "v_JDHZnjf3s",
+    "title": "Stranger Things: Edição Especial VHS",
+    "channel": "Netflix Brasil",
+    "channel_id": "UCc1l5mTmAv2GC_PXrBpqyKQ",
+    "category": "series",
+    "description": "Um presentinho da Family Video 📼\n\nStranger Things: Edição Especial VHS já está disponível. Para assistir a essa versão da 1ª temporada, é só pesquisar por \"Stranger Things VHS\" na Netflix.\n\nAssista na Netflix: https://www.netflix.com/title/81297917\n\nInscreva-se: https://bit.ly/31ynwtw\n\nSobre a Netflix:\nA Netflix é um dos principais serviços de entretenimento do mundo com um vasto catálogo de séries, filmes, jogos e eventos ao vivo disponíveis em diversos idiomas. Nossos assinantes podem assistir, pausar e voltar a um título quantas vezes quiserem, onde quer que estejam, e alterar o plano a qualquer momento.\n\nStranger Things: Edição Especial VHS\nhttps://www.youtube.com/@NetflixBrasil\n\nVecna s",
+    "published": "2026-07-15",
+    "youtube_url": "https://www.youtube.com/watch?v=v_JDHZnjf3s",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s_ig.mp4",
+    "added_at": "2026-12-07T23:48:09.568587-03:00",
+    "posted": false,
+    "kind": "cena",
+    "plan_order": 35,
+    "hook_text": null,
+    "layout": "vertical",
+    "lang": "pt",
+    "caption": "A edição VHS da 1ª temporada de Stranger Things te pegou de surpresa?\n\nRelembre essa versão especial que a Family Video preparou para os fãs.\nÉ aquele clima retrô que a gente adora ver na tela.\nSó pesquisar \"Stranger Things VHS\" na Netflix para assistir.\n\nComenta aí qual cena da temporada 1 nunca sai da sua cabeça.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#StrangerThings #NetflixBrasil #FamilyVideo #UpsideDown #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s.mp4",
+    "ig_hook": "Stranger Things vale a pena no VHS?",
+    "cartao_text": "Quem aí ainda guarda o VHS da primeira temporada de Stranger Things? Marca seu amigo!",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s_cartao.mp4"
   }
 ]

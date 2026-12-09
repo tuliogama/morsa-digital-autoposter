@@ -1885,7 +1885,11 @@
     "theme": "vingadores",
     "layout": "horizontal",
     "lang": "pt",
-    "reprocessed": "179s em 24/11/2026"
+    "reprocessed": "179s em 24/11/2026",
+    "caption_style": "padrao",
+    "caption": "Que memória afetiva essa, né? Ver esse teaser de Vingadores: Guerra Infinita me faz lembrar da ansiedade absurda que a gente sentia na época.\n\nEsse filme marca o ápice da Era Infinity Saga, unindo décadas de histórias dos quadrinhos em uma única jornada que redefiniu o que era possível no cinema de super-heróis. Foi o momento em que a Marvel mostrou que ousaria sacrificar tudo pela história, criando o maior confronto já visto no Universo Cinematográfico.\n\nQual foi a sua primeira reação quando esse trailer finalmente apareceu? Você já sabia o que esperar ou ficou no escuro até o último segundo?\n\nVídeo: Marvel Brasil (canal oficial no YouTube)\n\n#Vingadores #GuerraInfinita #Marvel #Thanos #MCU",
+    "caption_check": "ok",
+    "caption_problems": []
   },
   {
     "video_id": "spJoZReeIeQ",
@@ -3716,6 +3720,27 @@
     "lang": "pt",
     "caption_style": "padrao",
     "caption": "Homem de Ferro tem jogo solo e o trailer já deixou a gente sem fôlego.\n\nNão é só mais um título da Marvel no PS5, é a chance de vestir a armadura e sentir o peso da responsabilidade de Tony Stark. A promessa de forjar, voar e lutar com uma história inédita cheia de vilões lendários é o que faz o hype disparar.\n\nVocê prefere focar na customização da armadura ou no combate aéreo?\n\nVídeo: PlayStation Brasil (canal oficial no YouTube)\n\n#IronMan #MarvelsIronMan #PS5 #GamerBR #Marvel",
+    "caption_check": "ok",
+    "caption_problems": []
+  },
+  {
+    "video_id": "GBmLNRQM9xs",
+    "title": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+    "channel": "Sony Pictures Brasil",
+    "channel_id": "UC9NXpIA01HVRhYgcEbs80Nw",
+    "category": "marvel",
+    "description": "Miles Morales está de volta no capítulo final da saga \"Aranhaverso\" — vencedora do Oscar® e produzida pela Sony Pictures Animation — em “Homem-Aranha: Além do Aranhaverso”.\n\nPerseguido pela Sociedade-Aranha de Miguel O’Hara e sem saber se pode confiar nos amigos que antes estavam ao seu lado, Miles se vê preso em um universo onde fica cara a cara com o Gatuno — uma versão alternativa de si mesmo que nunca se tornou o Homem-Aranha. Com a vida de seu pai em jogo, Miles precisa encontrar o caminho de volta para casa e lutar para mudar um futuro que ele se recusa a aceitar como já definido. Expandindo, mais uma vez, os limites do que é possível na animação, “Homem-Aranha: Além do Aranhaverso” te",
+    "published": "2026-12-07T15:08:23+00:00",
+    "youtube_url": "https://www.youtube.com/watch?v=GBmLNRQM9xs",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/GBmLNRQM9xs.mp4",
+    "added_at": "2026-12-07T23:45:39.647225-03:00",
+    "posted": false,
+    "kind": "fresh",
+    "hook_text": null,
+    "layout": "horizontal",
+    "lang": "pt",
+    "caption_style": "eu",
+    "caption": "Ver o Miles Morales de novo me dá aquela sensação de que o chão tá firme, mas e se desta vez ele realmente não conseguir voltar pra casa?\n\nA Sony Pictures Animation levou a animação a um nível que a gente nem sabia que existia, e agora temos o capítulo final da saga Aranhaverso, vencedora do Oscar. A tensão aqui é brutal: ele tá perseguido por Miguel O'Hara e precisa lidar com uma versão alternativa de si mesmo que nunca virou herói. É o encontro entre quem ele é e quem ele poderia ter sido, tudo em jogo.\n\nVai ser um alívio ver ele resolver tudo isso ou a gente vai chorar com o desfecho?\n\nVídeo: Sony Pictures Brasil (canal oficial no YouTube)\n\n#SpiderManAcrossTheSpiderVerse #MilesMorales #SonyPicturesAnimation #Aranhaverso #SpiderMan",
     "caption_check": "ok",
     "caption_problems": []
   }
