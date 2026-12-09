@@ -281,10 +281,27 @@ def _pt_subtitles(video_id: str, workdir: str) -> str | None:
     return str(found[0]) if found else None
 
 
+_BOLD_FONTS = (
+    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",       # macOS
+    "C:/Windows/Fonts/arialbd.ttf",                             # Windows
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",     # Linux (GitHub Actions)
+    str(Path(__file__).resolve().parent.parent / "assets" / "fonts" / "Montserrat.ttf"),
+)
+
+
+def _bold_font(size: int):
+    """Arial Bold no Mac e no Windows; nas outras máquinas, a primeira que existir."""
+    from PIL import ImageFont
+    for path in _BOLD_FONTS:
+        if os.path.exists(path):
+            return ImageFont.truetype(path, size)
+    raise OSError("nenhuma fonte bold encontrada: " + ", ".join(_BOLD_FONTS))
+
+
 def _render_cues(srt_path: str, workdir: str) -> list[tuple[str, float, float]]:
     """Desenha cada fala num PNG (o ffmpeg do Homebrew não tem filtro de legenda)."""
     from PIL import Image, ImageDraw, ImageFont
-    font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 46)
+    font = _bold_font(46)
 
     def secs(t: str) -> float:
         h, m, rest = t.strip().split(":")
@@ -322,7 +339,7 @@ def _render_cues(srt_path: str, workdir: str) -> list[tuple[str, float, float]]:
 def _render_hook(text: str, workdir: str) -> str:
     """Faixa com a pergunta ao fã (branco sobre tarja preta translúcida), 1080 de largura."""
     from PIL import Image, ImageDraw, ImageFont
-    font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 62)
+    font = _bold_font(62)
     rows, row = [], ""
     for w in text.split():
         if font.getlength(f"{row} {w}".strip()) > 900 and row:

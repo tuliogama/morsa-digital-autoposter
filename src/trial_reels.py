@@ -18,6 +18,7 @@ import logging
 import os
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -155,7 +156,7 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "due":
-        lock = Path("/tmp/morsa_trial.lock")
+        lock = Path(tempfile.gettempdir()) / "morsa_trial.lock"
         if (lock.exists() and time.time() - lock.stat().st_mtime < 900) or not is_due():
             return
         lock.touch()

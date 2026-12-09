@@ -15,6 +15,7 @@ import json
 import logging
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -143,7 +144,7 @@ def _host(item: dict) -> str:
         dur = float(probe[1])
         if h <= w or dur > 179:
             raise ValueError(f"não serve para Short ({w}x{h}, {dur:.0f}s)")
-        r = subprocess.run(["nice", "-n", "15", "ffmpeg", "-y", "-i", src, "-vf",
+        r = subprocess.run((["nice", "-n", "15"] if shutil.which("nice") else []) + ["ffmpeg", "-y", "-i", src, "-vf",
                             "scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,"
                             "pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,unsharp=5:5:0.6,setsar=1",
                             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",

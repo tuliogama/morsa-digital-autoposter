@@ -4,7 +4,7 @@
 # PUBLICAÇÃO é do GitHub (workflow reel-queue.yml): com a fila cheia, o Mac
 # pode ficar dias desligado.
 
-cd /Users/tuliogama/Code/Omni/morsa-digital-autoposter
+cd "$HOME/Code/Omni/morsa-digital-autoposter" || exit 1
 
 # launchd não herda o PATH do shell — fixa o Homebrew (python3.14, yt-dlp, ffmpeg, gh)
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:$PATH"
@@ -16,7 +16,7 @@ mkdir -p logs
 
 # Roda de madrugada (23h30, 1h30, 3h30, 5h30) para não pesar no Mac durante o dia.
 # Mantém o Mac acordado só enquanto este script estiver rodando.
-caffeinate -i -w $$ &
+command -v caffeinate >/dev/null && caffeinate -i -w $$ &   # só no Mac; no Windows o plano de energia não suspende
 
 # Uma rodada por vez: duas ao mesmo tempo sobrescrevem a fila uma da outra.
 LOCK=/tmp/morsa_reel.lock
@@ -36,7 +36,7 @@ set +a
 
 {
   # yt-dlp velho quebra em silêncio quando o YouTube muda (403 no download)
-  brew upgrade yt-dlp >/dev/null 2>&1 || true
+  brew upgrade yt-dlp >/dev/null 2>&1 || python3 -m pip install -q -U yt-dlp >/dev/null 2>&1 || true   # Mac: brew; Windows: pip
 
   git pull -q --rebase --autostash origin main || echo "pull falhou — segue com a fila local"
 

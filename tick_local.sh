@@ -43,10 +43,10 @@ check() {  # check <repo-dir> <feed|reel|story> → 0 se há algo devido
 }
 
 # Reel de teste do Morsa (só para não seguidores, 01/12/2026): publica direto daqui, é só API
-M=/Users/tuliogama/Code/Omni/morsa-digital-autoposter
+M="$HOME/Code/Omni/morsa-digital-autoposter"
 ( cd "$M" && set -a && . ./.env.secrets && set +a && python3 src/trial_reels.py due ) >> "$M/logs/trial_reels.log" 2>&1
 
-for dir in /Users/tuliogama/Code/Omni/morsa-digital-autoposter /Users/tuliogama/Code/Omni/ordem-sith-autoposter; do
+for dir in "$HOME/Code/Omni/morsa-digital-autoposter" "$HOME/Code/Omni/ordem-sith-autoposter"; do
   [ -f "$dir/.env.secrets" ] || continue
   check "$dir" feed  && fire "$dir" feed  auto-post.yml -f mode=feed -f gate=true
   check "$dir" reel  && fire "$dir" reel  reel-queue.yml
