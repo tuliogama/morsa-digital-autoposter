@@ -3152,7 +3152,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=v_JDHZnjf3s",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s_ig.mp4",
     "added_at": "2026-12-07T23:48:09.568587-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 35,
     "hook_text": null,
@@ -3164,6 +3164,15 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s.mp4",
     "ig_hook": "Stranger Things vale a pena no VHS?",
     "cartao_text": "Quem aí ainda guarda o VHS da primeira temporada de Stranger Things? Marca seu amigo!",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/v_JDHZnjf3s_cartao.mp4",
+    "posted_at": "2026-12-09T11:02:40.848141-03:00",
+    "media_id": "18135940324838535",
+    "ig_format": "cartao",
+    "tiktok_id": "6b195f81639195cb437ee9fb",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b195fc4c1213f61f83ae33a",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=KnCQLovPbZA"
   }
 ]
