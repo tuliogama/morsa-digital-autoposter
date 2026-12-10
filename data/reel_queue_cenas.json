@@ -1087,7 +1087,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=X2o3YWLeXgc",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/X2o3YWLeXgc_ig.mp4",
     "added_at": "2026-10-07T03:16:14.942421-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 45,
     "layout": "vertical",
@@ -1098,7 +1098,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/X2o3YWLeXgc.mp4",
-    "ig_hook": "Toph com a voz da Bia Menezes: você já tinha visto?"
+    "ig_hook": "Toph com a voz da Bia Menezes: você já tinha visto?",
+    "posted_at": "2026-12-10T11:03:08.719944-03:00",
+    "media_id": "17946253644392113",
+    "ig_format": "cartao",
+    "tiktok_id": "6b1ab11da10a579a4be4c455",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b1ab1b59a8fea1961f2961a",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=Dwpir_Rn82o"
   },
   {
     "video_id": "KrIR5SM7_I0",
