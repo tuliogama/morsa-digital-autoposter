@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 09/12/2026 10:02 BRT
+# Fila de reels @morsadigital — 09/12/2026 23:35 BRT
 
 ## cenas — a partir das 11h
 
-83 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 09/12 — Stranger Things: Edição Especial VHS
-Netflix Brasil · vertical · pt · legenda: ok
-
-```
-A edição VHS da 1ª temporada de Stranger Things te pegou de surpresa?
-
-Relembre essa versão especial que a Family Video preparou para os fãs.
-É aquele clima retrô que a gente adora ver na tela.
-Só pesquisar "Stranger Things VHS" na Netflix para assistir.
-
-Comenta aí qual cena da temporada 1 nunca sai da sua cabeça.
-
-Vídeo: Netflix Brasil (canal oficial no YouTube)
-
-#StrangerThings #NetflixBrasil #FamilyVideo #UpsideDown #MorsaDigital
-```
+82 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 10/12 — Mãe e filha dublaram Toph em Avatar
 Netflix Brasil · vertical · pt · legenda: ok
@@ -73,10 +56,20 @@ Vídeo: Prime Video Brasil (canal oficial no YouTube)
 ```
 
 ### 13/12 — O MUNDO FICOU EM FESTA DEPOIS DESSA CENA DO JOFFREY EM #GOT! 😉
-HBO Brasil · vertical · pt · legenda: ainda não gerada
+HBO Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Essa cena do Joffrey é a sua favorita ou só o caos?
+
+Aquele momento que virou lenda entre os fãs.
+Tem gente até hoje comentando e celebrando o impacto disso.
+É o tipo de cena que marca época na série.
+
+Qual é a sua reação a essa parte da trama?
+
+Vídeo: HBO Brasil (canal oficial no YouTube)
+
+#GameOfThrones #Joffrey #HBO #CulturaPop #MorsaDigital
 ```
 
 ### 14/12 — Dublagens do filme de MINECRAFT: QUAL FICOU MELHOR?

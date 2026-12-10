@@ -1157,7 +1157,7 @@
     "description": "Boatos que algumas pessoas estão celebrando até hoje. 😉",
     "published": "2025-09-22",
     "youtube_url": "https://www.youtube.com/watch?v=FVpUp6uzcKk",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk_ig.mp4",
     "added_at": "2026-10-07T04:36:14.880081-03:00",
     "posted": false,
     "kind": "cena",
@@ -1165,7 +1165,12 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Alguém aqui sentiu pena do Joffrey em Game of Thrones? Pode falar",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk_cartao.mp4",
+    "caption": "Essa cena do Joffrey é a sua favorita ou só o caos?\n\nAquele momento que virou lenda entre os fãs.\nTem gente até hoje comentando e celebrando o impacto disso.\nÉ o tipo de cena que marca época na série.\n\nQual é a sua reação a essa parte da trama?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #Joffrey #HBO #CulturaPop #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk.mp4",
+    "ig_hook": "Essa cena do Joffrey é a sua favorita ou só o caos?"
   },
   {
     "video_id": "-XwI8PkthCk",
@@ -1201,7 +1206,9 @@
     "kind": "cena",
     "plan_order": 50,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Guilherme Briggs e Marco Ribeiro vão dar voz aos novos brinquedos no Toy Story 5.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI_cartao.mp4"
   },
   {
     "video_id": "NApX78AMq28",
