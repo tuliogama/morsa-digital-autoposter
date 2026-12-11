@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 11/12/2026 03:33 BRT
+# Fila de reels @morsadigital — 11/12/2026 05:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -667,7 +667,7 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 14 | a revisar: 3 | dias sem reel no calendário: 0
+136 na fila | legendas ok: 15 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 11/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
 PlayStation Brasil · vertical · pt · legenda: ok
@@ -729,14 +729,14 @@ Vídeo: Marvel Brasil (canal oficial no YouTube)
 ```
 
 ### 16/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
-Marvel Brasil · horizontal · pt · legenda: revisar (detalhe sem base: Doutor Destino em ação; detalhe sem base: filme nos cinemas em dezembro de 2026)
+Marvel Brasil · horizontal · pt · legenda: ok
 
 ```
-Esse teaser me pegou de surpresa e me deixou com um frio na barriga que eu não sentia há anos. Quem mais sentiu esse arrepio ao ver o Doutor Destino em ação?
+Eu ainda tô trêmulo só de lembrar desse teaser, e você?
 
-O encontro que não sabíamos que precisávamos tanto. Com o filme nos cinemas em dezembro de 2026, a ansiedade tá a mil e a comunidade tá dividida entre a expectativa e o medo de decepcionar.
+A Marvel finalmente uniu as pontas soltas das últimas fases, e ver o Doutor Destino no centro de tudo muda completamente o peso da saga. É aquele encontro que a gente sentia que faltava para fechar o ciclo com a força que a franquia merece.
 
-Qual foi a primeira cena desse material que mais te fez segurar a respiração?
+Você já parou pra pensar em qual cena desse teaser ficou gravada na sua memória?
 
 Vídeo: Marvel Brasil (canal oficial no YouTube)
 
