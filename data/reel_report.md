@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 10/12/2026 05:38 BRT
+# Fila de reels @morsadigital — 10/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-82 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 10/12 — Mãe e filha dublaram Toph em Avatar
-Netflix Brasil · vertical · pt · legenda: ok
-
-```
-Toph com a voz da Bia Menezes: você já tinha visto?
-
-Ver a mãe e a filha assumindo o mesmo personagem na versão animada e em Avatar: O Último Mestre do Ar é um detalhe que muda tudo.
-É esse tipo de nostalgia que faz a gente relembrar cada momento da garota cega que era a melhor terremotista do mundo.
-Essa troca de gerações na dublagem te pegou de surpresa?
-
-Comenta aqui: qual foi a primeira vez que você percebeu a voz da Toph?
-
-Vídeo: Netflix Brasil (canal oficial no YouTube)
-
-#Avatar #TophBeifong #Aang #AvatarOUltimoMestreDoAr #MorsaDigital
-```
+81 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 11/12 — NÓS. SOMOS. VENOM 😀 NÓS. ESTAMOS. NA. M*RD* 🙃
 Sony Pictures Brasil · vertical · pt · legenda: ok
@@ -73,10 +56,19 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 14/12 — Dublagens do filme de MINECRAFT: QUAL FICOU MELHOR?
-Netflix Brasil · vertical · pt · legenda: ainda não gerada
+Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: filme de MINECRAFT; detalhe sem base: Chicken Jockey" em espanhol, inglês ou português: qual dublagem entregou mais?; detalhe sem base: Comparar o mesmo momento em três idiomas)
 
 ```
-(gerada na hora da publicação)
+Qual dublagem do Chicken Jockey você acha que entregou mais?
+
+Comparar o mesmo momento em três idiomas é o tipo de conteúdo que faz a gente rever a cena mais vezes do que deveria.
+Tem aquele detalhe na voz ou na entonação que muda completamente a vibe da criatura.
+
+Comenta aí qual idioma te surpreendeu mais.
+
+Vídeo: Netflix Brasil (canal oficial no YouTube)
+
+#Minecraft #ChickenJockey #UmFilmeMinecraft #NetflixBrasil #MorsaDigital
 ```
 
 ### 15/12 — Toy Story 5 | Dubladores

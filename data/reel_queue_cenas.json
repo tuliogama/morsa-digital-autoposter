@@ -1190,7 +1190,7 @@
     "description": "Coloquei lado a lado a clássica cena de Um Filme Minecraft para comparar em 3 idiomas\n\"Chicken Jockey\" em espanhol, inglês ou português: qual dublagem entregou mais? 🐔\n\nAssista na Netflix: https://www.netflix.com\n\nInscreva-se: https://bit.ly/31ynwtw\n\nSobre a Netflix:\nA Netflix é um dos principais serviços de entretenimento do mundo com um vasto catálogo de séries, filmes, jogos e eventos ao vivo disponíveis em diversos idiomas. Nossos assinantes podem assistir, pausar e voltar a um título quantas vezes quiserem, onde quer que estejam, e alterar o plano a qualquer momento.\n\nDublagens do filme de MINECRAFT: QUAL FICOU MELHOR?\nhttps://www.youtube.com/@NetflixBrasil",
     "published": "2026-09-26",
     "youtube_url": "https://www.youtube.com/watch?v=-XwI8PkthCk",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_ig.mp4",
     "added_at": "2026-10-07T04:38:00.771981-03:00",
     "posted": false,
     "kind": "cena",
@@ -1198,7 +1198,16 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "A dublagem do Minecraft em português salvou a cena do frango montado. Marca aquele amigo que vai rir junto.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_cartao.mp4",
+    "caption": "Qual dublagem do Chicken Jockey você acha que entregou mais?\n\nComparar o mesmo momento em três idiomas é o tipo de conteúdo que faz a gente rever a cena mais vezes do que deveria.\nTem aquele detalhe na voz ou na entonação que muda completamente a vibe da criatura.\n\nComenta aí qual idioma te surpreendeu mais.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#Minecraft #ChickenJockey #UmFilmeMinecraft #NetflixBrasil #MorsaDigital",
+    "caption_check": "revisar",
+    "caption_problems": [
+      "detalhe sem base: filme de MINECRAFT",
+      "detalhe sem base: Chicken Jockey\" em espanhol, inglês ou português: qual dublagem entregou mais?",
+      "detalhe sem base: Comparar o mesmo momento em três idiomas"
+    ],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk.mp4",
+    "ig_hook": "Qual dublagem do Chicken Jockey você acha que entregou mais?"
   },
   {
     "video_id": "cKCjqbOMHfI",
