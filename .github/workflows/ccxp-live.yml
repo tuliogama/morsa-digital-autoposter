@@ -43,7 +43,8 @@ jobs:
       - if: steps.gate.outputs.devida == 'true'
         run: |
           pip install -r requirements.txt
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null || { sleep 15; sudo apt-get update -qq; sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null; }
 
       - name: Repostar
         if: steps.gate.outputs.devida == 'true'
