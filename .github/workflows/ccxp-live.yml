@@ -1,9 +1,9 @@
-name: CCXP26 ao vivo (reserva)
+name: Repasse dos vídeos do Tulio (reserva)
 
-# Reserva do Mac (com.morsa.ccxplive): reposta no TikTok e no YouTube Shorts o que o Tulio
-# postou no Instagram durante a CCXP26. Só age se o Mac não roda há mais de 75 min; o
-# registro do que já saiu fica na Release ccxp26-ao-vivo e é o mesmo dos dois lados.
-# Para de valer sozinho depois de 07/12/2026 6h (ccxp_live.ATE).
+# Reserva do Mac (com.morsa.ccxplive): reposta no TikTok, no YouTube Shorts e no Facebook os
+# vídeos que o Tulio posta no Instagram. Nasceu na CCXP26 e virou repasse fixo em 07/12/2026.
+# Só age se o Mac não roda há mais de 75 min; o registro do que já saiu fica na Release
+# ccxp26-ao-vivo e é o mesmo dos dois lados. Para de valer sozinho em 01/03/2027 6h (ccxp_live.ATE).
 
 on:
   schedule:
