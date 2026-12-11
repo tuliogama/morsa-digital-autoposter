@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 11/12/2026 01:33 BRT
+# Fila de reels @morsadigital — 11/12/2026 03:33 BRT
 
 ## cenas — a partir das 11h
 
-81 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
+81 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 11/12 — NÓS. SOMOS. VENOM 😀 NÓS. ESTAMOS. NA. M*RD* 🙃
 Sony Pictures Brasil · vertical · pt · legenda: ok
@@ -56,20 +56,20 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 14/12 — Dublagens do filme de MINECRAFT: QUAL FICOU MELHOR?
-Netflix Brasil · vertical · pt · legenda: revisar (detalhe sem base: É impossível não sentir aquele arrepio nostálgico ao ver essa criatura icônica do Minecraft ganhar vida nas telonas.)
+Netflix Brasil · vertical · pt · legenda: ok
 
 ```
-Qual dublagem do Chicken Jockey te fez rir mais?
+Qual Chicken Jockey é mais insuportável: o do inglês, do espanhol ou do nosso?
 
-É impossível não sentir aquele arrepio nostálgico ao ver essa criatura icônica do Minecraft ganhar vida nas telonas.
-Comparar a atuação em três idiomas diferentes mostra como cada versão tenta entregar a essência caótica do jogo.
-A escolha do idioma muda completamente a vibe da cena, né?
+Relembre essa cena icônica de Um Filme Minecraft lado a lado em três idiomas.
+É impossível não se pegar imitando a gritaria clássica do jogo.
+A dublagem que você escolhe muda completamente a vibe da bagunça.
 
-Marca aquele amigo que ainda joga no modo criativo.
+Comenta aí qual idioma entregou mais aquela energia caótica.
 
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
-#Minecraft #UmFilmeMinecraft #ChickenJockey #NetflixBrasil #MorsaDigital
+#UmFilmeMinecraft #ChickenJockey #Minecraft #Dublagem #MorsaDigital
 ```
 
 ### 15/12 — Toy Story 5 | Dubladores
@@ -729,18 +729,18 @@ Vídeo: Marvel Brasil (canal oficial no YouTube)
 ```
 
 ### 16/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
-Marvel Brasil · horizontal · pt · legenda: revisar (detalhe sem base: Doutor Destino nesse papel)
+Marvel Brasil · horizontal · pt · legenda: revisar (detalhe sem base: Doutor Destino em ação; detalhe sem base: filme nos cinemas em dezembro de 2026)
 
 ```
-Eu ainda tô com o coração acelerado só de lembrar desse teaser, e você?
+Esse teaser me pegou de surpresa e me deixou com um frio na barriga que eu não sentia há anos. Quem mais sentiu esse arrepio ao ver o Doutor Destino em ação?
 
-É o encontro que a gente não sabia que precisava tanto, e ver o Doutor Destino nesse papel muda completamente o peso da franquia.
+O encontro que não sabíamos que precisávamos tanto. Com o filme nos cinemas em dezembro de 2026, a ansiedade tá a mil e a comunidade tá dividida entre a expectativa e o medo de decepcionar.
 
-Qual foi a primeira cena que te fez sentir o peso dessa história?
+Qual foi a primeira cena desse material que mais te fez segurar a respiração?
 
 Vídeo: Marvel Brasil (canal oficial no YouTube)
 
-#VingadoresDoutorDestino #Marvel #DoutorDestino #Vingadores #MarvelBrasil
+#VingadoresDoutorDestino #Marvel #DoutorDestino #Vingadores #MCU
 ```
 
 ### 17/12 — Marvel’s Iron Man – Trailer de Revelação | PS5
