@@ -751,6 +751,13 @@ def is_due() -> tuple[bool, str]:
     if _pick_next(queue, branded_only=True) is None:
         return False, f"{tag} fila sem item pronto para hoje (o Mac precisa abastecer ou pôr a pergunta na tela)"
     if os.environ.get("REEL_FORCE") == "true":
+        # Forçar serve para tirar na hora um vídeo próprio do Túlio (kind "proprio").
+        # O workflow roda os dois fluxos: sem esta trava, o fluxo que já publicou hoje
+        # (ou o de trailers, em quarentena) soltaria junto um item comum da fila.
+        pick = _pick_next(queue, branded_only=True) or {}
+        posted_today = any(q.get("posted_at", "")[:10] == now.date().isoformat() for q in queue)
+        if pick.get("kind") != "proprio" and (posted_today or (STREAM == "main" and _in_quarantine(now.date()))):
+            return False, f"{tag} forçado, mas o próximo da fila não é vídeo próprio e o fluxo já saiu hoje ou está em quarentena"
         return True, f"{tag} forçado manualmente ({n} na fila)"
     if STREAM == "main" and _in_quarantine(now.date()):
         return False, f"{tag} trailers parados até {QUARANTINE_UNTIL} (quarentena de repost)"
