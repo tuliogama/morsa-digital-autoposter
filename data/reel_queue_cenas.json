@@ -1199,12 +1199,10 @@
     "lang": "pt",
     "cartao_text": "A dublagem do Minecraft em português salvou a cena do frango montado. Marca aquele amigo que vai rir junto.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_cartao.mp4",
-    "caption": "Qual dublagem do Chicken Jockey você acha que entregou mais?\n\nComparar o mesmo momento em três idiomas é o tipo de conteúdo que faz a gente rever a cena mais vezes do que deveria.\nTem aquele detalhe na voz ou na entonação que muda completamente a vibe da criatura.\n\nComenta aí qual idioma te surpreendeu mais.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#Minecraft #ChickenJockey #UmFilmeMinecraft #NetflixBrasil #MorsaDigital",
+    "caption": "Qual dublagem do Chicken Jockey te fez rir mais?\n\nÉ impossível não sentir aquele arrepio nostálgico ao ver essa criatura icônica do Minecraft ganhar vida nas telonas.\nComparar a atuação em três idiomas diferentes mostra como cada versão tenta entregar a essência caótica do jogo.\nA escolha do idioma muda completamente a vibe da cena, né?\n\nMarca aquele amigo que ainda joga no modo criativo.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#Minecraft #UmFilmeMinecraft #ChickenJockey #NetflixBrasil #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: filme de MINECRAFT",
-      "detalhe sem base: Chicken Jockey\" em espanhol, inglês ou português: qual dublagem entregou mais?",
-      "detalhe sem base: Comparar o mesmo momento em três idiomas"
+      "detalhe sem base: É impossível não sentir aquele arrepio nostálgico ao ver essa criatura icônica do Minecraft ganhar vida nas telonas."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk.mp4",
     "ig_hook": "Qual dublagem do Chicken Jockey você acha que entregou mais?"
@@ -1261,7 +1259,9 @@
     "kind": "cena",
     "plan_order": 52,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Em SoloLeveling, as sombras sempre vão te encontrar. Marca aquele amigo que não resiste a uma boa animação.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c_cartao.mp4"
   },
   {
     "video_id": "NW1XuNzvFM8",
