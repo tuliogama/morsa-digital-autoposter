@@ -105,6 +105,9 @@ def _legenda(texto: str, story: bool, quando: datetime) -> tuple[str, str]:
     corpo = re.sub(r"\s*[—–]\s*", ", ", corpo)
     corpo = re.sub(r"[ \t]+\n", "\n", re.sub(r"[ \t]{2,}", " ", corpo)).strip()
     linha = re.sub(r"\s{2,}", " ", corpo.split("\n")[0].replace("#", "")).strip(" .")
+    if quando > FIM_CCXP:
+        # Depois da CCXP o repasse é dos vídeos do dia a dia: sem #CCXP26 nem "na CCXP26" no título.
+        return cap_hashtags(corpo), (linha or "Morsa Digital")[:100]
     if "#ccxp26" not in corpo.lower():
         corpo += " #CCXP26"
     titulo = (linha or "CCXP26 ao vivo no São Paulo Expo")[:95]
