@@ -1182,6 +1182,19 @@ def publish() -> int:
             logger.error(f"YouTube falhou: {e}")
         save_queue(queue)
 
+    # Vídeo próprio do Túlio também sai como Reel na Página do Facebook (pedido dele, 11/12/2026)
+    if fmt.removesuffix("_teste") == "proprio" and not item.get("facebook_id") and os.environ.get("FB_PAGE_ID"):
+        try:
+            from publishers import facebook
+            from publishers.instagram import cap_hashtags
+            fb = facebook.post_reel(asset, cap_hashtags(caption))
+            item.update(facebook_id=fb["id"], facebook_status="published")
+            logger.info(f"Facebook: Reel {fb['id']}")
+        except Exception as e:
+            item["facebook_status"] = f"erro: {str(e)[:200]}"
+            logger.error(f"Facebook falhou: {e}")
+        save_queue(queue)
+
     # Instagram e TikTok já copiaram o vídeo; o arquivo na Release não é mais necessário
     for name in {f"{item['video_id']}.mp4", os.path.basename(item["asset_url"]),
                  os.path.basename(item.get("asset_url_cartao") or item["asset_url"])}:
