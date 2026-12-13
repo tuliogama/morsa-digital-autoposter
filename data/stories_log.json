@@ -2995,17 +2995,17 @@
   "story_id": "17893306248689206",
   "at": "2026-12-12T12:00:40-03:00",
   "insights": {
-   "reach": 14,
-   "views": 15,
+   "reach": 19,
+   "views": 20,
    "replies": 1,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
    "tap_exit": 2,
-   "tap_forward": 12
+   "tap_forward": 17
   },
-  "insights_at": "2026-12-13T08:01:14-03:00"
+  "insights_at": "2026-12-13T10:56:08-03:00"
  },
  {
   "media_id": "18103552334659715",
@@ -3015,6 +3015,18 @@
  {
   "media_id": "18119565410587753",
   "story_id": "18438016660148247",
-  "at": "2026-12-13T08:00:59-03:00"
+  "at": "2026-12-13T08:00:59-03:00",
+  "insights": {
+   "reach": 12,
+   "views": 12,
+   "replies": 2,
+   "shares": 0,
+   "total_interactions": 2,
+   "follows": 0,
+   "profile_visits": 0,
+   "tap_forward": 8,
+   "tap_exit": 3
+  },
+  "insights_at": "2026-12-13T10:56:08-03:00"
  }
 ]
