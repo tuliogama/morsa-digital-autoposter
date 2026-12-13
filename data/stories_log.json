@@ -3017,16 +3017,21 @@
   "story_id": "18438016660148247",
   "at": "2026-12-13T08:00:59-03:00",
   "insights": {
-   "reach": 12,
-   "views": 14,
+   "reach": 17,
+   "views": 19,
    "replies": 2,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 8,
-   "tap_exit": 3
+   "tap_forward": 11,
+   "tap_exit": 4
   },
-  "insights_at": "2026-12-13T11:12:22-03:00"
+  "insights_at": "2026-12-13T12:00:51-03:00"
+ },
+ {
+  "media_id": "18112379954360574",
+  "story_id": "17947889409094350",
+  "at": "2026-12-13T12:00:37-03:00"
  }
 ]
