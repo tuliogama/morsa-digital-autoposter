@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 13/12/2026 01:32 BRT
+# Fila de reels @morsadigital — 13/12/2026 03:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -73,18 +73,18 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 17/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Maisa e Rafael Infante assumem os papéis de Buzz e Woody, desafiados diretamente pelos dubladores originais, Guilherme Briggs e Marco Ribeiro, a testar seus conhecimentos sobre a franquia.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory.; detalhe sem base: Eles são as novas voes de #ToyStory5!)
 
 ```
-Quem mais sentiu um frio na barriga ao saber que as vozes trocaram?
+Quem você torcia pra passar no teste, Maisa ou Rafael?
 
-Aqui está o bastidor da passagem de bastão: Maisa e Rafael Infante assumem os papéis de Buzz e Woody, desafiados diretamente pelos dubladores originais, Guilherme Briggs e Marco Ribeiro, a testar seus conhecimentos sobre a franquia.
+Ver os dubladores clássicos do Buzz e do Woody desafiando as novas vozes é o tipo de cena que mistura nostalgia com expectativa. É impossível não pensar em todas as aventuras que esses brinquedos já viveram na tela.
 
-Marca aquele amigo que não vai conseguir segurar o choro com essa novidade.
+Comenta aí quem você acha que vai roubar a cena no novo filme.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #Dublagem #MorsaDigital
+#ToyStory #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital
 ```
 
 ### 18/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
