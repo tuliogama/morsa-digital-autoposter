@@ -1120,7 +1120,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=KrIR5SM7_I0",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/KrIR5SM7_I0_ig.mp4",
     "added_at": "2026-10-07T03:18:11.817778-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 46,
     "layout": "vertical",
@@ -1131,7 +1131,10 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/KrIR5SM7_I0.mp4",
-    "ig_hook": "Venom: aquele grito de guerra te deixa com medo ou animação?"
+    "ig_hook": "Venom: aquele grito de guerra te deixa com medo ou animação?",
+    "posted_at": "2026-12-14T11:02:27.485893-03:00",
+    "media_id": "17923501062536686",
+    "ig_format": "pergunta"
   },
   {
     "video_id": "TG16ToqT1HM",
