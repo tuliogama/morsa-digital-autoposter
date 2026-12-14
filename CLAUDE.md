@@ -651,5 +651,5 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   auditada, no máximo 1 por dia (repost de terceiro tira a Página da monetização). Prefere 45 a
   60 s (painel: 72% mais views). Log em `data/fb_reels_bonus.json`; confere a legenda contra os
   reels que já estão na Página. Desligar: variável do repositório `FB_REELS=off`.
-  Plano visual: https://claude.ai/artifact/5jzA2UWhoLjm4dvzYZ3uPu. O acervo dura até ~20/12 a esse
+  Plano visual: https://claude.ai/artifact/5jzA2UWhoLjm4dvzYZ3uPu. O acervo dura até ~26/12 a esse
   ritmo: depois disso precisa de vídeo novo nosso (Voz do Brasil, vídeos do Tulio e do Pedro).
