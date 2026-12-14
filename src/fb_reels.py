@@ -113,8 +113,25 @@ def cands_proprio(used):
         out.append({"key": f"ig:{ig_id}", "source": "proprio", "dur": d, "ig_id": ig_id,
                     "url": f"{base}/{v.get('tipo', 'reel')}_{ig_id}.mp4",
                     "title": v.get("titulo") or "CCXP26 ao vivo"})
+    # outros reels nossos que estão na Release (Cartão Morsa e reels manuais da CCXP):
+    # a legenda vem do post no Instagram; sem legenda, ficam de fora
+    known = set(_load(CCXP, {}))
+    for name in _release_assets("ccxp26-ao-vivo"):
+        m = re.fullmatch(r"reel_(\d+)\.mp4", name)
+        if not m or m.group(1) in known or f"ig:{m.group(1)}" in used:
+            continue
+        out.append({"key": f"ig:{m.group(1)}", "source": "proprio", "dur": None, "ig_id": m.group(1),
+                    "url": f"{base}/{name}", "title": f"reel {m.group(1)}"})
     out.sort(key=lambda c: (_dur_rank(c["dur"]), c["key"]))
     return out
+
+
+def _release_assets(tag):
+    try:
+        r = _req(f"https://api.github.com/repos/{REPO}/releases/tags/{tag}", method="GET", timeout=30)
+        return [a["name"] for a in r.get("assets", [])]
+    except Exception:
+        return []
 
 
 def cands_acervo(used):
