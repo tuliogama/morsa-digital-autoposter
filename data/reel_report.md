@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 14/12/2026 01:32 BRT
+# Fila de reels @morsadigital — 14/12/2026 03:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -73,19 +73,20 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Eles são as novas vozes de #ToyStory5; detalhe sem base: Toy Story 5)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody); detalhe sem base: Eles são as novas vozes de #ToyStory5)
 
 ```
-Maisa e Rafael Infante vão roubar a cena do Buzz e do Woody?
+Buzz e Woody trocaram de voz? Você aprova a escolha de Maisa e Rafael?
 
-Ver a nova geração de vozes sendo desafiada pelos gigantes Guilherme Briggs e Marco Ribeiro é um momento nostálgico.
-É aquele misto de respeito e expectativa que todo fã da franquia sente quando vê a troca de bastão.
+É surreal ver os novos dubladores sendo testados pelos próprios ícones da franquia.
+A troca de gerações na dublagem mexe com a nostalgia de qualquer um.
+Fiquei dividido entre a honra para os novatos e o choque de mudar a referência.
 
-Quem você acha que vai se adaptar melhor ao papel?
+Comenta aí: você aceita ou acha que o clássico não deveria mudar?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital
+#ToyStory #BuzzLightyear #Woody #MaisaSilva #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
