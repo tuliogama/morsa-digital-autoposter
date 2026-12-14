@@ -33,7 +33,7 @@ FONTS_DIR  = ASSETS_DIR / "fonts"
 HEADERS = {"User-Agent": "MorsaDigital-Autoposter/1.0"}
 
 # Cor laranja em hex para ffmpeg
-ORANGE_HEX = "FF6B00"
+ORANGE_HEX = "FC7B0C"
 WHITE_HEX  = "FFFFFF"
 BLACK_HEX  = "000000"
 
@@ -206,14 +206,14 @@ def _make_slide_with_text(image_path: str, text: str, out_path: str) -> bool:
             draw.line([(0, row), (tw, row)], fill=(nr, ng, nb))
 
         # Barra laranja no topo
-        draw.rectangle([0, 0, tw, 10], fill=(255, 107, 0))
+        draw.rectangle([0, 0, tw, 10], fill=(252, 123, 12))
 
         # Handle no topo
         handle_font_path = _find_font()
         if handle_font_path:
             try:
                 hfont = ImageFont.truetype(handle_font_path, 40)
-                draw.rectangle([0, 12, tw, 75], fill=(255, 107, 0, 200))
+                draw.rectangle([0, 12, tw, 75], fill=(252, 123, 12, 200))
                 handle = "@morsadigital"
                 hbbox = draw.textbbox((0, 0), handle, font=hfont)
                 hx = (tw - (hbbox[2] - hbbox[0])) // 2

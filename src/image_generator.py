@@ -21,7 +21,7 @@ POST_W = 1080
 POST_H = 1350  # 4:5
 
 # Cores Morsa Digital
-COLOR_ORANGE = (255, 107, 0)   # #FF6B00
+COLOR_ORANGE = (252, 123, 12)   # #FC7B0C
 COLOR_BLACK  = (0, 0, 0)
 COLOR_WHITE  = (255, 255, 255)
 COLOR_DARK   = (15, 15, 15)    # fundo escuro
@@ -968,7 +968,7 @@ def _make_cta_overlay_slide(base_img: "Image") -> "Image":
     from PIL import Image, ImageDraw
 
     ASSETS = Path(__file__).parent.parent / "assets"
-    ORANGE = (255, 107, 0)
+    ORANGE = (252, 123, 12)
     WHITE  = (255, 255, 255)
     W, H   = POST_W, POST_H
 
@@ -1082,7 +1082,7 @@ def _make_context_slide(title: str, description: str) -> "Image":
     W, H = POST_W, POST_H
     MARGIN = 72
     MAX_W  = W - MARGIN * 2
-    ORANGE = (255, 107, 0)
+    ORANGE = (252, 123, 12)
     WHITE  = (255, 255, 255)
     GRAY   = (180, 180, 180)
 

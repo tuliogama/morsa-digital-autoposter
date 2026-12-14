@@ -1339,7 +1339,7 @@ def _render_hook_ig(text: str, workdir: str) -> str:
     d = ImageDraw.Draw(img)
     x0 = (1080 - width) // 2
     d.rounded_rectangle([x0, 0, x0 + width, height], radius=26, fill=(8, 8, 10, 205))
-    d.rounded_rectangle([x0 + 36, 14, x0 + 116, 22], radius=4, fill=(255, 107, 0, 255))
+    d.rounded_rectangle([x0 + 36, 14, x0 + 116, 22], radius=4, fill=(252, 123, 12, 255))
     for i, r in enumerate(rows):
         d.text(((1080 - font.getlength(r)) / 2, 32 + lh * i), r, font=font, fill="white")
     path = os.path.join(workdir, "hook_ig.png")
@@ -1490,8 +1490,8 @@ def _render_cartao(text: str, vertical: bool, workdir: str) -> tuple[str, tuple[
     img.alpha_composite(_round_logo(96), (48, y0))
     d = ImageDraw.Draw(img)
     name_font = _mont(38, "Bold")
-    d.text((166, y0 + 12), "Morsa Digital", font=name_font, fill="white")
-    nx = 166 + int(name_font.getlength("Morsa Digital")) + 12
+    d.text((166, y0 + 12), "Morsa", font=name_font, fill="white")
+    nx = 166 + int(name_font.getlength("Morsa")) + 12
     d.ellipse((nx, y0 + 20, nx + 30, y0 + 50), fill=(0, 149, 246))
     d.line([(nx + 8, y0 + 35), (nx + 13, y0 + 41), (nx + 23, y0 + 28)], fill="white", width=4)
     d.text((166, y0 + 58), "@morsadigital", font=_mont(30, "Medium"), fill=(150, 150, 150))

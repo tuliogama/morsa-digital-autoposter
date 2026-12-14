@@ -635,3 +635,8 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
 5. Se necessário, ajustar prompts em `content_generator.py`
 6. Checar feeds em `news_fetcher.py` — feeds mortos quebram silenciosamente
 7. Monitorar concorrentes para novas tendências de formato
+- **Rebranding "Morsa" (13/12/2026, decisão do Tulio):** o nome público é só "Morsa" e a cor
+  oficial é a laranja da logo, #FC7B0C (medida em `assets/morsa_logo.png`). Texto visível e cor
+  trocados no Cartão, no último slide do carrossel, nas artes de feed e reel. O @morsadigital e o
+  nome de exibição do Instagram NÃO mudam (pedido do Tulio). Lançamento oficial no Natal, com o
+  curta "Feliz Natal". Os prompts internos ainda dizem "Morsa Digital" (não aparece ao público).

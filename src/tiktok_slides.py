@@ -25,7 +25,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).parent.parent
 FONT = ROOT / "assets" / "fonts" / "Montserrat.ttf"
 W, H = 1080, 1350
-ORANGE = (255, 107, 0)
+ORANGE = (252, 123, 12)
 WHITE = (255, 255, 255)
 MAX_TEXT_SLIDES = 3
 
@@ -137,7 +137,7 @@ def build(cover_src, caption: str, cta_src=None) -> list[bytes]:
     if cta_src is not None:
         slides.append(_load(cta_src).convert("RGB"))
     else:
-        slides.append(_text_slide(bg, "Segue o Morsa pra não perder nada de cultura pop", "MORSA DIGITAL",
+        slides.append(_text_slide(bg, "Segue o Morsa pra não perder nada de cultura pop", "MORSA",
                                   "@morsadigital", big=True))
     out = []
     for s in slides:
