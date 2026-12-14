@@ -1223,11 +1223,12 @@
     "lang": "pt",
     "cartao_text": "Guilherme Briggs e Marco Ribeiro vão dar voz aos novos brinquedos no Toy Story 5.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI_cartao.mp4",
-    "caption": "Quem você acha que vai roubar a cena, os veteranos ou os novatos?\n\nMaisa e Rafael Infante foram desafiados por Guilherme Briggs e Marco Ribeiro a testarem seus conhecimentos sobre a franquia.\nÉ tipo passar no teste de admissão para integrar o time de vozes de Toy Story 5.\n\nComenta aí quem você acha que passou no teste com mais facilidade.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital",
+    "caption": "Quem mais sentiu um arrepio ao saber que Maisa e Rafael assumem?\n\nÉ a primeira vez que vemos os novos dubladores de Buzz e Woody em ação.\nTestar o conhecimento dos gigantes da dublagem, Guilherme Briggs e Marco Ribeiro,\nfoi um desafio que mostrou o peso dessa troca de gerações para a franquia.\n\nConte aqui quem você acha que se saiu melhor no teste.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!",
-      "detalhe sem base: É tipo passar no teste de admissão para integrar o time de vozes de Toy Story 5."
+      "detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody)",
+      "detalhe sem base: Eles são as novas vozes de #ToyStory5!",
+      "detalhe sem base: É a primeira vez que vemos os novos dubladores de Buzz e Woody em ação"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI.mp4",
     "ig_hook": "Toy Story 5 traz novos dubladores?"
