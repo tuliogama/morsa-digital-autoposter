@@ -640,3 +640,16 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   trocados no Cartão, no último slide do carrossel, nas artes de feed e reel. O @morsadigital e o
   nome de exibição do Instagram NÃO mudam (pedido do Tulio). Lançamento oficial no Natal, com o
   curta "Feliz Natal". Os prompts internos ainda dizem "Morsa Digital" (não aparece ao público).
+- **Reels nativos na Página do Facebook, 5 por dia (14/12/2026, aprovado pelo Tulio: "quero que lá
+  vire fonte de verba extra").** Bônus semanal da Meta: US$12 por 30 reels de 10 s ou mais + 10
+  visualizações qualificadas em 1 deles. Perdemos 3 semanas: com repost do Instagram ficava em 1
+  view qualificada; com 21 reels enviados direto à Página (10-11/12) foram 81, mas faltaram 4 reels.
+  `src/fb_reels.py fill` (workflow `fb-reels.yml`, 22h15 e 10h15 BRT) agenda na Página 2 dias à
+  frente, às 11h, 13h, 15h, 18h e 21h (`FB_REEL_SLOTS_BRT`), com `video_state=SCHEDULED`. Fontes:
+  reel nosso da CCXP (Release `ccxp26-ao-vivo`, só reel, story não) → acervo de 2025
+  (`zernio-retro`, legenda datada ou com nome apagado fica de fora) → Short oficial com legenda
+  auditada, no máximo 1 por dia (repost de terceiro tira a Página da monetização). Prefere 45 a
+  60 s (painel: 72% mais views). Log em `data/fb_reels_bonus.json`; confere a legenda contra os
+  reels que já estão na Página. Desligar: variável do repositório `FB_REELS=off`.
+  Plano visual: https://claude.ai/artifact/5jzA2UWhoLjm4dvzYZ3uPu. O acervo dura até ~26/12 a esse
+  ritmo: depois disso precisa de vídeo novo nosso (Voz do Brasil, vídeos do Tulio e do Pedro).

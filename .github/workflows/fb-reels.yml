@@ -1,0 +1,59 @@
+name: Facebook — reels da Página (bônus semanal)
+
+# Mantém 5 reels por dia agendados na Página do Facebook, 2 dias à frente
+# (src/fb_reels.py). A Meta publica cada um no horário (video_state=SCHEDULED).
+# Desligar: variável do repositório FB_REELS=off.
+
+on:
+  schedule:
+    - cron: "15 1 * * *"     # 22h15 BRT
+    - cron: "15 13 * * *"    # 10h15 BRT, reserva se o da noite atrasar
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Dias à frente para completar"
+        default: "2"
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: fb-reels
+      cancel-in-progress: false
+    env:
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      FB_REELS: ${{ vars.FB_REELS || 'on' }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Completar agenda
+        run: python3 src/fb_reels.py fill --days "${{ github.event.inputs.days || '2' }}"
+      - name: Status
+        run: python3 src/fb_reels.py status
+      - name: Persistir registro
+        run: |
+          git config user.name "morsa-bot"
+          git config user.email "bot@morsadigital.com"
+          git add data/fb_reels_bonus.json data/reel_queue_tiktok.json
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: reels do Facebook agendados [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch origin main
+            if git rebase -X theirs origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1
