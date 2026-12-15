@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 14/12/2026 23:33 BRT
+# Fila de reels @morsadigital — 15/12/2026 01:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -56,20 +56,18 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Ver os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Maisa e Rafael pegaram fogo contra Guilherme e Marco no teste?)
 
 ```
-O que você achou da troca de vozes no Buzz e no Woody?
+Maisa e Rafael pegaram fogo contra Guilherme e Marco no teste?
 
-Ver os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante.
-É sempre emocionante ver quem vai dar vida aos nossos personagens favoritos nas próximas aventuras.
-A energia deles parece estar de acordo com o espírito da franquia.
+Ver a dupla nova de Toy Story sendo desafiada pelos veteranos que já são vozes icônicas de Woody e Buzz é um choque de gerações nostálgico demais.
 
-Qual é a sua opinião sobre a mudança de elenco?
+Quem venceu essa batalha para você?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #Maisa #MorsaDigital
+#ToyStory5 #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -671,21 +669,6 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 ## main — a partir das 13h
 
 136 na fila | legendas ok: 15 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 14/12 — Teaser Trailer - Vingadores: Guerra Infinita, 26 de abril de 2018 nos cinemas.
-Marvel Brasil · horizontal · pt · legenda: ok
-
-```
-Que memória afetiva essa, né? Ver esse teaser de Vingadores: Guerra Infinita me faz lembrar da ansiedade absurda que a gente sentia na época.
-
-Esse filme marca o ápice da Era Infinity Saga, unindo décadas de histórias dos quadrinhos em uma única jornada que redefiniu o que era possível no cinema de super-heróis. Foi o momento em que a Marvel mostrou que ousaria sacrificar tudo pela história, criando o maior confronto já visto no Universo Cinematográfico.
-
-Qual foi a sua primeira reação quando esse trailer finalmente apareceu? Você já sabia o que esperar ou ficou no escuro até o último segundo?
-
-Vídeo: Marvel Brasil (canal oficial no YouTube)
-
-#Vingadores #GuerraInfinita #Marvel #Thanos #MCU
-```
 
 ### 15/12 — Trailer Vingadores: ULTIMATO -  25 de abril nos cinemas
 Marvel Brasil · horizontal · pt · legenda: ok
@@ -1639,6 +1622,13 @@ Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 12/04 — Venom: A Última Rodada | Trailer Final Dublado
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 13/04 — Animais Fantásticos: Os Segredos de Dumbledore – Trailer Oficial 2
+Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
