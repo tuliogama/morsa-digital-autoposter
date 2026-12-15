@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 14/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 14/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-81 na fila | legendas ok: 9 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 14/12 — NÓS. SOMOS. VENOM 😀 NÓS. ESTAMOS. NA. M*RD* 🙃
-Sony Pictures Brasil · vertical · pt · legenda: ok
-
-```
-Venom: aquele grito de guerra te deixa com medo ou animação?
-
-Essa atitude pura do simbio é o que faz a gente amar o personagem.
-É aquele momento em que o monstro assume o controle e a caçada começa.
-Relembre essa intensidade e diga o que você sentiu ao ver isso.
-
-Comenta aí: qual cena de Venom mais te deixou arrepiado?
-
-Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
-
-#Venom #VenomLetTheCarnageBegin #TomHardy #SonyPictures #MorsaDigital
-```
+80 na fila | legendas ok: 9 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 15/12 — Posso ver Shrek pela 7286x mas sempre vou rir como se fosse a 1° toda vez que o 
 Prime Video Brasil · vertical · pt · legenda: ok
@@ -73,25 +56,37 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Os dubladores originais desafiaram as novas vozes de Toy Story 5 para ver se eles conhecem a fundo o universo dos brinquedos.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Ver os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante.)
 
 ```
-Maisa e Rafael Infante vão dominar o teste do Buzz e do Woody?
+O que você achou da troca de vozes no Buzz e no Woody?
 
-Os dubladores originais desafiaram as novas vozes de Toy Story 5 para ver se eles conhecem a fundo o universo dos brinquedos.
+Ver os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante.
+É sempre emocionante ver quem vai dar vida aos nossos personagens favoritos nas próximas aventuras.
+A energia deles parece estar de acordo com o espírito da franquia.
 
-Quem mais ficou nervoso só de pensar no teste?
+Qual é a sua opinião sobre a mudança de elenco?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital
+#ToyStory #BuzzLightyear #Woody #Maisa #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
-Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
+Crunchyroll Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Solo Leveling: você acha que o Sung Jinwoo tá mais forte ou é só postura?
+
+Relembre essa cena que ficou na cabeça de todo mundo.
+As sombras surgindo atrás dele sempre dão aquele frio na barriga.
+É o tipo de momento que mostra o peso do título.
+
+Comenta aí: qual foi a primeira vez que você sentiu esse arrepio?
+
+Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
+
+#SoloLeveling #SungJinwoo #ShadowMonarch #Anime #MorsaDigital
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US

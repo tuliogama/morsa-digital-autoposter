@@ -1226,11 +1226,11 @@
     "lang": "pt",
     "cartao_text": "Guilherme Briggs e Marco Ribeiro vão dar voz aos novos brinquedos no Toy Story 5.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI_cartao.mp4",
-    "caption": "Maisa e Rafael Infante vão dominar o teste do Buzz e do Woody?\n\nOs dubladores originais desafiaram as novas vozes de Toy Story 5 para ver se eles conhecem a fundo o universo dos brinquedos.\n\nQuem mais ficou nervoso só de pensar no teste?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital",
+    "caption": "O que você achou da troca de vozes no Buzz e no Woody?\n\nVer os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante.\nÉ sempre emocionante ver quem vai dar vida aos nossos personagens favoritos nas próximas aventuras.\nA energia deles parece estar de acordo com o espírito da franquia.\n\nQual é a sua opinião sobre a mudança de elenco?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #BuzzLightyear #Woody #Maisa #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
       "detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!",
-      "detalhe sem base: Os dubladores originais desafiaram as novas vozes de Toy Story 5 para ver se eles conhecem a fundo o universo dos brinquedos."
+      "detalhe sem base: Ver os dubladores da nova geração sendo testados pelos originais foi um choque de gerações interessante."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI.mp4",
     "ig_hook": "Toy Story 5 traz novos dubladores?"
@@ -1262,7 +1262,7 @@
     "description": "TESTE CRUNCHYROLL DE GRAÇA POR 7 DIAS: https://got.cr/7DayFreeTrialPT\n\n🔸FACEBOOK: https://www.facebook.com/Crunchyroll.pt/\n🔸TWITTER: https://twitter.com/Crunchyroll_pt\n🔸INSTAGRAM: https://www.instagram.com/crunchyroll_PT",
     "published": "2025-07-03",
     "youtube_url": "https://www.youtube.com/watch?v=5hEds2WX5-c",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c_ig.mp4",
     "added_at": "2026-10-07T04:45:48.934949-03:00",
     "posted": false,
     "kind": "cena",
@@ -1270,7 +1270,12 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Em SoloLeveling, as sombras sempre vão te encontrar. Marca aquele amigo que não resiste a uma boa animação.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c_cartao.mp4",
+    "caption": "Solo Leveling: você acha que o Sung Jinwoo tá mais forte ou é só postura?\n\nRelembre essa cena que ficou na cabeça de todo mundo.\nAs sombras surgindo atrás dele sempre dão aquele frio na barriga.\nÉ o tipo de momento que mostra o peso do título.\n\nComenta aí: qual foi a primeira vez que você sentiu esse arrepio?\n\nVídeo: Crunchyroll Brasil (canal oficial no YouTube)\n\n#SoloLeveling #SungJinwoo #ShadowMonarch #Anime #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c.mp4",
+    "ig_hook": "SoloLeveling, as sombras vão te achar?"
   },
   {
     "video_id": "NW1XuNzvFM8",
@@ -1287,7 +1292,9 @@
     "kind": "cena",
     "plan_order": 53,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Quem estava assistindo The Last of Us na época e sentiu o coração apertar com essa cena?",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_cartao.mp4"
   },
   {
     "video_id": "z5jh051eyl4",
