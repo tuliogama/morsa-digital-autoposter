@@ -535,6 +535,9 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   `asset_url_cartao`. A revisão noturna compara views, alcance e envios por mil em
   `_format_ab`. Decidir em 12/12: ganha quem tiver mais envios por mil de alcance.
   Frases das 2 semanas aprovadas pelo Tulio em 29/11/2026.
+  **Resultado e segunda (15/12/2026, ok do Tulio: "Sim"):** o Cartão ganhou (2,7 envios por mil
+  de alcance contra 0 da pergunta) e passa a sair também na segunda (`CARTAO_DAYS` padrão
+  "0,1,2,3,4"). Com isso o reel de segunda também vai ao TikTok e ao YouTube Shorts.
   **Retenção (02/12/2026):** a Meta encerrou o caso 1158453696595200 dizendo que não há restrição
   nem sinalização; o freio é o começo do vídeo. Hits de 2025: 30% de pulo e 25 s assistidos;
   out-nov/2026: ~60% e 8 s (`reels_skip_rate`, `ig_reels_avg_watch_time`, no boletim). Todo
@@ -570,6 +573,15 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   Cumming "como Doutor Destino"): conferir título a título antes de agendar lote novo. Sobrou
   acervo só até 14/12, mais La La Land no Natal (24/12). Título do Short pelo gpt-oss-120b a partir da legenda. Cancelar agendado:
   `DELETE /posts/{id}` na Zernio (ids no json).
+  **Depois do acervo, reels nossos às 14h e 20h30 (15/12/2026, ok do Tulio: "Pode usar o
+  sugerido"):** o acervo não é reabastecido. Quando não sobra vídeo dele para agendar,
+  `reel_queue.py tiktok-nossos` (Mac, rotina noturna, depois do `zernio_retro.py schedule`)
+  põe nesses dois horários um Short da fila do TikTok (`reel_queue_tiktok.json`) no formato
+  Cartão Morsa, 2 dias à frente, só de segunda a sexta (`REEL_WEEKDAYS_ONLY`). Tema de data
+  fora da semana (Halloween) não entra. Item agendado ganha `tiktok_format: "cartao"`; o
+  `sync_tiktok` confere o status. Desliga com `TIKTOK_OURS=off`. Em 15/12 a fila tinha 120
+  Shorts verticais aptos (~60 dias úteis a 2 por dia). Obs.: `data/zernio_retro.json` só
+  é atualizado no Mac (a rotina noturna não o commita).
 - **Reels de teste do Instagram (01/12/2026, ok do Tulio: "começa hoje... errar rápido e acertar
   rápido").** Diagnóstico de 01/12: saem ~11 seguidores/dia constante, entram ~5; em 28 dias só
   5,3 mil não seguidores viram a conta (90% das views são de seguidor). `src/trial_reels.py`

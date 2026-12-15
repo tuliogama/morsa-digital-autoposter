@@ -1139,7 +1139,7 @@ def publish() -> int:
         item.pop("caption_check", None)
         save_queue(queue)
         return 1
-    # Teste do Cartão Morsa: o dia da semana decide a versão (seg = pergunta de 3 s)
+    # Cartão Morsa: o dia da semana decide a versão (`CARTAO_DAYS`; desde 15/12/2026, seg a sex)
     if item.get("kind") == "proprio":
         fmt, asset = "proprio", item["asset_url"]
     elif item.get("asset_url_cartao") and (datetime.now(BRT).weekday() in CARTAO_DAYS or not item.get("ig_hook")):
@@ -1302,8 +1302,9 @@ def sync_tiktok() -> dict:
         if status == "published":
             item["tiktok_status"] = "published"
             stats["publicados"] += 1
-            subprocess.run(["gh", "release", "delete-asset", RELEASE_TAG, f"{item['video_id']}.mp4",
-                            "--repo", REPO, "--yes"], capture_output=True)
+            for name in {f"{item['video_id']}.mp4", os.path.basename(item.get("asset_url_cartao") or "")} - {""}:
+                subprocess.run(["gh", "release", "delete-asset", RELEASE_TAG, name,
+                                "--repo", REPO, "--yes"], capture_output=True)
         elif status in ("failed", "partial"):
             entry = next((p for p in post.get("platforms", []) if p.get("platform") == "tiktok"), {})
             item["tiktok_status"] = f"erro: {json.dumps(entry.get('error') or entry.get('errorMessage') or status)[:200]}"
@@ -1311,6 +1312,113 @@ def sync_tiktok() -> dict:
             logger.error(f"[tiktok] post falhou: {item['title'][:50]} | {item['tiktok_status']}")
     save_queue(queue)
     return stats
+
+
+# TikTok 14h e 20h30: reels nossos depois do acervo (ok do Tulio em 15/12/2026, "Pode usar o
+# sugerido"). Quando o acervo de 2025 (zernio_retro.py) não tem mais vídeo para agendar, esses
+# dois horários recebem um Short da fila do TikTok no formato Cartão Morsa, o mesmo critério do
+# que é "nosso" no reel das 11h (`CROSSPOST_FORMATS`); repost cru não entra (o TikTok marca
+# como "não original"). Segue a regra dos reels das filas: só de segunda a sexta
+# (`REEL_WEEKDAYS_ONLY`). Roda no Mac (baixa do YouTube e monta o cartão com ffmpeg), 2 dias
+# à frente. `TIKTOK_OURS=off` desliga.
+TIKTOK_OURS = os.environ.get("TIKTOK_OURS", "on") == "on"
+TIKTOK_OURS_SLOTS_BRT = ["14:00", "20:30"]     # os mesmos do acervo (zernio_retro.SLOTS["tiktok"])
+
+
+def _acervo_tiktok() -> tuple[set, int]:
+    """Horários do TikTok já ocupados pelo acervo de 2025 e quantos vídeos dele faltam agendar."""
+    import zernio_retro
+    items = zernio_retro._load()
+    taken = {i["tiktok"]["when"] for i in items if i.get("tiktok")}
+    left = sum(1 for i in items if not i.get("skip") and not i.get("tiktok"))
+    return taken, left
+
+
+def schedule_tiktok_ours(days_ahead: int = 2, max_new: int = 4) -> int:
+    from publishers import tiktok
+    if not TIKTOK_OURS:
+        logger.info("[tiktok] reels nossos desligados (TIKTOK_OURS=off)")
+        return 0
+    if not tiktok.enabled():
+        logger.info("[tiktok] sem ZERNIO_API_KEY — nada a agendar")
+        return 0
+    acervo_taken, acervo_left = _acervo_tiktok()
+    if acervo_left:
+        logger.info(f"[tiktok] acervo de 2025 ainda tem {acervo_left} vídeos: 14h e 20h30 ficam com ele")
+        return 0
+    use_stream("tiktok")
+    queue = load_queue()
+    taken = acervo_taken | {q["tiktok_scheduled_for"] for q in queue if q.get("tiktok_scheduled_for")}
+    now = datetime.now(BRT)
+    created = 0
+    for offset in range(days_ahead + 1):
+        day = (now + timedelta(days=offset)).date()
+        if REEL_WEEKDAYS_ONLY and day.weekday() >= 5:
+            continue
+        md = f"{day:%m-%d}"
+
+        def theme_rank(q):
+            window = TIKTOK_THEME_WINDOWS.get(q.get("theme", ""))
+            if not window:
+                return 1                       # sem tema de data (inclui bastidores): qualquer dia
+            if window[0] <= md <= window[1]:
+                return 0                       # tema na semana dele: prioridade
+            return None                        # tema fora da semana (Halloween em dezembro): não entra
+        for hhmm in TIKTOK_OURS_SLOTS_BRT:
+            when = datetime.strptime(f"{day} {hhmm}", "%Y-%m-%d %H:%M").replace(tzinfo=BRT)
+            stamp = when.strftime("%Y-%m-%dT%H:%M:00")
+            if stamp in taken or when < now + timedelta(minutes=30) or created >= max_new:
+                continue
+            pool = sorted((q for q in pending(queue) if _is_short(q) and theme_rank(q) is not None
+                           and q.get("caption_check") != "revisar" and not q.get("cartao_erro")),
+                          key=lambda q: (theme_rank(q), q.get("plan_order", 0)))
+            for item in pool[:3]:                    # até 3 candidatos por horário
+                text = item.get("cartao_text") or _cartao_text(item)
+                if not text:
+                    item["cartao_erro"] = "sem frase que passe na checagem"
+                    save_queue(queue)
+                    continue
+                item["cartao_text"] = text
+                if not item.get("asset_url_cartao"):
+                    try:
+                        with tempfile.TemporaryDirectory(prefix="morsa_cartao_") as tmp:
+                            item["asset_url_cartao"] = _upload_asset(_make_cartao(item, text, tmp))
+                    except YouTubeBlocked as e:
+                        logger.warning(f"[tiktok] YouTube bloqueou, paro por aqui: {e}")
+                        save_queue(queue)
+                        return created
+                    except Exception as e:
+                        item["cartao_erro"] = str(e)[:150]
+                        logger.warning(f"[tiktok] cartão falhou em {item['video_id']}: {item['cartao_erro']}")
+                        save_queue(queue)
+                        continue
+                    save_queue(queue)
+                try:
+                    caption = _checked_caption(item)
+                except CaptionUnavailable as e:
+                    logger.warning(f"[tiktok] sem cota para legenda, paro por aqui: {e}")
+                    save_queue(queue)
+                    return created
+                if caption is None:
+                    item["caption_check"] = "revisar"
+                    save_queue(queue)
+                    continue
+                try:
+                    tk = tiktok.post_video(item["asset_url_cartao"], caption, scheduled_for=stamp)
+                except Exception as e:
+                    logger.error(f"[tiktok] agendamento falhou: {e}")
+                    save_queue(queue)
+                    return created
+                item.update(caption=caption, caption_check="ok", caption_problems=[],
+                            tiktok_id=tk["id"], tiktok_status="scheduled", tiktok_scheduled_for=stamp,
+                            tiktok_format="cartao", posted=True, posted_at=stamp)
+                taken.add(stamp)
+                save_queue(queue)
+                created += 1
+                logger.info(f"[tiktok] reel nosso agendado {stamp}: {text}")
+                time.sleep(3)
+                break
+    return created
 
 
 HOOK_SECONDS = 3.2   # a pergunta só abre o vídeo: tela inteira com texto o tempo todo o Tulio achou feio (24/11/2026)
@@ -1398,9 +1506,11 @@ def brand(days: int = 6, limit: int = 6) -> int:
 
 # Cartão Morsa (teste aprovado pelo Tulio em 29/11/2026): o formato dos reels que passaram
 # de 1 milhão em 2025. Cartão com o avatar, o nome e uma frase nossa no alto, a cena oficial
-# logo abaixo, durante o vídeo todo. Sai de terça a sexta; segunda fica com a pergunta de
-# 3 s (`brand`) para comparar. `CARTAO_DAYS=off` desliga. A revisão noturna compara os dois.
-_cartao_env = os.environ.get("CARTAO_DAYS", "1,2,3,4")
+# logo abaixo, durante o vídeo todo. No teste (01 a 12/12) saiu de terça a sexta e a segunda
+# ficou com a pergunta de 3 s (`brand`). O Cartão ganhou (2,7 envios por mil de alcance contra
+# 0 da pergunta) e, desde 15/12/2026 (ok do Tulio: "Sim"), sai também na segunda.
+# `CARTAO_DAYS=off` desliga; "1,2,3,4" volta a deixar a segunda com a pergunta.
+_cartao_env = os.environ.get("CARTAO_DAYS", "0,1,2,3,4")
 CARTAO_DAYS = set() if _cartao_env == "off" else {int(d) for d in _cartao_env.split(",") if d.strip()}
 CARTAO_TEST = ("2026-12-01", "2026-12-12")
 CROSSPOST_FORMATS = set(os.environ.get("CROSSPOST_FORMATS", "cartao,proprio").split(","))
@@ -1636,6 +1746,8 @@ def main():
         for q in todo:
             print(f"{q['tiktok_scheduled_for'][5:16].replace('T', ' ')} | {q['channel']}: {q['title'][:70]}")
         print(f"{len(todo)} agendados | {len(pending(load_queue()))} na fila do TikTok")
+    elif cmd == "tiktok-nossos":
+        logger.info(f"[tiktok] reels nossos agendados (14h e 20h30): {schedule_tiktok_ours()}")
     elif cmd == "backstage":
         logger.info(f"bastidores novos nos planos: {find_backstage()}")
     elif cmd == "brand":
