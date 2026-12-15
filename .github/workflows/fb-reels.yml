@@ -39,6 +39,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      # ffprobe mede a duração dos campeões do Instagram (10 a 90 s)
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Campeões do Instagram (domingo)
+        run: if [ "$(date -u +%u)" = "7" ]; then python3 src/fb_reels.py top-scan || true; fi
+      - name: Medir views
+        run: python3 src/fb_reels.py medir || true
       - name: Completar agenda
         run: python3 src/fb_reels.py fill --days "${{ github.event.inputs.days || '2' }}"
       - name: Status
@@ -48,6 +54,7 @@ jobs:
           git config user.name "morsa-bot"
           git config user.email "bot@morsadigital.com"
           git add data/fb_reels_bonus.json data/reel_queue_tiktok.json
+          if [ -f data/fb_top.json ]; then git add data/fb_top.json; fi
           git diff --staged --quiet && exit 0
           git commit -m "chore: reels do Facebook agendados [skip ci]"
           for i in 1 2 3 4; do

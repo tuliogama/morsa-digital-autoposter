@@ -10,6 +10,9 @@ mas faltaram 4 reels. Este script mantém a agenda da Página cheia: 5 reels por
 Fontes, da mais segura para a monetização à menos segura:
   proprio  reels nossos da CCXP26 (Release ccxp26-ao-vivo, data/ccxp_live.json; story não)
   acervo   reels do Morsa de 2025 (Release zernio-retro, data/zernio_retro.json)
+  top      reel do Morsa com 10 mil views ou mais no Instagram, fora do acervo e da CCXP
+           (pedido do Tulio, 14/12: "faz o mesmo pro facebook do Morsa", igual ao Ordem),
+           do mais visto para o menos. Lista em data/fb_top.json (top-scan, aos domingos).
   short    Short oficial de estúdio da fila parada do TikTok (no máximo 1 por dia;
            repost demais de terceiros tira a Página da monetização)
 Prefere 45 a 60 s (o painel mostrou 72% mais views), nunca abaixo de 10 s nem acima
@@ -19,11 +22,17 @@ Uso:
   python3 src/fb_reels.py fill [--days 2] [--dry]     completa a agenda
   python3 src/fb_reels.py slots "2026-12-14 18:00" ... [--dry]   horários avulsos
   python3 src/fb_reels.py status                       agenda e contagem da semana
+  python3 src/fb_reels.py top-scan                     campeões de views do Instagram
+  python3 src/fb_reels.py medir                        views de cada reel no registro
+
+A semana do bônus vai de domingo a sábado: se só os horários normais não fecham 30 reels
+(semana que começou vazia, reel que falhou), future_slots abre extras (EXTRAS) até cobrir.
 """
 import json
 import os
 import re
 import sys
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -41,8 +50,12 @@ RETRO = os.path.join(ROOT, "data", "zernio_retro.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "tuliogama/morsa-digital-autoposter")
 SLOTS = [int(h) for h in os.environ.get("FB_REEL_SLOTS_BRT", "11,13,15,18,21").split(",") if h.strip()]
 # ordem das fontes em cada horário do dia; se a fonte acabar, vai a próxima da lista
-PATTERN = ["proprio", "acervo", "short", "acervo", "proprio"]
-FALLBACK = ["proprio", "acervo", "short"]
+PATTERN = ["proprio", "acervo", "top", "acervo", "top"]
+FALLBACK = ["proprio", "acervo", "top", "short"]
+TOP = os.path.join(ROOT, "data", "fb_top.json")
+TOP_MIN_VIEWS = 10000
+BONUS_SEMANA = 30
+EXTRAS = [int(h) for h in os.environ.get("FB_REEL_EXTRAS_BRT", "22,9,17").split(",") if h.strip()]
 MAX_SHORT_DIA = 1
 MIN_S, MAX_S = 10, 90
 
@@ -146,6 +159,71 @@ def cands_acervo(used):
     return out
 
 
+def top_scan():
+    """Reels do Morsa no Instagram com 10 mil views ou mais, fora do acervo e da CCXP."""
+    from concurrent.futures import ThreadPoolExecutor
+    tok, _ = _token()
+    ig = os.environ["IG_USER_ID"]
+    items, after = [], None
+    while True:
+        p = {"fields": "id,media_type,timestamp,caption", "limit": 100, "access_token": tok}
+        if after:
+            p["after"] = after
+        r = _req(f"{G}/{ig}/media", p, method="GET")
+        items += [m for m in r.get("data", []) if m.get("media_type") == "VIDEO"]
+        after = r.get("paging", {}).get("cursors", {}).get("after")
+        if not r.get("paging", {}).get("next"):
+            break
+
+    def views(m):
+        try:
+            r = _req(f"{G}/{m['id']}/insights", {"metric": "views", "access_token": tok}, method="GET")
+            m["views"] = r["data"][0]["values"][0]["value"]
+        except Exception:
+            pass
+        return m
+
+    with ThreadPoolExecutor(8) as ex:
+        items = list(ex.map(views, items))
+    fora = {str(i.get("ig_id")) for i in _load(RETRO, [])} | set(_load(CCXP, {}))
+    recente = (datetime.now(BRT) - timedelta(days=60)).strftime("%Y-%m-%d")
+    top = [{k: m.get(k) for k in ("id", "views", "timestamp", "caption")} for m in items
+           if (m.get("views") or 0) >= TOP_MIN_VIEWS and m["id"] not in fora and m["timestamp"][:10] < recente]
+    top.sort(key=lambda m: -m["views"])
+    json.dump({"em": datetime.now(BRT).strftime("%d/%m/%Y"), "reels": top}, open(TOP, "w"), indent=1, ensure_ascii=False)
+    print(f"{len(top)} reels campeões fora do acervo")
+
+
+def _limpa_legenda(cap):
+    """Tira o "Siga @morsadigital" e o link na bio das legendas antigas; crédito fica."""
+    linhas = [l for l in (cap or "").splitlines() if not re.search(r"@morsadigital|@ordemsithbrasil|\blink\b", l, re.I)]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
+
+
+def cands_top(used):
+    out = []
+    for m in _load(TOP, {}).get("reels", []):
+        if f"ig:{m['id']}" in used:
+            continue
+        out.append({"key": f"ig:{m['id']}", "source": "top", "dur": None, "ig_id": m["id"], "url": None,
+                    "caption": _limpa_legenda(m.get("caption")), "title": (m.get("caption") or "")[:60],
+                    "views": m["views"]})
+    return out
+
+
+def _resolve_top(c):
+    """URL do vídeo no Instagram (expira, por isso só na hora) e duração: 10 a 90 s."""
+    tok, _ = _token()
+    try:
+        c["url"] = _req(f"{G}/{c['ig_id']}", {"fields": "media_url", "access_token": tok}, method="GET")["media_url"]
+        r = subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration", "-of", "csv=p=0", c["url"]],
+                           capture_output=True, text=True, timeout=60)
+        c["dur"] = round(float(r.stdout.strip()))
+    except Exception:
+        return False
+    return MIN_S <= c["dur"] <= MAX_S
+
+
 def cands_short(used):
     import reel_queue as rq
     rq.use_stream("tiktok")
@@ -171,7 +249,7 @@ def _caption(c):
         except Exception as e:      # sem modelo no ar: pula o Short, não trava a agenda
             print("      sem legenda:", str(e)[:80])
             return ""
-    if c["source"] == "acervo" and c.get("caption"):
+    if c["source"] in ("acervo", "top") and c.get("caption"):
         return c["caption"]
     return _ig_caption(c["ig_id"]) or c["title"]
 
@@ -222,7 +300,17 @@ def upload(c, caption, when):
     ts = int(when.timestamp())
     start = _req(f"{G}/{page}/video_reels", {"upload_phase": "start", "access_token": tok})
     vid = start["video_id"]
-    _req(start["upload_url"], headers={"Authorization": f"OAuth {tok}", "file_url": c["url"]})
+    if c["source"] == "top":
+        # a Meta não busca a URL do próprio Instagram (403 no proxy): vão os bytes
+        with urllib.request.urlopen(c["url"], timeout=180) as r:
+            data = r.read()
+        req = urllib.request.Request(start["upload_url"], data=data, method="POST",
+                                     headers={"Authorization": f"OAuth {tok}", "offset": "0",
+                                              "file_size": str(len(data))})
+        with urllib.request.urlopen(req, timeout=300) as r:
+            r.read()
+    else:
+        _req(start["upload_url"], headers={"Authorization": f"OAuth {tok}", "file_url": c["url"]})
     fin = _req(f"{G}/{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "access_token": tok,
                                            "video_state": "SCHEDULED", "scheduled_publish_time": ts,
                                            "description": caption})
@@ -236,7 +324,8 @@ def schedule(slots, dry=False):
     used = {x.get("key") or x["video_id"] for x in log}
     taken = {x["agendado"] for x in log if x.get("ok")}
     on_page = set() if dry else page_descriptions()
-    pools = {"proprio": cands_proprio(used), "acervo": cands_acervo(used), "short": cands_short(used)}
+    pools = {"proprio": cands_proprio(used), "acervo": cands_acervo(used), "top": cands_top(used),
+             "short": cands_short(used)}
     shorts_dia = {}
     for x in log:
         if x.get("source") == "short" or (not x.get("source") and x.get("ok")):
@@ -256,7 +345,12 @@ def schedule(slots, dry=False):
             picked = None
             while pools[src]:
                 c = pools[src].pop(0)
-                if c["key"] in used or (not dry and not _alive(c["url"])):
+                if c["key"] in used:
+                    continue
+                if src == "top" and not _resolve_top(c):
+                    used.add(c["key"])
+                    continue
+                if not dry and not _alive(c["url"]):
                     continue
                 cap = _ok_caption(_caption(c))
                 if not cap or _DATED.search(cap) or _BROKEN.search(re.sub(r"[^\S\n]*#\w+", "", cap).strip()):
@@ -301,16 +395,74 @@ def schedule(slots, dry=False):
     return done
 
 
+def _quando(x):
+    return datetime.strptime(x["agendado"], "%Y-%m-%d %H:%M").replace(tzinfo=BRT)
+
+
+def semana_bonus(now=None):
+    """Semana do bônus: domingo a sábado (o painel contou 6-12/12 assim)."""
+    now = now or datetime.now(BRT)
+    ini = (now - timedelta(days=(now.weekday() + 1) % 7)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return ini, ini + timedelta(days=7)
+
+
 def future_slots(days):
+    """
+    Horários normais dos próximos `days` dias e, se a semana do bônus não fecha 30 reels só
+    com eles, extras (EXTRAS) nos dias da janela até cobrir a falta com 1 de folga, no
+    máximo 3 por dia.
+    """
     now = datetime.now(BRT)
+    livre = now + timedelta(minutes=30)   # a Meta exige agendamento com folga
     out = []
     for d in range(days + 1):
         base = (now + timedelta(days=d)).replace(minute=0, second=0, microsecond=0)
         for h in SLOTS:
             t = base.replace(hour=h)
-            if t > now + timedelta(minutes=30):   # a Meta exige agendamento com folga
+            if t > livre:
                 out.append(t)
-    return out
+    ini, fim = semana_bonus(now)
+    normais = {x["agendado"] for x in _load(LOG, []) if x.get("ok") and ini <= _quando(x) < fim}
+    dia = max(now, ini)
+    while dia < fim:
+        for h in SLOTS:
+            t = dia.replace(hour=h, minute=0, second=0, microsecond=0)
+            if livre < t < fim:
+                normais.add(t.strftime("%Y-%m-%d %H:%M"))
+        dia = (dia + timedelta(days=1)).replace(hour=0)
+    falta = BONUS_SEMANA + 1 - len(normais)
+    for d in range(days + 1):
+        base = (now + timedelta(days=d)).replace(minute=0, second=0, microsecond=0)
+        for h in EXTRAS[:3]:
+            t = base.replace(hour=h)
+            if falta > 0 and livre < t < fim and h not in SLOTS:
+                out.append(t)
+                falta -= 1
+    return sorted(out)
+
+
+def medir():
+    """Views de cada reel publicado (campo `views` do vídeo), até 14 dias depois de sair."""
+    from statistics import median
+    tok, _ = _token()
+    log = _load(LOG, [])
+    now = datetime.now(BRT)
+    for x in log:
+        if not x.get("ok") or not x.get("fb_video_id"):
+            continue
+        age = now - _quando(x)
+        if age < timedelta(hours=1) or (x.get("views") is not None and age > timedelta(days=14)):
+            continue
+        try:
+            x["views"] = int(_req(f"{G}/{x['fb_video_id']}", {"fields": "views", "access_token": tok},
+                                  method="GET").get("views") or 0)
+        except Exception as e:
+            print("  sem views:", x["fb_video_id"], str(e)[:100])
+    json.dump(log, open(LOG, "w"), indent=1, ensure_ascii=False)
+    for s_ in ("proprio", "acervo", "top", "short"):
+        v = [x["views"] for x in log if x.get("source") == s_ and x.get("views") is not None]
+        if v:
+            print(f"{s_:7} {len(v)} medidos, mediana {median(v):.0f} views")
 
 
 def status():
@@ -322,8 +474,13 @@ def status():
     print(f"Últimos 7 dias + agenda: {len(rec)} reels ({len(fut)} ainda agendados)")
     for x in sorted(rec, key=lambda x: x["agendado"]):
         print(f"  {x['agendado']} {x.get('source', 'short'):7} {x['video_id']}")
+    ini, fim = semana_bonus(now)
+    sem = [x for x in log if x.get("ok") and ini <= _quando(x) < fim]
+    print(f"Semana do bônus {ini:%d/%m} a {fim - timedelta(days=1):%d/%m}: {len(sem)} de {BONUS_SEMANA} reels"
+          f" ({len([x for x in sem if _quando(x) <= now])} já no ar)")
     used = {x.get("key") or x["video_id"] for x in log}
-    print(f"Estoque: próprio {len(cands_proprio(used))}, acervo {len(cands_acervo(used))}, short {len(cands_short(used))}")
+    print(f"Estoque: próprio {len(cands_proprio(used))}, acervo {len(cands_acervo(used))}, "
+          f"top {len(cands_top(used))}, short {len(cands_short(used))}")
 
 
 def main():
@@ -332,6 +489,10 @@ def main():
     cmd = args[0] if args else "status"
     if cmd == "status":
         return status()
+    if cmd == "top-scan":
+        return top_scan()
+    if cmd == "medir":
+        return medir()
     if cmd == "fill":
         if os.environ.get("FB_REELS", "on") == "off" and not dry:
             print("FB_REELS=off, nada a fazer")

@@ -651,5 +651,12 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   auditada, no máximo 1 por dia (repost de terceiro tira a Página da monetização). Prefere 45 a
   60 s (painel: 72% mais views). Log em `data/fb_reels_bonus.json`; confere a legenda contra os
   reels que já estão na Página. Desligar: variável do repositório `FB_REELS=off`.
+  **Igual ao Ordem (14/12/2026, pedido do Tulio: "faz o mesmo pro facebook do Morsa"):** semana do
+  bônus é domingo a sábado e, se os horários normais não fecham 30, `future_slots` abre extras
+  (22h, 9h, 17h; até 3 por dia). Nova fonte `top`: reels do Morsa com 10 mil views ou mais no
+  Instagram fora do acervo e da CCXP (`top-scan`, aos domingos, `data/fb_top.json`), do mais visto
+  para o menos, em 2 dos 5 horários (15h e 21h); sobem por bytes (a Meta não busca a URL do
+  Instagram: 403), só de 10 a 90 s (ffprobe), sem "Siga @morsadigital"; os mesmos filtros de
+  legenda datada, nome apagado e já na Página. `medir` guarda as views de cada reel no registro.
   Plano visual: https://claude.ai/artifact/5jzA2UWhoLjm4dvzYZ3uPu. O acervo dura até ~26/12 a esse
   ritmo: depois disso precisa de vídeo novo nosso (Voz do Brasil, vídeos do Tulio e do Pedro).
