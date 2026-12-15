@@ -1147,7 +1147,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=TG16ToqT1HM",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM_ig.mp4",
     "added_at": "2026-10-07T04:33:48.283716-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 47,
     "layout": "vertical",
@@ -1158,7 +1158,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/TG16ToqT1HM.mp4",
-    "ig_hook": "Shrek ainda te faz rir?"
+    "ig_hook": "Shrek ainda te faz rir?",
+    "posted_at": "2026-12-15T11:01:43.824621-03:00",
+    "media_id": "18082681115777834",
+    "ig_format": "cartao",
+    "tiktok_id": "6b2148492508ffd702368c83",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b214911b9cefa0bbe9a02a5",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=0Mr1Vj6zxnE"
   },
   {
     "video_id": "FVpUp6uzcKk",
