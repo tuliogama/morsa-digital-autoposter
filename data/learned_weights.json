@@ -38,8 +38,8 @@
       "adjust": 0
     },
     "other": {
-      "n": 23,
-      "median": 10,
+      "n": 22,
+      "median": 10.0,
       "adjust": 0
     },
     "series": {
@@ -48,10 +48,10 @@
       "adjust": 0
     },
     "starwars": {
-      "n": 2,
-      "median": 7.0,
+      "n": 3,
+      "median": 6,
       "adjust": 0
     }
   },
-  "generated_at": "2026-12-15T17:02:15.751129-03:00"
+  "generated_at": "2026-12-16T09:07:11.140420-03:00"
 }
