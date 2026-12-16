@@ -1235,11 +1235,11 @@
     "lang": "pt",
     "cartao_text": "Guilherme Briggs e Marco Ribeiro vão dar voz aos novos brinquedos no Toy Story 5.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI_cartao.mp4",
-    "caption": "Quem pra você merece ser dublador de Toy Story 5?\n\nVer Maisa e Rafael Infante sendo desafiados por Guilherme Briggs e Marco Ribeiro é muito nostálgico.\nÉ tipo ver a troca de geração acontecendo na prática, com os veteranos testando os novos talentos.\nDá vontade de saber se eles passaram na prova ou se ficaram no chinelo.\n\nComenta aí quem você acha que vai roubar a cena nas vozes do novo filme.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital",
+    "caption": "Quem você prefere: a voz clássica ou a nova geração?\n\nVer maisa e Rafael Infante sendo testados por Guilherme Briggs e Marco Ribeiro é legal demais.\nParece que o legado do Rei dos Brinquedos está bem guardado nas mãos deles.\nComenta aí: quem é o seu dublador favorito da franquia?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#ToyStory #ToyStory5 #Maisa #RafaelInfante #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Ver Maisa e Rafael Infante sendo desafiados por Guilherme Briggs e Marco Ribeiro é muito nostálgico.",
-      "detalhe sem base: Dá vontade de saber se eles passaram na prova ou se ficaram no chinelo."
+      "detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!",
+      "detalhe sem base: Ver maisa e Rafael Infante sendo testados por Guilherme Briggs e Marco Ribeiro é legal demais."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI.mp4",
     "ig_hook": "Toy Story 5 traz novos dubladores?"
@@ -1320,7 +1320,9 @@
     "kind": "cena",
     "plan_order": 54,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Vazou o Homem-Aranha passando perrengue desde o dia 1. Marca aquele amigo que vai rir disso.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/z5jh051eyl4_cartao.mp4"
   },
   {
     "video_id": "bHjW0xq8oSg",

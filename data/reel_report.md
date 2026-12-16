@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 15/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 15/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-80 na fila | legendas ok: 9 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 15/12 — Posso ver Shrek pela 7286x mas sempre vou rir como se fosse a 1° toda vez que o 
-Prime Video Brasil · vertical · pt · legenda: ok
-
-```
-O Burro é o melhor personagem de Shrek ou você tá sendo ingênuo?
-
-É impossível não rir da voz e da energia dele.
-Toda vez que ele abre a boca, a cena ganha uma vida nova.
-É aquele tipo de momento que nunca perde o efeito.
-
-Comenta aí qual frase do Burro é a sua favorita.
-
-Vídeo: Prime Video Brasil (canal oficial no YouTube)
-
-#Shrek #Burro #DreamWorks #Animação #MorsaDigital
-```
+79 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 16/12 — O MUNDO FICOU EM FESTA DEPOIS DESSA CENA DO JOFFREY EM #GOT! 😉
 HBO Brasil · vertical · pt · legenda: ok
@@ -56,20 +39,18 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Ver Maisa e Rafael Infante sendo desafiados por Guilherme Briggs e Marco Ribeiro é muito nostálgico.; detalhe sem base: Dá vontade de saber se eles passaram na prova ou se ficaram no chinelo.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Ver maisa e Rafael Infante sendo testados por Guilherme Briggs e Marco Ribeiro é legal demais.)
 
 ```
-Quem pra você merece ser dublador de Toy Story 5?
+Quem você prefere: a voz clássica ou a nova geração?
 
-Ver Maisa e Rafael Infante sendo desafiados por Guilherme Briggs e Marco Ribeiro é muito nostálgico.
-É tipo ver a troca de geração acontecendo na prática, com os veteranos testando os novos talentos.
-Dá vontade de saber se eles passaram na prova ou se ficaram no chinelo.
-
-Comenta aí quem você acha que vai roubar a cena nas vozes do novo filme.
+Ver maisa e Rafael Infante sendo testados por Guilherme Briggs e Marco Ribeiro é legal demais.
+Parece que o legado do Rei dos Brinquedos está bem guardado nas mãos deles.
+Comenta aí: quem é o seu dublador favorito da franquia?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #MaisaSilveira #MorsaDigital
+#ToyStory #ToyStory5 #Maisa #RafaelInfante #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
