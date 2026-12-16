@@ -1180,7 +1180,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=FVpUp6uzcKk",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk_ig.mp4",
     "added_at": "2026-10-07T04:36:14.880081-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 48,
     "layout": "vertical",
@@ -1191,7 +1191,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FVpUp6uzcKk.mp4",
-    "ig_hook": "Essa cena do Joffrey é a sua favorita ou só o caos?"
+    "ig_hook": "Essa cena do Joffrey é a sua favorita ou só o caos?",
+    "posted_at": "2026-12-16T11:11:32.958858-03:00",
+    "media_id": "18120048629160870",
+    "ig_format": "cartao",
+    "tiktok_id": "6b229c15652d7f39f4b15dc4",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b229c549894b2768fe13111",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=IIeklx2G4Io"
   },
   {
     "video_id": "-XwI8PkthCk",
