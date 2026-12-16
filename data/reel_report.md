@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 16/12/2026 01:33 BRT
+# Fila de reels @morsadigital — 16/12/2026 03:33 BRT
 
 ## cenas — a partir das 11h
 
@@ -39,20 +39,19 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Eles são as novas vozes de #ToyStory5; detalhe sem base: Guilherme e Marco entregando o bastão pra Maisa e Rafael)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Quem mais sentiu um frio na barriga ao saber que o Woody e o Buzz trocaram de voz?; detalhe sem base: Nada como ver as novas vozes, Maisa e Rafael Infante, sendo testadas pelos gigantes Guilherme Briggs e Marco Ribeiro.)
 
 ```
-Guilherme e Marco entregando o bastão pra Maisa e Rafael te pegou de surpresa?
+Quem mais sentiu um frio na barriga ao saber que o Woody e o Buzz trocaram de voz?
 
-Ver os dubladores originais desafiando as novas vozes de Toy Story 5 é um momento nostálgico demais.
-É esse tipo de transição que mostra o quanto a franquia cresceu junto com a gente.
-A energia parece ter passado de geração pra geração de forma natural.
+Nada como ver as novas vozes, Maisa e Rafael Infante, sendo testadas pelos gigantes Guilherme Briggs e Marco Ribeiro.
+Ver essa troca de bastidores é o tipo de conteúdo que faz qualquer fã da franquia sentir o peso da mudança.
 
-Comenta aí: você já sabia que eles seriam as novas vozes?
+Comenta aí quem você acha que vai roubar a cena: os veteranos ou os novatos?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory5 #BuzzLightyear #Woody #GuilhermeBriggs #MorsaDigital
+#ToyStory #ToyStory5 #Woody #BuzzLightyear #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -723,18 +722,18 @@ Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 ```
 
 ### 21/12 — Esqueceram de Mim no Lar, Doce Lar | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: revisar (detalhe sem base: Como parte do especial de fim de ano da Morsa; detalhe sem base: essa releitura dos clássicos de Disney+)
+Disney+ Brasil · horizontal · pt · legenda: revisar (detalhe sem base: especial de Natal da Morsa)
 
 ```
-Esqueceram de Mim no Lar, Doce Lar é aquele tipo de filme que faz a gente fechar os olhos e só sentir o cheiro de pinheiro.
+Esqueceram de Mim no Lar, Doce Lar: aquele clássico que a gente já conhece e que ninguém cansa de rever toda vez que o frio chega.
 
-A trilha sonora já entra na cabeça e o clima de nostalgia bate forte, perfeito pra quem quer reviver a magia do Natal sem abrir a TV. Como parte do especial de fim de ano da Morsa, essa releitura dos clássicos de Disney+ é um abraço quentinho pra aquecer o coração antes das festas.
+É o especial de Natal da Morsa pra quem quer reviver a nostalgia pura da franquia. O trailer oficial dublado tá aqui pra lembretar por que essa história de família e travessuras ainda funciona tão bem na tela, mantendo a essência do original que marcou gerações inteiras no Brasil.
 
-Qual cena de filme de Natal você já viria de novo sem pensar duas vezes?
+Qual cena do filme original você mais sente falta de rever?
 
 Vídeo: Disney+ Brasil (canal oficial no YouTube)
 
-#EsqueceramDeMimNoLarDoceLar #DisneyPlus #Natal #FilmesDeNatal #Disney
+#EsqueceramDeMimNoLarDoceLar #DisneyPlus #Natal #FilmeOriginal #Nostalgia
 ```
 
 ### 22/12 — LEGO Star Wars: Especial de Festas | Trailer Oficial Dublado | Disney+
