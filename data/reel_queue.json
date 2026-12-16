@@ -1976,7 +1976,14 @@
     "theme": "natal",
     "layout": "horizontal",
     "lang": "pt",
-    "reprocessed": "179s em 24/11/2026"
+    "reprocessed": "179s em 24/11/2026",
+    "caption_style": "padrao",
+    "caption": "Esqueceram de Mim no Lar, Doce Lar é aquele tipo de filme que faz a gente fechar os olhos e só sentir o cheiro de pinheiro.\n\nA trilha sonora já entra na cabeça e o clima de nostalgia bate forte, perfeito pra quem quer reviver a magia do Natal sem abrir a TV. Como parte do especial de fim de ano da Morsa, essa releitura dos clássicos de Disney+ é um abraço quentinho pra aquecer o coração antes das festas.\n\nQual cena de filme de Natal você já viria de novo sem pensar duas vezes?\n\nVídeo: Disney+ Brasil (canal oficial no YouTube)\n\n#EsqueceramDeMimNoLarDoceLar #DisneyPlus #Natal #FilmesDeNatal #Disney",
+    "caption_check": "revisar",
+    "caption_problems": [
+      "detalhe sem base: Como parte do especial de fim de ano da Morsa",
+      "detalhe sem base: essa releitura dos clássicos de Disney+"
+    ]
   },
   {
     "video_id": "rsXfe4nX6tw",
