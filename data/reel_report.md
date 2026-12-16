@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 16/12/2026 03:33 BRT
+# Fila de reels @morsadigital — 16/12/2026 05:36 BRT
 
 ## cenas — a partir das 11h
 
@@ -39,19 +39,20 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Quem mais sentiu um frio na barriga ao saber que o Woody e o Buzz trocaram de voz?; detalhe sem base: Nada como ver as novas vozes, Maisa e Rafael Infante, sendo testadas pelos gigantes Guilherme Briggs e Marco Ribeiro.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Pensa na energia que vai ter quando o novo Buzz e o novo Woody falarem juntos.)
 
 ```
-Quem mais sentiu um frio na barriga ao saber que o Woody e o Buzz trocaram de voz?
+Maisa e Rafael Infante vão roubar a cena?
 
-Nada como ver as novas vozes, Maisa e Rafael Infante, sendo testadas pelos gigantes Guilherme Briggs e Marco Ribeiro.
-Ver essa troca de bastidores é o tipo de conteúdo que faz qualquer fã da franquia sentir o peso da mudança.
+Ver o teste deles com Guilherme Briggs e Marco Ribeiro já dá aquela ansiedade boa.
+Pensa na energia que vai ter quando o novo Buzz e o novo Woody falarem juntos.
+É o tipo de mudança que mexe com qualquer fã da franquia.
 
-Comenta aí quem você acha que vai roubar a cena: os veteranos ou os novatos?
+Qual é a sua opinião sobre as novas vozes?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #ToyStory5 #Woody #BuzzLightyear #MorsaDigital
+#ToyStory #BuzzLightyear #Woody #ToyStory5 #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -652,7 +653,7 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 15 | a revisar: 3 | dias sem reel no calendário: 0
+136 na fila | legendas ok: 16 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 16/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
 Marvel Brasil · horizontal · pt · legenda: ok
@@ -722,18 +723,18 @@ Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 ```
 
 ### 21/12 — Esqueceram de Mim no Lar, Doce Lar | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: revisar (detalhe sem base: especial de Natal da Morsa)
+Disney+ Brasil · horizontal · pt · legenda: ok
 
 ```
-Esqueceram de Mim no Lar, Doce Lar: aquele clássico que a gente já conhece e que ninguém cansa de rever toda vez que o frio chega.
+Esqueceram de Mim no Lar Doce Lar, aquele clássico que a gente ama, mas que sempre deixa a gente com aquele fio de esperança de que ele não seja só mais um filme de Natal genérico.
 
-É o especial de Natal da Morsa pra quem quer reviver a nostalgia pura da franquia. O trailer oficial dublado tá aqui pra lembretar por que essa história de família e travessuras ainda funciona tão bem na tela, mantendo a essência do original que marcou gerações inteiras no Brasil.
+É o tipo de produção que entra na lista do Disney+ com a missão de quebrar os clichês da época mais charmosa do ano, trazendo uma abordagem mais moderna para a história de um garoto esquecido no lar doce lar.
 
-Qual cena do filme original você mais sente falta de rever?
+Qual cena desse trailer te fez suspirar ou ficou aquela dúvida sobre como a história vai resolver o mistério?
 
 Vídeo: Disney+ Brasil (canal oficial no YouTube)
 
-#EsqueceramDeMimNoLarDoceLar #DisneyPlus #Natal #FilmeOriginal #Nostalgia
+#EsqueceramDeMimNoLarDoceLar #DisneyPlus #FilmesDeNatal #NatalNaMorsa #Cinematografia
 ```
 
 ### 22/12 — LEGO Star Wars: Especial de Festas | Trailer Oficial Dublado | Disney+
