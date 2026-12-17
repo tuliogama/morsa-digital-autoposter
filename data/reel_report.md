@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 16/12/2026 05:36 BRT
+# Fila de reels @morsadigital — 17/12/2026 03:26 BRT
 
 ## cenas — a partir das 11h
 
-79 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 16/12 — O MUNDO FICOU EM FESTA DEPOIS DESSA CENA DO JOFFREY EM #GOT! 😉
-HBO Brasil · vertical · pt · legenda: ok
-
-```
-Essa cena do Joffrey é a sua favorita ou só o caos?
-
-Aquele momento que virou lenda entre os fãs.
-Tem gente até hoje comentando e celebrando o impacto disso.
-É o tipo de cena que marca época na série.
-
-Qual é a sua reação a essa parte da trama?
-
-Vídeo: HBO Brasil (canal oficial no YouTube)
-
-#GameOfThrones #Joffrey #HBO #CulturaPop #MorsaDigital
-```
+78 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
 
 ### 17/12 — Dublagens do filme de MINECRAFT: QUAL FICOU MELHOR?
 Netflix Brasil · vertical · pt · legenda: ok
@@ -39,20 +22,20 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Pensa na energia que vai ter quando o novo Buzz e o novo Woody falarem juntos.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante assumem os papéis de Woody e Buzz em Toy Story 5.; detalhe sem base: Guilherme Briggs e Marco Ribeiro, que interpretaram os personagens anteriormente, deram o pontapé inicial nesse desafio.)
 
 ```
-Maisa e Rafael Infante vão roubar a cena?
+Você já imaginou a voz do Woody mudando na sua cabeça?
 
-Ver o teste deles com Guilherme Briggs e Marco Ribeiro já dá aquela ansiedade boa.
-Pensa na energia que vai ter quando o novo Buzz e o novo Woody falarem juntos.
-É o tipo de mudança que mexe com qualquer fã da franquia.
+Maisa e Rafael Infante assumem os papéis de Woody e Buzz em Toy Story 5.
+É a vez de novos dubladores darem vida aos clássicos da franquia.
+Guilherme Briggs e Marco Ribeiro, que interpretaram os personagens anteriormente, deram o pontapé inicial nesse desafio.
 
-Qual é a sua opinião sobre as novas vozes?
+Qual é a sua reação ao saber quem vai dublar os heróis agora?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #ToyStory5 #MorsaDigital
+#ToyStory5 #Woody #BuzzLightyear #MaisaSilveira #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -73,10 +56,20 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: ainda não gerada
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamou Ellie de "meu amor"; detalhe sem base: há 3 anos)
 
 ```
-(gerada na hora da publicação)
+Joel e Ellie: esse "meu amor" te pegou de surpresa?
+
+Relembre essa cena marcante da série.
+Ver o carinho deles nesse momento
+leva qualquer fã a revirar o coração.
+
+Qual foi o primeiro momento que te fez chorar?
+
+Vídeo: HBO Brasil (canal oficial no YouTube)
+
+#TheLastOfUs #HBO #Joel #Ellie #MorsaDigital
 ```
 
 ### 21/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
@@ -653,9 +646,9 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 16 | a revisar: 2 | dias sem reel no calendário: 0
+136 na fila | legendas ok: 17 | a revisar: 2 | dias sem reel no calendário: 0
 
-### 16/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
+### 17/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
 Marvel Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -668,21 +661,6 @@ Você já parou pra pensar em qual cena desse teaser ficou gravada na sua memór
 Vídeo: Marvel Brasil (canal oficial no YouTube)
 
 #VingadoresDoutorDestino #Marvel #DoutorDestino #Vingadores #MCU
-```
-
-### 17/12 — Trailer Vingadores: ULTIMATO -  25 de abril nos cinemas
-Marvel Brasil · horizontal · pt · legenda: ok
-
-```
-Vingadores: Ultimato. Só de ver esse título agora, dá pra sentir o peso do que veio depois.
-
-Esse trailer marcou o início da contagem regressiva para o clímax da saga, lançando dúvidas sobre como as coisas realmente terminariam.
-
-Qual cena desse trailer ficou gravada na sua memória até hoje?
-
-Vídeo: Marvel Brasil (canal oficial no YouTube)
-
-#VingadoresUltimato #MCU #Vingadores #Marvel #Nerdgeek
 ```
 
 ### 18/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
@@ -738,10 +716,18 @@ Vídeo: Disney+ Brasil (canal oficial no YouTube)
 ```
 
 ### 22/12 — LEGO Star Wars: Especial de Festas | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: ainda não gerada
+Disney+ Brasil · horizontal · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+LEGO Star Wars Especial de Festas, aquele clássico de dezembro que guarda um lugar especial no coração de quem cresceu com a saga.
+
+Vale relembrar essa animação que mistura a piada certeira dos blocos com a nostalgia pura da galáxia muito, muito distante. É o tipo de conteúdo que fica gravado na memória, perfeito para assistir de novo e reviver aquele clima de fim de ano sem pressa.
+
+Qual foi a primeira cena que te fez rir alto ou matar a saudade da trilogia original?
+
+Vídeo: Disney+ Brasil (canal oficial no YouTube)
+
+#LEGOStarWars #StarWars #DisneyPlus #Nerd #CulturaPop
 ```
 
 ### 23/12 — Ebenezer e os Fantasmas do Natal | Trailer Oficial 2 | DUB | Paramount Pictures 
@@ -1622,6 +1608,13 @@ Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 14/04 — Animais Fantásticos: Os Segredos de Dumbledore – Trailer Oficial 2
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 15/04 — Black Clover 2ª Temporada | TRAILER OFICIAL
+Crunchyroll Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
