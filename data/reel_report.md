@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 17/12/2026 03:26 BRT
+# Fila de reels @morsadigital — 17/12/2026 05:33 BRT
 
 ## cenas — a partir das 11h
 
@@ -22,20 +22,18 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante assumem os papéis de Woody e Buzz em Toy Story 5.; detalhe sem base: Guilherme Briggs e Marco Ribeiro, que interpretaram os personagens anteriormente, deram o pontapé inicial nesse desafio.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Quem aguenta maisa e Rafael Infante como Buzz e Woody?; detalhe sem base: Eles são as novas vozes de #ToyStory5; detalhe sem base: Guilherme Briggs e Marco Ribeiro desafiaram os novos dubladores a testarem seus conhecimentos sobre a franquia)
 
 ```
-Você já imaginou a voz do Woody mudando na sua cabeça?
+Quem aguenta maisa e Rafael Infante como Buzz e Woody?
 
-Maisa e Rafael Infante assumem os papéis de Woody e Buzz em Toy Story 5.
-É a vez de novos dubladores darem vida aos clássicos da franquia.
-Guilherme Briggs e Marco Ribeiro, que interpretaram os personagens anteriormente, deram o pontapé inicial nesse desafio.
+Guilherme Briggs e Marco Ribeiro desafiaram os novos dubladores a testarem seus conhecimentos sobre a franquia. É aquele momento clássico de quem cresceu com esses personagens agora passando o bastão para a nova geração de vozes.
 
-Qual é a sua reação ao saber quem vai dublar os heróis agora?
+Comenta aí qual é a sua opinião sobre essa troca de elenco.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory5 #Woody #BuzzLightyear #MaisaSilveira #MorsaDigital
+#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -56,20 +54,20 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamou Ellie de "meu amor"; detalhe sem base: há 3 anos)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor")
 
 ```
-Joel e Ellie: esse "meu amor" te pegou de surpresa?
+Joel chamando Ellie de "meu amor" ainda dói no coração?
 
-Relembre essa cena marcante da série.
-Ver o carinho deles nesse momento
-leva qualquer fã a revirar o coração.
+Essa cena da série The Last of Us ficou marcada pra muita gente.
+Ver a conexão entre os dois nesse momento muda completamente a dinâmica da história.
+Não tem como assistir e não sentir um aperto no peito.
 
-Qual foi o primeiro momento que te fez chorar?
+Qual é a sua resposta: você concorda com a intensidade desse momento ou acha que foi cedo demais?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
-#TheLastOfUs #HBO #Joel #Ellie #MorsaDigital
+#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital
 ```
 
 ### 21/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
