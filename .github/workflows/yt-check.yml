@@ -1,23 +1,31 @@
 name: Diagnóstico — YouTube no runner
 
-# Testa se o runner do GitHub consegue buscar e baixar do YouTube (sem publicar nada).
+# Nesta branch: publica os 2 longos do Doomsday no YouTube do Morsa (via Zernio).
 on:
   workflow_dispatch:
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
     steps:
-      - uses: denoland/setup-deno@v2
-      - run: pip install -q -U "yt-dlp[default]" && yt-dlp --version
-      - name: Cookies
-        env:
-          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
-        run: printf '%s' "$YOUTUBE_COOKIES" > /tmp/c.txt && wc -l /tmp/c.txt
-      - name: Sem cookies, com deno
-        continue-on-error: true
-        run: yt-dlp --no-playlist -f "bestvideo[ext=mp4][height<=720]+bestaudio[ext=m4a]/best[height<=720]" --merge-output-format mp4 -o a.mp4 "https://www.youtube.com/watch?v=TcBtFtkQFiU" 2>&1 | grep -v "^\[download\] *[0-9]" ; ls -la a.mp4
-      - name: Com cookies e deno
-        continue-on-error: true
-        run: yt-dlp --cookies /tmp/c.txt --no-playlist -f "bestvideo[ext=mp4][height<=720]+bestaudio[ext=m4a]/best[height<=720]" --merge-output-format mp4 -o b.mp4 "https://www.youtube.com/watch?v=TcBtFtkQFiU" 2>&1 | grep -v "^\[download\] *[0-9]" ; ls -la b.mp4
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+      - name: Publicar longos
+        run: python3 scripts/post_longos.py
