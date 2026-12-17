@@ -1,8 +1,7 @@
 name: Diagnóstico — YouTube no runner
 
 # Nesta branch: publica os 9 verticais do Doomsday (17/12/2026) nas 4 redes, cada um no
-# seu horário (scripts/post_shorts.py espera até a hora). Job do GitHub dura no máximo 6 h,
-# por isso os 3 da noite esperam num segundo lote.
+# seu horário, de 20 em 20 min (scripts/post_shorts.py espera até a hora).
 on:
   workflow_dispatch:
 
@@ -23,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        nome: [nota, doom, cgi, thor, comeco, cenafinal]
+        nome: [nota, doom, cgi, thor, comeco, cenafinal, robert, tony, formiga]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,33 +37,3 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: python3 scripts/post_shorts.py ${{ matrix.nome }}
 
-  espera:
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    steps:
-      - name: Espera até 18h BRT
-        run: |
-          alvo=$(date -u -d "2026-12-17 21:00" +%s); agora=$(date -u +%s)
-          [ $alvo -gt $agora ] && sleep $((alvo - agora)) || true
-
-  tarde:
-    needs: espera
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix:
-        nome: [robert, tony, formiga]
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          sparse-checkout: |
-            src
-            scripts
-            requirements.txt
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -q -r requirements.txt
-      - run: python3 scripts/post_shorts.py ${{ matrix.nome }}
