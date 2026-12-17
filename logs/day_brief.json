@@ -1,5 +1,5 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T12:08:31.192441+00:00",
-  "strategy_note": "Priorize pautas sobre GTA e Marvel, especialmente as que envolvem curiosidades ou vazamentos, que apresentam as médias mais altas do feed. Evite conteúdos de anime_big e other, categorias que estão abaixo da mediana geral com volume significativo de posts."
+  "generated_at": "2026-12-17T06:55:49.149303+00:00",
+  "strategy_note": "Priorize o conteúdo de Marvel, que apresenta a maior amostra (n=19) e mediana acima da média geral, mantendo a cota diária de GTA com foco no ângulo de filmes e quadrinhos que gerou os melhores resultados recentes. Evite pautas das categorias anime_big e other, que possuem volume suficiente para configurar tendência negativa com medianas abaixo da referência do feed."
 }
