@@ -69,5 +69,16 @@ def main(name: str, wait: bool = True) -> None:
     print("RESULT", json.dumps(out, ensure_ascii=False), flush=True)
 
 
+def yt_later(name: str, when: str) -> None:
+    """Só o YouTube, agendado (o canal bate no limite diário de uploads)."""
+    from publishers import youtube
+    _, title, caption = SHORTS[name]
+    res = youtube.post_short(f"{RAW}/doomsday_{name}.mp4", caption, title, scheduled_for=when)
+    print("RESULT", json.dumps({"name": name, "youtube": res, "scheduled_for": when}, ensure_ascii=False), flush=True)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], wait="--agora" not in sys.argv)
+    if "--yt" in sys.argv:
+        yt_later(sys.argv[1], sys.argv[sys.argv.index("--yt") + 1])
+    else:
+        main(sys.argv[1], wait="--agora" not in sys.argv)
