@@ -250,7 +250,8 @@
   "source": "acervo",
   "fb_video_id": "1691168546357021",
   "agendado": "2026-12-16 18:00",
-  "ok": true
+  "ok": true,
+  "views": 0
  },
  {
   "video_id": "ig:18447512860072683",
@@ -258,7 +259,8 @@
   "source": "acervo",
   "fb_video_id": "1922747998885080",
   "agendado": "2026-12-16 21:00",
-  "ok": true
+  "ok": true,
+  "views": 0
  },
  {
   "video_id": "ig:17902575774039621",
@@ -397,6 +399,14 @@
   "source": "top",
   "fb_video_id": "4515253322073069",
   "agendado": "2026-12-19 21:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:17932065428595508",
+  "key": "ig:17932065428595508",
+  "source": "top",
+  "fb_video_id": "29361011260192578",
+  "agendado": "2026-12-19 18:00",
   "ok": true
  }
 ]
