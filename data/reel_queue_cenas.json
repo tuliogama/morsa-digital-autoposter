@@ -1213,7 +1213,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=-XwI8PkthCk",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk_ig.mp4",
     "added_at": "2026-10-07T04:38:00.771981-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 49,
     "layout": "vertical",
@@ -1224,7 +1224,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/-XwI8PkthCk.mp4",
-    "ig_hook": "Qual dublagem do Chicken Jockey você acha que entregou mais?"
+    "ig_hook": "Qual dublagem do Chicken Jockey você acha que entregou mais?",
+    "posted_at": "2026-12-17T11:02:03.092362-03:00",
+    "media_id": "18137784757888963",
+    "ig_format": "cartao",
+    "tiktok_id": "6b23eb5b38022951a293091a",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b23eb695b1c6b2906eaca7c",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=56WrF17vXSA"
   },
   {
     "video_id": "cKCjqbOMHfI",
