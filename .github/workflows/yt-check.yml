@@ -1,8 +1,6 @@
 name: Diagnóstico — YouTube no runner
 
-# Nesta branch: publica os 9 verticais do Doomsday (17/12/2026) nas 4 redes, cada um no
-# seu horário, de 20 em 20 min. Agora: só o Short do Homem-Formiga, agendado para 18/12
-# (o canal bateu no limite diário de uploads do YouTube em 17/12).
+# Nesta branch: SEO dos vídeos do Doomsday (títulos, descrições, tags, capas e legenda .srt).
 on:
   workflow_dispatch:
 
@@ -17,13 +15,9 @@ env:
   MORSA_BROADCAST_CHANNEL_ID: ${{ secrets.MORSA_BROADCAST_CHANNEL_ID }}
 
 jobs:
-  cedo:
+  seo:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix:
-        nome: [formiga]
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,5 +30,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
-      - run: python3 scripts/post_shorts.py ${{ matrix.nome }} --yt 2026-12-18T17:15:00
-
+      - run: python3 scripts/seo_update.py
