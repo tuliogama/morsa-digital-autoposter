@@ -30,4 +30,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
-      - run: python3 scripts/seo_update.py
+      - run: python3 scripts/srt_only.py
