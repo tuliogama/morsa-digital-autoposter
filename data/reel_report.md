@@ -1,22 +1,22 @@
-# Fila de reels @morsadigital — 18/12/2026 03:33 BRT
+# Fila de reels @morsadigital — 18/12/2026 05:34 BRT
 
 ## cenas — a partir das 11h
 
 77 na fila | legendas ok: 7 | a revisar: 4 | dias sem reel no calendário: 0
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Toy Story 5)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante são a nova geração de Toy Story?; detalhe sem base: Eles são as novas vozes de #ToyStory5; detalhe sem base: Toy Story 5)
 
 ```
-Quem você torcia pra ganhar, a Maisa ou o Rafael?
+Maisa e Rafael Infante são a nova geração de Toy Story?
 
-Ver os dubladores de Toy Story 5 sendo testados pelos veteranos Guilherme Briggs e Marco Ribeiro é um momento que só quem acompanha a dublagem entende a dimensão. É a passagem de bastonete entre gerações de vozes que marcaram nossa infância e adolescência.
-
-Quem você acha que se saiu melhor no desafio?
+Ver os dubladores originais de Buzz e Woody desafiando os novos nomes é um misto de nostalgia e ansiedade.
+É o tipo de bastidor que faz a gente sentir o peso da história carregada por essas vozes.
+Comenta aí: você já ouviu essas vozes novas e o que achou?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory5 #Maisa #RafaelInfante #GuilhermeBriggs #MorsaDigital
+#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -37,14 +37,14 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor")
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor" ainda te dá arrepios?)
 
 ```
-Joel chamando Ellie de "meu amor" te pegou de surpresa ou você já esperava?
+Joel chamando Ellie de "meu amor" ainda te dá arrepios?
 
-Relembre esse momento que dividiu a comunidade em dois. A tensão e o sentimento ali são o que faz The Last of Us ser tão marcante para quem acompanhava a história.
-
-Qual é a sua opinião sobre essa cena?
+Relembre esse momento de conexão profunda entre os dois.
+É o tipo de cena que gruda na memória e mostra o quanto a relação deles evoluiu.
+Marca aquele amigo que precisa rever essa parte da série.
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -75,19 +75,19 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: Johnny Depp como Scrooge: você já viu essa interpretação ou ficou só na expectativa?)
+Paramount Brasil · vertical · pt · legenda: revisar (hashtag genérica)
 
 ```
-Johnny Depp como Scrooge: você já viu essa interpretação ou ficou só na expectativa?
+Ebenezer Scrooge com Johnny Depp, você torce pra dar certo ou tá cético?
 
-Aquele lado sombrio e cínico do personagem combina demais com o estilo dele.
-É o tipo de escolha de ator que gera muita polêmica nos comentários.
+Aquele clássico de Dickens ganhando vida com a energia única do Depp é uma combinação que todo fã de cinema quer rever.
+Ver como ele interpreta a personalidade do velho miserável deixa a gente empolgado pra mergulhar de novo nessa história.
 
-Comenta aí se você aprova ou se acha que era outro o ideal.
+Comenta aí o que você achou da atuação dele nesse papel.
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #FilmeDeNatal #MorsaDigital
+#JohnnyDepp #EbenezerScrooge #EbenezerEosFantasmasDoNatal #Cinema #MorsaDigital
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
