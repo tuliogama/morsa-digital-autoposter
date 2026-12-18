@@ -1,24 +1,24 @@
-# Fila de reels @morsadigital — 17/12/2026 23:33 BRT
+# Fila de reels @morsadigital — 18/12/2026 01:34 BRT
 
 ## cenas — a partir das 11h
 
-77 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
+77 na fila | legendas ok: 7 | a revisar: 4 | dias sem reel no calendário: 0
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Guilherme Briggs (a voz do Buzz); detalhe sem base: Marco Ribeiro (a voz do Woody); detalhe sem base: Maisa e Rafael Infante ... são as novas vozes de #ToyStory5; detalhe sem base: Toy Story 5)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Eles são as novas vozes de #ToyStory5!; detalhe sem base: É um verdadeiro bastidores das novas vozes de Toy Story 5.)
 
 ```
-Quem mais sentiu um frio na barriga ao ouvir a voz do Buzz?
+Você já tinha visto antes ou tá descobrindo agora?
 
-É o tipo de notícia que mexe com o coração do fã.
-Ter maisa e Rafael assumindo os papéis de Woody e Buzz
-é uma troca de bastão que promete marcar uma nova era.
+Guilherme Briggs e Marco Ribeiro desafiaram Maisa e Rafael Infante a testarem o conhecimento no universo de Toy Story.
 
-Comenta aí: você aceitaria essa nova voz pro seu brinquedo favorito?
+É um verdadeiro bastidores das novas vozes de Toy Story 5.
+
+Comenta aí qual dupla você acha que vai roubar a cena.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #ToyStory5 #Woody #BuzzLightyear #MorsaDigital
+#ToyStory #BuzzLightyear #Woody #ToyStory5 #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -39,14 +39,15 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor")
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: A cena do "meu amor" do Joel ainda te arrepia?)
 
 ```
-Joel chamando Ellie de "meu amor" te pegou de surpresa?
+A cena do "meu amor" do Joel ainda te arrepia?
 
-Essa cena é o tipo de momento que grava na memória e muda a forma como a gente vê a relação entre os dois. Cada palavra aqui carrega um peso que só quem acompanhou a jornada deles entende.
+Relembre esse momento que ficou gravado na memória de todo fã da série.
+É o tipo de detalhe que dá peso e emoção à relação entre os dois.
 
-Comenta aí: foi o momento que mais te emocionou ou tem outro que supera esse?
+Comenta aí: qual foi a primeira vez que você sentiu isso?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -77,10 +78,19 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: ainda não gerada
+Paramount Brasil · vertical · pt · legenda: revisar (trata vídeo antigo como novidade)
 
 ```
-(gerada na hora da publicação)
+Você curtiu a interpretação de Johnny Depp como Ebenezer Scrooge?
+
+O Natal chegou mais cedo e o ator já está preparado pra mostrar um pouquinho da sua personalidade no personagem.
+É difícil não se impressionar com essa energia que ele entrega logo de cara.
+
+Qual foi a sua primeira reação ao ver essa cena?
+
+Vídeo: Paramount Brasil (canal oficial no YouTube)
+
+#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #MorsaDigital
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
@@ -636,9 +646,9 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 17 | a revisar: 2 | dias sem reel no calendário: 0
+136 na fila | legendas ok: 18 | a revisar: 2 | dias sem reel no calendário: 0
 
-### 17/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
+### 18/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
 Marvel Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -653,7 +663,7 @@ Vídeo: Marvel Brasil (canal oficial no YouTube)
 #VingadoresDoutorDestino #Marvel #DoutorDestino #Vingadores #MCU
 ```
 
-### 18/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
+### 19/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
 PlayStation Brasil · vertical · pt · legenda: ok
 
 ```
@@ -666,21 +676,6 @@ Vai ser o jogo da década ou a pressão vai pesar na entrega?
 Vídeo: PlayStation Brasil (canal oficial no YouTube)
 
 #GTA6 #GrandTheftAuto #PlayStation5 #PS5 #Rockstar
-```
-
-### 19/12 — Marvel’s Iron Man – Trailer de Revelação | PS5
-PlayStation Brasil · horizontal · pt · legenda: ok
-
-```
-Homem de Ferro tem jogo solo e o trailer já deixou a gente sem fôlego.
-
-Não é só mais um título da Marvel no PS5, é a chance de vestir a armadura e sentir o peso da responsabilidade de Tony Stark. A promessa de forjar, voar e lutar com uma história inédita cheia de vilões lendários é o que faz o hype disparar.
-
-Você prefere focar na customização da armadura ou no combate aéreo?
-
-Vídeo: PlayStation Brasil (canal oficial no YouTube)
-
-#IronMan #MarvelsIronMan #PS5 #GamerBR #Marvel
 ```
 
 ### 20/12 — OPERAÇÃO NATAL l Trailer Oficial
@@ -721,10 +716,18 @@ Vídeo: Disney+ Brasil (canal oficial no YouTube)
 ```
 
 ### 23/12 — Ebenezer e os Fantasmas do Natal | Trailer Oficial 2 | DUB | Paramount Pictures 
-Paramount Brasil · horizontal · ? · legenda: ainda não gerada
+Paramount Brasil · horizontal · ? · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Tô sentindo o friozinho na espinha só de pensar no Scrooge de Johnny Depp. E você, já sentiu essa nostalgia maluca ou tá esperando a data pra conferir?
+
+O clássico do Dickens ganha vida com a cara do ator mais enigmático de Hollywood. É uma mistura perigosa de terror, comédia e aquele espírito natalino que a Paramount sabe explorar.
+
+Quem mais não consegue tirar a imagem do Depp caracterizado da cabeça?
+
+Vídeo: Paramount Brasil (canal oficial no YouTube)
+
+#Ebenezer #FantasmasDoNatal #JohnnyDepp #ParamountBrasil #Natal
 ```
 
 ### 24/12 — Gavião Arqueiro | Marvel Studios | Trailer Oficial Dublado | Disney+
@@ -741,7 +744,22 @@ Disney+ Brasil · horizontal · pt · legenda: ainda não gerada
 (gerada na hora da publicação)
 ```
 
-### 26/12 — Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)
+### 26/12 — Marvel’s Iron Man – Trailer de Revelação | PS5
+PlayStation Brasil · horizontal · pt · legenda: ok
+
+```
+Homem de Ferro tem jogo solo e o trailer já deixou a gente sem fôlego.
+
+Não é só mais um título da Marvel no PS5, é a chance de vestir a armadura e sentir o peso da responsabilidade de Tony Stark. A promessa de forjar, voar e lutar com uma história inédita cheia de vilões lendários é o que faz o hype disparar.
+
+Você prefere focar na customização da armadura ou no combate aéreo?
+
+Vídeo: PlayStation Brasil (canal oficial no YouTube)
+
+#IronMan #MarvelsIronMan #PS5 #GamerBR #Marvel
+```
+
+### 27/12 — Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)
 Sony Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -756,7 +774,7 @@ Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
 #SpiderManAcrossTheSpiderVerse #MilesMorales #SonyPicturesAnimation #Aranhaverso #SpiderMan
 ```
 
-### 27/12 — O MELHOR BATMAN DE TODOS OS TEMPOS
+### 28/12 — O MELHOR BATMAN DE TODOS OS TEMPOS
 Netflix Brasil · vertical · pt · legenda: ok
 
 ```
@@ -772,7 +790,7 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 #UmaAventuraLego #BatmanLego #Emmet #LegoMovies #MorsaDigital
 ```
 
-### 28/12 — Michael Jackson PLAGIOU Billy Ocean? | Todo Mundo Odeia O Chris | Paramount Plus
+### 29/12 — Michael Jackson PLAGIOU Billy Ocean? | Todo Mundo Odeia O Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ok
 
 ```
@@ -787,7 +805,7 @@ Vídeo: Paramount+ Brasil (canal oficial no YouTube)
 #TodoMundoOdeiaOChris #MikeEddie #TonyaHorne #ParamountPlus #MorsaDigital
 ```
 
-### 29/12 — O último dia do Peter Dinklage como Tyrion em GOT! 🥹
+### 30/12 — O último dia do Peter Dinklage como Tyrion em GOT! 🥹
 HBO Brasil · vertical · pt · legenda: ok
 
 ```
@@ -801,22 +819,6 @@ Qual foi a sua frase favorita do Tyrion?
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
 #GameOfThrones #TyrionLannister #PeterDinklage #HBO #MorsaDigital
-```
-
-### 30/12 — 25 ANOS DO BOB ESPONJA | Paramount Plus Brasil
-Paramount+ Brasil · vertical · pt · legenda: ok
-
-```
-Bob Esponja faz 25 anos: você ainda lembra o nome do bairro?
-
-É difícil acreditar que já se passaram 25 anos desde que aquela esponja amarela invadiu nossas telas.
-Quem cresceu assistindo a essas aventuras em Bikini Bottom tem uma memória afetiva enorme com a série.
-
-Comenta aí qual foi a primeira vez que você assistiu a um episódio.
-
-Vídeo: Paramount+ Brasil (canal oficial no YouTube)
-
-#BobEsponja #BikiniBottom #Nickelodeon #ParamountPlus #MorsaDigital
 ```
 
 ### 31/12 — Superman l Trailer Oficial Dublado
@@ -833,7 +835,23 @@ Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 (gerada na hora da publicação)
 ```
 
-### 02/01 — ELLIE CANTANDO TAKE ON ME - THE LAST OF US 2x04
+### 02/01 — 25 ANOS DO BOB ESPONJA | Paramount Plus Brasil
+Paramount+ Brasil · vertical · pt · legenda: ok
+
+```
+Bob Esponja faz 25 anos: você ainda lembra o nome do bairro?
+
+É difícil acreditar que já se passaram 25 anos desde que aquela esponja amarela invadiu nossas telas.
+Quem cresceu assistindo a essas aventuras em Bikini Bottom tem uma memória afetiva enorme com a série.
+
+Comenta aí qual foi a primeira vez que você assistiu a um episódio.
+
+Vídeo: Paramount+ Brasil (canal oficial no YouTube)
+
+#BobEsponja #BikiniBottom #Nickelodeon #ParamountPlus #MorsaDigital
+```
+
+### 03/01 — ELLIE CANTANDO TAKE ON ME - THE LAST OF US 2x04
 HBO Max Brasil · vertical · pt · legenda: revisar (detalhe sem base: Ellie cantando Take On Me te pegou de surpresa?)
 
 ```
@@ -849,413 +867,413 @@ Vídeo: HBO Max Brasil (canal oficial no YouTube)
 #TheLastOfUs #Ellie #TakeOnMe #HBO #MorsaDigital
 ```
 
-### 03/01 — O VERDADEIRO LAPADA SECA! 🖐💥 |  MASHLE: MAGIA E MÚSCULOS (DUBLADO) #shorts
+### 04/01 — O VERDADEIRO LAPADA SECA! 🖐💥 |  MASHLE: MAGIA E MÚSCULOS (DUBLADO) #shorts
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/01 — A Melhor cena de Todo Mundo em Pânico | Todo Mundo em Pânico I | Paramount Plus 
+### 05/01 — A Melhor cena de Todo Mundo em Pânico | Todo Mundo em Pânico I | Paramount Plus 
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/01 — Os dubladores de ONE PIECE: A Série visitaram a Laboon no RJ!
+### 06/01 — Os dubladores de ONE PIECE: A Série visitaram a Laboon no RJ!
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/01 — Humor global ativado! 😂 Essa cena é engraçada em qualquer idioma. #UmFilmeMinecr
+### 07/01 — Humor global ativado! 😂 Essa cena é engraçada em qualquer idioma. #UmFilmeMinecr
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/01 — TA CHEGANDO! Cyberpunk: Mercenários 2!
+### 08/01 — TA CHEGANDO! Cyberpunk: Mercenários 2!
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/01 — Shrek confronta a fada madrinha 😎
+### 09/01 — Shrek confronta a fada madrinha 😎
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/01 — O Chico Bento chegando para achar o ONE PIECE!
+### 10/01 — O Chico Bento chegando para achar o ONE PIECE!
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/01 — Arthur não está nada paciente | Fire Force
+### 11/01 — Arthur não está nada paciente | Fire Force
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/01 — Aulas de GRAÇA | Todo Mundo Odeia O Chris | Paramount Plus
+### 12/01 — Aulas de GRAÇA | Todo Mundo Odeia O Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/01 — Só usa magia quem não se garante no soco! 👊  |  MASHLE: MAGIA E MÚSCULOS (DUBLAD
+### 13/01 — Só usa magia quem não se garante no soco! 👊  |  MASHLE: MAGIA E MÚSCULOS (DUBLAD
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/01 — Tentou esconder e se DEU MAL | Todo Mundo Odeia O Chris | Paramount Plus
+### 14/01 — Tentou esconder e se DEU MAL | Todo Mundo Odeia O Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 14/01 — Do dia 1 à despedida no set de Stranger Things
+### 15/01 — Do dia 1 à despedida no set de Stranger Things
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/01 — Omni-Man confronta Thragg | Invencível | Prime Video
+### 16/01 — Omni-Man confronta Thragg | Invencível | Prime Video
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 16/01 — Essa briga entre a Ellie e o Joel 💔 | The Last Of Us
+### 17/01 — Essa briga entre a Ellie e o Joel 💔 | The Last Of Us
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 17/01 — Lex roubando a cena é ok, agora Lex roubando cachorro é fim de carreira. #Superm
+### 18/01 — Lex roubando a cena é ok, agora Lex roubando cachorro é fim de carreira. #Superm
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 18/01 — Na LATA | Homem-Aranha De Volta Ao Lar | Paramount Plus
+### 19/01 — Na LATA | Homem-Aranha De Volta Ao Lar | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 19/01 — Stranger Things: Histórias de 85
+### 20/01 — Stranger Things: Histórias de 85
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 20/01 — Aqua passando para abençoar o seu feed! | KONOSUBA: Legend of Crimson (Dublado) 
+### 21/01 — Aqua passando para abençoar o seu feed! | KONOSUBA: Legend of Crimson (Dublado) 
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 21/01 — A vida não é fácil | Bob Esponja | Paramount Plus
+### 22/01 — A vida não é fácil | Bob Esponja | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 22/01 — O episódio 4 de Stranger Things 5 foi ARTE
+### 23/01 — O episódio 4 de Stranger Things 5 foi ARTE
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 23/01 — Um DRACARYS já é bom, mas três é melhor ainda! 🔥
+### 24/01 — Um DRACARYS já é bom, mas três é melhor ainda! 🔥
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 24/01 — Freud surtaria tentando analisar isso. A gente só apertou o play. 🙃  #UmFilmeMin
+### 25/01 — Freud surtaria tentando analisar isso. A gente só apertou o play. 🙃  #UmFilmeMin
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 25/01 — ✨ O Berserker da Gula, só isso ✨
+### 26/01 — ✨ O Berserker da Gula, só isso ✨
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 26/01 — Felicidade PURA | Shrek Para Sempre | Paramount Plus
+### 27/01 — Felicidade PURA | Shrek Para Sempre | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 27/01 — Qual item de GOT o elenco de The Last Of Us levaria para o apocalipse? 🫢
+### 28/01 — Qual item de GOT o elenco de The Last Of Us levaria para o apocalipse? 🫢
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 28/01 — Emilia prontinha pra corrigir o Subaru 😊 | Re:ZERO -Starting Life in Another Wor
+### 29/01 — Emilia prontinha pra corrigir o Subaru 😊 | Re:ZERO -Starting Life in Another Wor
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 29/01 — A CENA MAIS ANGUSTIANTE DE FAMÍLIA SOPRANO! 😮‍💨
+### 30/01 — A CENA MAIS ANGUSTIANTE DE FAMÍLIA SOPRANO! 😮‍💨
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 30/01 — Julius entrou NUMA FRIA | Todo Mundo Odeia O Chris | Paramount Plus
+### 31/01 — Julius entrou NUMA FRIA | Todo Mundo Odeia O Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 31/01 — Derek: a revelação de Stranger Things 5
+### 01/02 — Derek: a revelação de Stranger Things 5
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 01/02 — PRIMEIRO DIA DE COLIN FARRELL COMO PINGUIM! 😱
+### 02/02 — PRIMEIRO DIA DE COLIN FARRELL COMO PINGUIM! 😱
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 02/02 — JAMES GUNN E JOHN CENA FALANDO SOBRE O BRASIL 🇧🇷 #PACIFICADOR
+### 03/02 — JAMES GUNN E JOHN CENA FALANDO SOBRE O BRASIL 🇧🇷 #PACIFICADOR
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 03/02 — Sonho realizado | Todo Mundo Odeia O CHRIS | Paramount Plus
+### 04/02 — Sonho realizado | Todo Mundo Odeia O CHRIS | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/02 — É assim que eles dublaram ONE PIECE: A Série
+### 05/02 — É assim que eles dublaram ONE PIECE: A Série
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/02 — E esses bastidores INCRÍVEIS de A Casa Do Dragão? ❄️😱
+### 06/02 — E esses bastidores INCRÍVEIS de A Casa Do Dragão? ❄️😱
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/02 — O RETORNO DE JOEL (PEDRO PASCAL) PARA THE LAST OF US
+### 07/02 — O RETORNO DE JOEL (PEDRO PASCAL) PARA THE LAST OF US
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/02 — Ok... talvez eu goste mais do que deveria dessa versão Kaiju do Kafka! 😳 Anime: 
+### 08/02 — Ok... talvez eu goste mais do que deveria dessa versão Kaiju do Kafka! 😳 Anime: 
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/02 — Aulas grátis com Brenda | Todo Mundo em Pânico 3 | Paramount Plus
+### 09/02 — Aulas grátis com Brenda | Todo Mundo em Pânico 3 | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/02 — 45 segundos para destruir a autoestima do Capitão Pátria? Nem precisa dizer mais
+### 10/02 — 45 segundos para destruir a autoestima do Capitão Pátria? Nem precisa dizer mais
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/02 — O verdadeiro protagonista do filme de KONOSUBA! #shorts
+### 11/02 — O verdadeiro protagonista do filme de KONOSUBA! #shorts
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/02 — A PRIMEIRA CENA DE FAMÍLIA SOPRANO A GENTE NUNCA ESQUECE! 🤌
+### 12/02 — A PRIMEIRA CENA DE FAMÍLIA SOPRANO A GENTE NUNCA ESQUECE! 🤌
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/02 — Um pouquinho de como foi filmar Scoobynatural. 👀 #Supernatural
+### 13/02 — Um pouquinho de como foi filmar Scoobynatural. 👀 #Supernatural
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/02 — O papai não gostou! | Todo Mundo Odeia O Chris | Paramount Plus
+### 14/02 — O papai não gostou! | Todo Mundo Odeia O Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 14/02 — Esse paralelo do Bill e Frank em The Last Of Us! 💚
+### 15/02 — Esse paralelo do Bill e Frank em The Last Of Us! 💚
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/02 — Fala mesmo, Darwin!!! ☝️ #OIncrívelMundoDeGumball
+### 16/02 — Fala mesmo, Darwin!!! ☝️ #OIncrívelMundoDeGumball
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 16/02 — O maior SEGREDO | Homem-Aranha: De Volta Ao Lar | Paramount Plus
+### 17/02 — O maior SEGREDO | Homem-Aranha: De Volta Ao Lar | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 17/02 — Audição da Carice van Houten como Melisandre em GOT! 🔥
+### 18/02 — Audição da Carice van Houten como Melisandre em GOT! 🔥
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 18/02 — Essa cena aqui é 10/10. Jonathan Kent, você é muito DIVO! #Superman
+### 19/02 — Essa cena aqui é 10/10. Jonathan Kent, você é muito DIVO! #Superman
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 19/02 — Uma atuação de MILHÕES | Todo Mundo em Pânico | Paramount Plus
+### 20/02 — Uma atuação de MILHÕES | Todo Mundo em Pânico | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 20/02 — Edit ABSURDO do maldito Peaky Blinder
+### 21/02 — Edit ABSURDO do maldito Peaky Blinder
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 21/02 — burro é psicólogo do shrek?
+### 22/02 — burro é psicólogo do shrek?
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 22/02 — Joel e Ellie encontram uma girafa em The Last Of Us! 🦒
+### 23/02 — Joel e Ellie encontram uma girafa em The Last Of Us! 🦒
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 23/02 — Mic drop 🔥 Um dos melhores monólogos de GOT.📺: #GameOfThrones
+### 24/02 — Mic drop 🔥 Um dos melhores monólogos de GOT.📺: #GameOfThrones
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 24/02 — Como começou a infecção de The Last Of Us? 😔
+### 25/02 — Como começou a infecção de The Last Of Us? 😔
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 25/02 — Essa doeu até em mim | Todo Mundo Odeia o Chris | Paramount Plus
+### 26/02 — Essa doeu até em mim | Todo Mundo Odeia o Chris | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 26/02 — HÁ 20 ANOS, ESSA CENA DE FAMÍLIA SOPRANO CHOCOU O MUNDO!
+### 27/02 — HÁ 20 ANOS, ESSA CENA DE FAMÍLIA SOPRANO CHOCOU O MUNDO!
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 27/02 — Queria ser amiga DELE! 🥹❤️ #HomemAranhaDeVoltaAoLar
+### 28/02 — Queria ser amiga DELE! 🥹❤️ #HomemAranhaDeVoltaAoLar
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 28/02 — A arte de fazer uma série como The Last Of Us. ❤️🤌
+### 01/03 — A arte de fazer uma série como The Last Of Us. ❤️🤌
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 01/03 — A melhor BATALHA de todas | Todo Mundo em Pânico | Paramount Plus
+### 02/03 — A melhor BATALHA de todas | Todo Mundo em Pânico | Paramount Plus
 Paramount+ Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 02/03 — Superman l Trailer Teaser Oficial Dublado
+### 03/03 — Superman l Trailer Teaser Oficial Dublado
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -1270,7 +1288,7 @@ Vídeo: Warner Bros. Pictures Brasil (canal oficial no YouTube)
 #SupermanFilme #DCStudios #JamesGunn #DCU #WarnerBros
 ```
 
-### 03/03 — Demon Slayer: Kimetsu no Yaiba Castelo Infinito | Trailer | Em breve nos cinemas
+### 04/03 — Demon Slayer: Kimetsu no Yaiba Castelo Infinito | Trailer | Em breve nos cinemas
 Sony Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -1285,7 +1303,7 @@ Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
 #DemonSlayer #KimetsuNoYaiba #CasteloInfinito #Ufotable #Animes
 ```
 
-### 04/03 — Remake da trilogia God of War - Teaser de anúncio | PS5
+### 05/03 — Remake da trilogia God of War - Teaser de anúncio | PS5
 PlayStation Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -1300,7 +1318,7 @@ Vídeo: PlayStation Brasil (canal oficial no YouTube)
 #GodofWar #GoWremake #ps5 #ps5games #stateofplay
 ```
 
-### 05/03 — Homem-Aranha: Através do AranhaVerso | Trailer Oficial Dublado
+### 06/03 — Homem-Aranha: Através do AranhaVerso | Trailer Oficial Dublado
 Sony Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -1315,56 +1333,56 @@ Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
 #SpiderManAcrossTheSpiderVerse #AranhaVerso #SonyPicturesBrasil #Animacao #GeekBR
 ```
 
-### 06/03 — Supergirl l Teaser Trailer Oficial
+### 07/03 — Supergirl l Teaser Trailer Oficial
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/03 — CHAINSAW MAN: O FILME - ARCO DA REZE - NOVO TRAILER (Dublado)
+### 08/03 — CHAINSAW MAN: O FILME - ARCO DA REZE - NOVO TRAILER (Dublado)
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/03 — Mortal Kombat 2 l Trailer Oficial Dublado #2
+### 09/03 — Mortal Kombat 2 l Trailer Oficial Dublado #2
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/03 — Thor: Ragnarok - Trailer Oficial | HD
+### 10/03 — Thor: Ragnarok - Trailer Oficial | HD
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/03 — The Batman - O Morcego e a Gata - Trailer
+### 11/03 — The Batman - O Morcego e a Gata - Trailer
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/03 — THE ONE PIECE | Teaser oficial | Netflix
+### 12/03 — THE ONE PIECE | Teaser oficial | Netflix
 Netflix Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/03 — Resident Evil Requiem - 4º Trailer | PS5
+### 13/03 — Resident Evil Requiem - 4º Trailer | PS5
 PlayStation Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/03 — Quarteto Fantástico: Primeiros Passos | Trailer Oficial 2 Dublado
+### 14/03 — Quarteto Fantástico: Primeiros Passos | Trailer Oficial 2 Dublado
 Marvel Brasil · horizontal · pt · legenda: revisar (trata vídeo antigo como novidade)
 
 ```
@@ -1379,231 +1397,231 @@ Vídeo: Marvel Brasil (canal oficial no YouTube)
 #QuartetoFantástico #PrimeirosPassos #MarvelStudios #Dublado #Relembre #NerdBR
 ```
 
-### 14/03 — The Mandalorian | Trailer Oficial Dublado | Temporada 2 | Disney+
+### 15/03 — The Mandalorian | Trailer Oficial Dublado | Temporada 2 | Disney+
 Disney+ Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/03 — Jujutsu Kaisen 0 | Trailer oficial dublado | 28 de abril exclusivamente nos cine
+### 16/03 — Jujutsu Kaisen 0 | Trailer oficial dublado | 28 de abril exclusivamente nos cine
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 16/03 — Um Filme Minecraft l Trailer Final
+### 17/03 — Um Filme Minecraft l Trailer Final
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 17/03 — Homem-Aranha: Sem Volta Para Casa | Trailer Oficial Dublado | 16 de dezembro nos
+### 18/03 — Homem-Aranha: Sem Volta Para Casa | Trailer Oficial Dublado | 16 de dezembro nos
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 18/03 — The Flash – Trailer Oficial
+### 19/03 — The Flash – Trailer Oficial
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 19/03 — The Boys – Temporada Final Trailer | Prime Video
+### 20/03 — The Boys – Temporada Final Trailer | Prime Video
 Prime Video Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 20/03 — STEEL BALL RUN JoJo’s Bizarre Adventure | Trailer oficial | Netflix
+### 21/03 — STEEL BALL RUN JoJo’s Bizarre Adventure | Trailer oficial | Netflix
 Netflix Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 21/03 — Demolidor: Renascido | Trailer Oficial Dublado | Disney+
+### 22/03 — Demolidor: Renascido | Trailer Oficial Dublado | Disney+
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 22/03 — Aquaman 2: O Reino Perdido | Trailer
+### 23/03 — Aquaman 2: O Reino Perdido | Trailer
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 23/03 — Street Fighter | Novo Trailer | DUB | Paramount Pictures Brasil
+### 24/03 — Street Fighter | Novo Trailer | DUB | Paramount Pictures Brasil
 Paramount Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 24/03 — Dragon Ball Daima | Trailer Oficial | Max
+### 25/03 — Dragon Ball Daima | Trailer Oficial | Max
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 25/03 — Guardiões da Galáxia: Volume 3 | Marvel Studios | Trailer Oficial 2 Dublado
+### 26/03 — Guardiões da Galáxia: Volume 3 | Marvel Studios | Trailer Oficial 2 Dublado
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 26/03 — Godzilla e Kong: O Novo Império | Trailer Oficial 2
+### 27/03 — Godzilla e Kong: O Novo Império | Trailer Oficial 2
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 27/03 — Frieren e a Jornada para o Além 2ª Temporada | TRAILER OFICIAL
+### 28/03 — Frieren e a Jornada para o Além 2ª Temporada | TRAILER OFICIAL
 Crunchyroll Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 28/03 — Doutor Estranho no Multiverso da Loucura | Marvel Studios | Trailer Oficial Dubl
+### 29/03 — Doutor Estranho no Multiverso da Loucura | Marvel Studios | Trailer Oficial Dubl
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 29/03 — Besouro Azul | Trailer Final Oficial
+### 30/03 — Besouro Azul | Trailer Final Oficial
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 30/03 — The Last of Us Complete - Trailer de Lançamento
+### 31/03 — The Last of Us Complete - Trailer de Lançamento
 PlayStation Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 31/03 — Cavaleiro da Lua | Marvel Studios | Trailer Oficial Dublado | Disney+
+### 01/04 — Cavaleiro da Lua | Marvel Studios | Trailer Oficial Dublado | Disney+
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 01/04 — Invencível - Temporada 4 | Teaser Oficial | Prime Video
+### 02/04 — Invencível - Temporada 4 | Teaser Oficial | Prime Video
 Prime Video Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 02/04 — Cena da 2ª temporada: o Bando do Chapéu de Palha vai a Loguetown | ONE PIECE: A 
+### 03/04 — Cena da 2ª temporada: o Bando do Chapéu de Palha vai a Loguetown | ONE PIECE: A 
 Netflix Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 03/04 — Pantera Negra: Wakanda para Sempre | Marvel Studios | Trailer Oficial Dublado
+### 04/04 — Pantera Negra: Wakanda para Sempre | Marvel Studios | Trailer Oficial Dublado
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/04 — Adão Negro - Trailer Oficial 1
+### 05/04 — Adão Negro - Trailer Oficial 1
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/04 — Sonic: O Filme | Trailer Oficial | DUB | Paramount Pictures Brasil
+### 06/04 — Sonic: O Filme | Trailer Oficial | DUB | Paramount Pictures Brasil
 Paramount Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/04 — Capitão América: Admirável Mundo Novo | Trailer Oficial Dublado
+### 07/04 — Capitão América: Admirável Mundo Novo | Trailer Oficial Dublado
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/04 — JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie | TRAILER
+### 08/04 — JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie | TRAILER
 Crunchyroll Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/04 — Guardiões da Galáxia Vol. 2 - TRAILER
+### 09/04 — Guardiões da Galáxia Vol. 2 - TRAILER
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/04 — SHAZAM! FÚRIA DOS DEUSES - Trailer Oficial 2
+### 10/04 — SHAZAM! FÚRIA DOS DEUSES - Trailer Oficial 2
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/04 — Metal Gear Solid Δ: Snake Eater - Trailer da data de lançamento | PS5
+### 11/04 — Metal Gear Solid Δ: Snake Eater - Trailer da data de lançamento | PS5
 PlayStation Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/04 — Shang-Chi e a Lenda dos Dez Anéis | Marvel Studios | Trailer 2 Oficial Dublado
+### 12/04 — Shang-Chi e a Lenda dos Dez Anéis | Marvel Studios | Trailer 2 Oficial Dublado
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/04 — Dragon Ball Super: Super Hero | Trailer Oficial Dublado | 18 de agosto exclusiva
+### 13/04 — Dragon Ball Super: Super Hero | Trailer Oficial Dublado | 18 de agosto exclusiva
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/04 — Venom: A Última Rodada | Trailer Final Dublado
+### 14/04 — Venom: A Última Rodada | Trailer Final Dublado
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 14/04 — Animais Fantásticos: Os Segredos de Dumbledore – Trailer Oficial 2
+### 15/04 — Animais Fantásticos: Os Segredos de Dumbledore – Trailer Oficial 2
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/04 — Black Clover 2ª Temporada | TRAILER OFICIAL
+### 16/04 — Black Clover 2ª Temporada | TRAILER OFICIAL
 Crunchyroll Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
