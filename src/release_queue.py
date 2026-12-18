@@ -90,6 +90,21 @@ def _upload(image_bytes: bytes, name: str) -> str:
     return f"https://raw.githubusercontent.com/{repo}/main/{path}"
 
 
+def _trim_bars(img):
+    """Tira faixas pretas de letterbox (thumbnail de trailer costuma vir com elas)."""
+    g = img.convert("L")
+    w, h = g.size
+    def dark(y):
+        row = g.crop((0, y, w, y + 1)).resize((64, 1))
+        return max(row.getdata()) < 24
+    top, bot = 0, h - 1
+    while top < h // 4 and dark(top):
+        top += 1
+    while bot > h * 3 // 4 and dark(bot):
+        bot -= 1
+    return img.crop((0, top, w, bot + 1)) if (top or bot < h - 1) else img
+
+
 def build_image(item: dict) -> bytes:
     import io
     sys.path.insert(0, str(Path(__file__).parent))
@@ -102,6 +117,15 @@ def build_image(item: dict) -> bytes:
             logger.info(f"{item['id']}: imagem descartada {url[:80]}")
             continue
         logger.info(f"{item['id']}: usando {url[:80]} ({img.width}x{img.height})")
+        if os.environ.get("RELEASE_SAVE_SRC") == "1":
+            raw = io.BytesIO()
+            img.convert("RGB").save(raw, "JPEG", quality=90)
+            logger.info(f"{item['id']}: fonte {_upload(raw.getvalue(), 'src_' + item['id'])}")
+        img = _trim_bars(img)
+        if item.get("crop"):  # recorte manual em frações [esq, topo, dir, base]
+            l, t, r, b = item["crop"]
+            img = img.crop((int(l * img.width), int(t * img.height),
+                            int(r * img.width), int(b * img.height)))
         art = _cover_art(_resize_crop_center(img, POST_W, POST_H), item["cover_headline"],
                          kicker=item.get("kicker", "CINEMA"))
         buf = io.BytesIO()
@@ -110,9 +134,11 @@ def build_image(item: dict) -> bytes:
     raise RuntimeError(f"{item['id']}: nenhuma imagem do release pôde ser baixada")
 
 
-def cmd_prepare(force: bool = False) -> int:
+def cmd_prepare(force: bool = False, only: list = None) -> int:
     items = load()
     for it in items:
+        if only and it["id"] not in only:
+            continue
         if it.get("status") == "published" or (it.get("image_url") and not force):
             continue
         try:
@@ -198,5 +224,6 @@ def cmd_publish() -> int:
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
     cmd = sys.argv[1] if len(sys.argv) > 1 else "due"
-    sys.exit({"due": cmd_due, "prepare": lambda: cmd_prepare("--force" in sys.argv),
+    sys.exit({"due": cmd_due, "prepare": lambda: cmd_prepare("--force" in sys.argv,
+                                             [a for a in sys.argv[2:] if not a.startswith("--")]),
               "publish": cmd_publish}[cmd]())

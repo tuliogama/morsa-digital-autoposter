@@ -14,6 +14,14 @@ on:
         default: "publish"
         type: choice
         options: ["publish", "prepare"]
+      args:
+        description: "Só no prepare: ids e --force (refaz capa já pronta)"
+        required: false
+        default: ""
+      save_src:
+        description: "Só no prepare: sobe também a foto original"
+        required: false
+        default: "0"
 
 env:
   FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
@@ -51,7 +59,10 @@ jobs:
 
       - name: Executar
         if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
-        run: python src/release_queue.py ${{ inputs.action || 'publish' }}
+        env:
+          RELEASE_SAVE_SRC: ${{ inputs.save_src || '0' }}
+          RELEASE_ARGS: ${{ inputs.args || '' }}
+        run: python src/release_queue.py ${{ inputs.action || 'publish' }} $RELEASE_ARGS
 
       - name: Persistir fila e log
         if: always() && (inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true')
