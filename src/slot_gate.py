@@ -28,13 +28,26 @@ if "2026-12-04" <= datetime.now(BRT).strftime("%Y-%m-%d") <= "2026-12-06":
     MIN_GAP_MIN = 50
 
 
+def _release_ids() -> set:
+    """Posts de release das distribuidoras (src/release_queue.py) não ocupam slot de feed."""
+    try:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "release_queue.json")
+        with open(path) as f:
+            return {i["media_id"] for i in json.load(f) if i.get("media_id")}
+    except Exception:
+        return set()
+
+
 def fetch_recent_media(limit: int = 15) -> list[dict]:
     token = os.environ["FB_ACCESS_TOKEN"]
     ig_user_id = os.environ["IG_USER_ID"]
     url = (f"https://graph.facebook.com/v19.0/{ig_user_id}/media"
-           f"?fields=timestamp,media_type&limit={limit}&access_token={token}")
+           f"?fields=id,timestamp,media_type&limit={limit}&access_token={token}")
     with urllib.request.urlopen(url, timeout=15) as r:
-        return json.loads(r.read()).get("data", [])
+        media = json.loads(r.read()).get("data", [])
+    skip = _release_ids()
+    return [m for m in media if m.get("id") not in skip]
 
 
 def decide(media: list[dict], now: datetime) -> tuple[bool, str]:

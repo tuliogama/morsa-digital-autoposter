@@ -29,6 +29,8 @@ jobs:
             src/pt_names.py
             data/reel_queue.json
             data/reel_queue_cenas.json
+            src/release_queue.py
+            data/release_queue.json
           sparse-checkout-cone-mode: false
 
       - name: Há post de feed devido?
@@ -56,3 +58,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run reel-queue.yml --repo "${{ github.repository }}"
+
+      - name: Há post de release devido?
+        id: release
+        run: python3 src/release_queue.py due
+
+      - name: Disparar post de release
+        if: steps.release.outputs.release_due == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run release-queue.yml --repo "${{ github.repository }}"

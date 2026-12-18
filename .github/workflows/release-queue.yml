@@ -1,0 +1,77 @@
+name: Releases das distribuidoras — publica da fila
+
+# Posts aprovados pelo Tulio a partir dos releases que chegam no e-mail
+# (data/release_queue.json). O watchdog dispara quando um item vence; aqui
+# src/release_queue.py confere de novo e publica um por vez, com o @ da
+# distribuidora na legenda e marcado na foto.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "publish (padrão) ou prepare (só monta e sobe as capas)"
+        required: false
+        default: "publish"
+        type: choice
+        options: ["publish", "prepare"]
+
+env:
+  FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: morsa-release-queue
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Há post devido?
+        id: gate
+        if: inputs.action != 'prepare'
+        run: python3 src/release_queue.py due
+
+      - uses: actions/setup-python@v5
+        if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Executar
+        if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
+        run: python src/release_queue.py ${{ inputs.action || 'publish' }}
+
+      - name: Persistir fila e log
+        if: always() && (inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true')
+        run: |
+          git config user.name "morsa-bot"
+          git config user.email "bot@morsadigital.com"
+          git add data/release_queue.json
+          git add -f logs/posts_log.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "chore: fila de releases [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch origin main
+            git show origin/main:logs/posts_log.json > /tmp/upstream_log.json 2>/dev/null || echo "[]" > /tmp/upstream_log.json
+            if git rebase -X theirs origin/main; then
+              python3 src/posts_log.py union /tmp/upstream_log.json
+              git add -f logs/posts_log.json
+              git diff --staged --quiet || git commit -m "chore: une posts_log [skip ci]"
+              git push origin main && exit 0
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            echo "push falhou (tentativa $i)"; sleep $((i*15))
+          done
+          exit 1
