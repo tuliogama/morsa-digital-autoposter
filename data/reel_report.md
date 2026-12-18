@@ -1,24 +1,22 @@
-# Fila de reels @morsadigital — 18/12/2026 01:34 BRT
+# Fila de reels @morsadigital — 18/12/2026 03:33 BRT
 
 ## cenas — a partir das 11h
 
 77 na fila | legendas ok: 7 | a revisar: 4 | dias sem reel no calendário: 0
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Eles são as novas vozes de #ToyStory5!; detalhe sem base: É um verdadeiro bastidores das novas vozes de Toy Story 5.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Maisa e Rafael Infante foram desafiados pelos gigantes Guilherme Briggs (a voz do Buzz) e Marco Ribeiro (a voz do Woody) a testar seus conhecimentos sobre #ToyStory. O motivo? Eles são as novas vozes de #ToyStory5!; detalhe sem base: Toy Story 5)
 
 ```
-Você já tinha visto antes ou tá descobrindo agora?
+Quem você torcia pra ganhar, a Maisa ou o Rafael?
 
-Guilherme Briggs e Marco Ribeiro desafiaram Maisa e Rafael Infante a testarem o conhecimento no universo de Toy Story.
+Ver os dubladores de Toy Story 5 sendo testados pelos veteranos Guilherme Briggs e Marco Ribeiro é um momento que só quem acompanha a dublagem entende a dimensão. É a passagem de bastonete entre gerações de vozes que marcaram nossa infância e adolescência.
 
-É um verdadeiro bastidores das novas vozes de Toy Story 5.
-
-Comenta aí qual dupla você acha que vai roubar a cena.
+Quem você acha que se saiu melhor no desafio?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #BuzzLightyear #Woody #ToyStory5 #MorsaDigital
+#ToyStory5 #Maisa #RafaelInfante #GuilhermeBriggs #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -39,15 +37,14 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: A cena do "meu amor" do Joel ainda te arrepia?)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor")
 
 ```
-A cena do "meu amor" do Joel ainda te arrepia?
+Joel chamando Ellie de "meu amor" te pegou de surpresa ou você já esperava?
 
-Relembre esse momento que ficou gravado na memória de todo fã da série.
-É o tipo de detalhe que dá peso e emoção à relação entre os dois.
+Relembre esse momento que dividiu a comunidade em dois. A tensão e o sentimento ali são o que faz The Last of Us ser tão marcante para quem acompanhava a história.
 
-Comenta aí: qual foi a primeira vez que você sentiu isso?
+Qual é a sua opinião sobre essa cena?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -78,19 +75,19 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: revisar (trata vídeo antigo como novidade)
+Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: Johnny Depp como Scrooge: você já viu essa interpretação ou ficou só na expectativa?)
 
 ```
-Você curtiu a interpretação de Johnny Depp como Ebenezer Scrooge?
+Johnny Depp como Scrooge: você já viu essa interpretação ou ficou só na expectativa?
 
-O Natal chegou mais cedo e o ator já está preparado pra mostrar um pouquinho da sua personalidade no personagem.
-É difícil não se impressionar com essa energia que ele entrega logo de cara.
+Aquele lado sombrio e cínico do personagem combina demais com o estilo dele.
+É o tipo de escolha de ator que gera muita polêmica nos comentários.
 
-Qual foi a sua primeira reação ao ver essa cena?
+Comenta aí se você aprova ou se acha que era outro o ideal.
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #MorsaDigital
+#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #FilmeDeNatal #MorsaDigital
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
