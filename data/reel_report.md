@@ -1,39 +1,24 @@
-# Fila de reels @morsadigital — 17/12/2026 05:33 BRT
+# Fila de reels @morsadigital — 17/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-78 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
-
-### 17/12 — Dublagens do filme de MINECRAFT: QUAL FICOU MELHOR?
-Netflix Brasil · vertical · pt · legenda: ok
-
-```
-Qual Chicken Jockey é mais insuportável: o do inglês, do espanhol ou do nosso?
-
-Relembre essa cena icônica de Um Filme Minecraft lado a lado em três idiomas.
-É impossível não se pegar imitando a gritaria clássica do jogo.
-A dublagem que você escolhe muda completamente a vibe da bagunça.
-
-Comenta aí qual idioma entregou mais aquela energia caótica.
-
-Vídeo: Netflix Brasil (canal oficial no YouTube)
-
-#UmFilmeMinecraft #ChickenJockey #Minecraft #Dublagem #MorsaDigital
-```
+77 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
 
 ### 18/12 — Toy Story 5 | Dubladores
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Quem aguenta maisa e Rafael Infante como Buzz e Woody?; detalhe sem base: Eles são as novas vozes de #ToyStory5; detalhe sem base: Guilherme Briggs e Marco Ribeiro desafiaram os novos dubladores a testarem seus conhecimentos sobre a franquia)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Guilherme Briggs (a voz do Buzz); detalhe sem base: Marco Ribeiro (a voz do Woody); detalhe sem base: Maisa e Rafael Infante ... são as novas vozes de #ToyStory5; detalhe sem base: Toy Story 5)
 
 ```
-Quem aguenta maisa e Rafael Infante como Buzz e Woody?
+Quem mais sentiu um frio na barriga ao ouvir a voz do Buzz?
 
-Guilherme Briggs e Marco Ribeiro desafiaram os novos dubladores a testarem seus conhecimentos sobre a franquia. É aquele momento clássico de quem cresceu com esses personagens agora passando o bastão para a nova geração de vozes.
+É o tipo de notícia que mexe com o coração do fã.
+Ter maisa e Rafael assumindo os papéis de Woody e Buzz
+é uma troca de bastão que promete marcar uma nova era.
 
-Comenta aí qual é a sua opinião sobre essa troca de elenco.
+Comenta aí: você aceitaria essa nova voz pro seu brinquedo favorito?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#ToyStory #ToyStory5 #BuzzLightyear #Woody #MorsaDigital
+#ToyStory #ToyStory5 #Woody #BuzzLightyear #MorsaDigital
 ```
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
@@ -57,13 +42,11 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor")
 
 ```
-Joel chamando Ellie de "meu amor" ainda dói no coração?
+Joel chamando Ellie de "meu amor" te pegou de surpresa?
 
-Essa cena da série The Last of Us ficou marcada pra muita gente.
-Ver a conexão entre os dois nesse momento muda completamente a dinâmica da história.
-Não tem como assistir e não sentir um aperto no peito.
+Essa cena é o tipo de momento que grava na memória e muda a forma como a gente vê a relação entre os dois. Cada palavra aqui carrega um peso que só quem acompanhou a jornada deles entende.
 
-Qual é a sua resposta: você concorda com a intensidade desse momento ou acha que foi cedo demais?
+Comenta aí: foi o momento que mais te emocionou ou tem outro que supera esse?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -71,10 +54,19 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 21/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
-Prime Video Brasil · vertical · pt · legenda: ainda não gerada
+Prime Video Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Esse Homem-Aranha passando perrengue te pegou de surpresa?
+
+A cena mostra uma versão mais vulnerável do herói, longe da pose clássica.
+É o tipo de momento que muda a percepção sobre a história.
+
+Comenta aí o que você achou dessa abordagem.
+
+Vídeo: Prime Video Brasil (canal oficial no YouTube)
+
+#HomemAranha #PrimeVideo #MorsaDigital #SpiderVerse #Sondra
 ```
 
 ### 22/12 — Percy Jackson e os Olimpianos | Falando Grego | Disney+
