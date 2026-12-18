@@ -13,6 +13,9 @@ on:
       days:
         description: "Dias à frente para completar"
         default: "2"
+      slots:
+        description: "Horários avulsos (BRT), separados por vírgula: 2026-12-18 14:30, 2026-12-18 16:30"
+        default: ""
 
 jobs:
   fill:
@@ -45,6 +48,12 @@ jobs:
         run: if [ "$(date -u +%u)" = "7" ]; then python3 src/fb_reels.py top-scan || true; fi
       - name: Medir views
         run: python3 src/fb_reels.py medir || true
+      - name: Horários avulsos
+        if: github.event.inputs.slots != ''
+        env:
+          SLOTS_IN: ${{ github.event.inputs.slots }}
+        run: |
+          python3 -c 'import os,subprocess,sys; s=[x.strip() for x in os.environ["SLOTS_IN"].split(",") if x.strip()]; sys.exit(subprocess.call(["python3","src/fb_reels.py","slots",*s]))'
       - name: Completar agenda
         run: python3 src/fb_reels.py fill --days "${{ github.event.inputs.days || '2' }}"
       - name: Status
