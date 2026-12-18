@@ -286,7 +286,8 @@
   "source": "acervo",
   "fb_video_id": "1743356340772967",
   "agendado": "2026-12-17 15:00",
-  "ok": true
+  "ok": true,
+  "views": 0
  },
  {
   "video_id": "ig:18172872892315641",
@@ -294,7 +295,8 @@
   "source": "acervo",
   "fb_video_id": "1449897140209831",
   "agendado": "2026-12-17 18:00",
-  "ok": true
+  "ok": true,
+  "views": 0
  },
  {
   "video_id": "ig:18286128232219437",
@@ -302,7 +304,8 @@
   "source": "acervo",
   "fb_video_id": "1475869804659706",
   "agendado": "2026-12-17 21:00",
-  "ok": true
+  "ok": true,
+  "views": 0
  },
  {
   "video_id": "ig:18027295718357337",
@@ -409,6 +412,46 @@
   "source": "top",
   "fb_video_id": "29361011260192578",
   "agendado": "2026-12-19 18:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:18090434653332369",
+  "key": "ig:18090434653332369",
+  "source": "top",
+  "fb_video_id": "1187625700437295",
+  "agendado": "2026-12-20 11:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:17950867295239249",
+  "key": "ig:17950867295239249",
+  "source": "top",
+  "fb_video_id": "1613276660606474",
+  "agendado": "2026-12-20 13:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:17943615730783919",
+  "key": "ig:17943615730783919",
+  "source": "top",
+  "fb_video_id": "2428136638010996",
+  "agendado": "2026-12-20 15:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:17973091159610338",
+  "key": "ig:17973091159610338",
+  "source": "top",
+  "fb_video_id": "1173472868424388",
+  "agendado": "2026-12-20 18:00",
+  "ok": true
+ },
+ {
+  "video_id": "ig:17881686071244510",
+  "key": "ig:17881686071244510",
+  "source": "top",
+  "fb_video_id": "3872936779515417",
+  "agendado": "2026-12-20 21:00",
   "ok": true
  }
 ]
