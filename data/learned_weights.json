@@ -1,6 +1,6 @@
 {
-  "baseline_median": 12,
-  "sample": 79,
+  "baseline_median": 13.0,
+  "sample": 78,
   "categories": {
     "anime": {
       "n": 1,
@@ -8,8 +8,8 @@
       "adjust": 0
     },
     "anime_big": {
-      "n": 7,
-      "median": 10,
+      "n": 6,
+      "median": 17.5,
       "adjust": 0
     },
     "dc": {
@@ -28,8 +28,8 @@
       "adjust": -1
     },
     "marvel": {
-      "n": 19,
-      "median": 17,
+      "n": 20,
+      "median": 19.5,
       "adjust": -1
     },
     "movie": {
@@ -48,10 +48,10 @@
       "adjust": 0
     },
     "starwars": {
-      "n": 3,
-      "median": 7,
+      "n": 2,
+      "median": 7.5,
       "adjust": 0
     }
   },
-  "generated_at": "2026-12-17T03:55:01.384149-03:00"
+  "generated_at": "2026-12-18T03:17:45.186927-03:00"
 }
