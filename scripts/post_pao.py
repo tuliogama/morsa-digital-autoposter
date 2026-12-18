@@ -126,7 +126,7 @@ def longo():
     return res.get("url")
 
 
-def curto(longo_url=None):
+def curto(longo_url=None, redes=("instagram", "tiktok", "youtube", "facebook")):
     from publishers.instagram import publish_reel_from_url, cap_hashtags
     from publishers import tiktok, facebook
     url = f"{RAW}/reels/pao_de_lo_curto.mp4"
@@ -139,6 +139,7 @@ def curto(longo_url=None):
         ("youtube", lambda: yt_post(url, yt_desc, CURTO_TITLE, f"{RAW}/thumbs/pao_curto.jpg", TAGS + ["shorts"])),
         ("facebook", lambda: facebook.post_reel(url, cap_hashtags(CURTO_CAPTION))),
     ):
+        if rede not in redes: continue
         for tent in range(2):
             try:
                 out[rede] = fn(); break
@@ -154,8 +155,24 @@ def curto(longo_url=None):
     print("RESULT", json.dumps(out, ensure_ascii=False, default=str), flush=True)
 
 
+def wait_until(iso_utc):
+    from datetime import datetime, timezone
+    t = datetime.fromisoformat(iso_utc).replace(tzinfo=timezone.utc)
+    secs = (t - datetime.now(timezone.utc)).total_seconds()
+    if secs > 0:
+        print(f"esperando {secs/60:.0f} min (limite diário de upload do YouTube)", flush=True); time.sleep(secs)
+
+
 if __name__ == "__main__":
-    what = sys.argv[1:] or ["longo", "curto"]
-    lu = longo() if "longo" in what else None
-    if "curto" in what:
-        curto(lu)
+    # 18/12 14h48: o YouTube estava no limite diário de uploads até 20:01 UTC (17h01 BRT).
+    if sys.argv[1:] == ["redes"]:          # Instagram, TikTok e Facebook agora
+        curto(redes=("instagram", "tiktok", "facebook"))
+    elif sys.argv[1:] == ["youtube"]:      # longo + Shorts depois que o limite libera
+        wait_until("2026-12-18T20:05:00")
+        lu = None
+        for tent in range(3):
+            try:
+                lu = longo(); break
+            except Exception as e:
+                print(f"longo falhou ({tent+1}/3): {e}", flush=True); time.sleep(600)
+        curto(lu, redes=("youtube",))
