@@ -1246,7 +1246,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=cKCjqbOMHfI",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI_ig.mp4",
     "added_at": "2026-10-07T04:41:29.788815-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 50,
     "layout": "vertical",
@@ -1261,7 +1261,14 @@
       "detalhe sem base: Toy Story 5"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cKCjqbOMHfI.mp4",
-    "ig_hook": "Toy Story 5 traz novos dubladores?"
+    "ig_hook": "Toy Story 5 traz novos dubladores?",
+    "posted_at": "2026-12-18T11:02:21.378612-03:00",
+    "media_id": "17932071810431420",
+    "ig_format": "cartao",
+    "tiktok_id": "6b253cedca4fb8c041e55844",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_status": "erro: Zernio POST /posts: HTTP 429 {\"error\":\"YouTube upload failed: YouTube daily upload limit reached for this channel. Please try again tomorrow. Posting to this account resumes after 2026-12-18T20:01:18."
   },
   {
     "video_id": "NApX78AMq28",
