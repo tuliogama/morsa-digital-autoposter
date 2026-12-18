@@ -1,19 +1,20 @@
 name: Releases das distribuidoras — publica da fila
 
 # Posts aprovados pelo Tulio a partir dos releases que chegam no e-mail
-# (data/release_queue.json). O watchdog dispara quando um item vence; aqui
-# src/release_queue.py confere de novo e publica um por vez, com o @ da
-# distribuidora na legenda e marcado na foto.
+# (data/release_queue.json), com o @ da distribuidora na legenda e marcado na foto.
+# action=loop: espera cada horário e publica na hora (o cron do GitHub atrasa horas).
+# action=publish: publica o que estiver vencido (o watchdog dispara este, de reserva).
+# action=prepare: só monta e sobe as capas.
 
 on:
   workflow_dispatch:
     inputs:
       action:
-        description: "publish (padrão) ou prepare (só monta e sobe as capas)"
+        description: "loop, publish ou prepare"
         required: false
         default: "publish"
         type: choice
-        options: ["publish", "prepare"]
+        options: ["publish", "loop", "prepare"]
       args:
         description: "Só no prepare: ids e --force (refaz capa já pronta)"
         required: false
@@ -28,13 +29,18 @@ env:
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  RELEASE_SAVE_SRC: ${{ inputs.save_src || '0' }}
+  RELEASE_ARGS: ${{ inputs.args || '' }}
+  ACTION: ${{ inputs.action || 'publish' }}
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 340
     permissions:
       contents: write
+      actions: write
     concurrency:
       group: morsa-release-queue
       cancel-in-progress: false
@@ -43,46 +49,56 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Há post devido?
-        id: gate
-        if: inputs.action != 'prepare'
-        run: python3 src/release_queue.py due
-
       - uses: actions/setup-python@v5
-        if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
         with:
           python-version: "3.12"
           cache: "pip"
 
-      - if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
       - name: Executar
-        if: inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true'
-        env:
-          RELEASE_SAVE_SRC: ${{ inputs.save_src || '0' }}
-          RELEASE_ARGS: ${{ inputs.args || '' }}
-        run: python src/release_queue.py ${{ inputs.action || 'publish' }} $RELEASE_ARGS
-
-      - name: Persistir fila e log
-        if: always() && (inputs.action == 'prepare' || steps.gate.outputs.release_due == 'true')
         run: |
+          set -u
           git config user.name "morsa-bot"
           git config user.email "bot@morsadigital.com"
-          git add data/release_queue.json
-          git add -f logs/posts_log.json 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "chore: fila de releases [skip ci]"
-          for i in 1 2 3 4; do
-            git fetch origin main
-            git show origin/main:logs/posts_log.json > /tmp/upstream_log.json 2>/dev/null || echo "[]" > /tmp/upstream_log.json
-            if git rebase -X theirs origin/main; then
-              python3 src/posts_log.py union /tmp/upstream_log.json
-              git add -f logs/posts_log.json
-              git diff --staged --quiet || git commit -m "chore: une posts_log [skip ci]"
-              git push origin main && exit 0
-            else
-              git rebase --abort 2>/dev/null || true
-            fi
-            echo "push falhou (tentativa $i)"; sleep $((i*15))
-          done
-          exit 1
+          persist() {
+            git add data/release_queue.json
+            git add -f logs/posts_log.json 2>/dev/null || true
+            git diff --staged --quiet || git commit -m "chore: fila de releases [skip ci]"
+            for i in 1 2 3 4; do
+              git fetch -q origin main
+              git show origin/main:logs/posts_log.json > /tmp/upstream_log.json 2>/dev/null || echo "[]" > /tmp/upstream_log.json
+              if git rebase -X theirs origin/main; then
+                python3 src/posts_log.py union /tmp/upstream_log.json
+                git add -f logs/posts_log.json
+                git diff --staged --quiet || git commit -m "chore: une posts_log [skip ci]"
+                git push -q origin main && return 0
+              else
+                git rebase --abort 2>/dev/null || true
+              fi
+              echo "push falhou (tentativa $i)"; sleep $((i*15))
+            done
+            return 1
+          }
+          case "$ACTION" in
+            prepare)
+              python src/release_queue.py prepare $RELEASE_ARGS; persist ;;
+            publish)
+              python src/release_queue.py publish || true; persist ;;
+            loop)
+              budget=$((300*60))
+              while true; do
+                git pull -q --rebase origin main || true
+                wait_s=$(python3 src/release_queue.py next)
+                echo "próximo em: $wait_s s"
+                [ "$wait_s" = none ] && exit 0
+                if [ $((SECONDS + wait_s)) -gt $budget ]; then
+                  echo "passa do limite do job; dispara um loop novo"
+                  gh workflow run release-queue.yml --repo "$GITHUB_REPOSITORY" -f action=loop
+                  exit 0
+                fi
+                sleep "$wait_s"
+                python src/release_queue.py publish || echo "publicação falhou"
+                persist || true
+              done ;;
+          esac

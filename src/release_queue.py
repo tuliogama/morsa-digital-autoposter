@@ -9,6 +9,11 @@ Uso:
   python src/release_queue.py prepare   # monta a capa de quem ainda não tem e sobe a imagem
   python src/release_queue.py due       # só stdlib: release_due=true se algum venceu
   python src/release_queue.py publish   # publica o primeiro item vencido
+  python src/release_queue.py next      # segundos até o próximo item (usado pelo loop)
+
+O cron do GitHub atrasa horas (o watchdog de 15 min rodou 3 vezes em 18/12), então o
+workflow tem o modo "loop": fica de pé esperando cada horário e publica na hora.
+Antes de bater o limite de 6 h do job, dispara a si mesmo de novo se ainda houver item.
 
 Esses posts não contam como post de feed no src/slot_gate.py (ele ignora os media_id
 publicados daqui), para não tirar o lugar dos posts normais das 9h e 16h.
@@ -70,6 +75,16 @@ def cmd_due() -> int:
     if out:
         with open(out, "a") as f:
             f.write(f"release_due={'true' if due else 'false'}\n")
+    return 0
+
+
+def cmd_next() -> int:
+    """Segundos até o próximo item pendente (0 se já venceu), ou 'none'."""
+    now = datetime.now(timezone.utc)
+    waits = [max(0, int((_when(i) - now).total_seconds())) for i in load()
+             if i.get("status") in ("pending", "ready")
+             and (now - _when(i)).total_seconds() / 60 <= MAX_LATE_MIN]
+    print(min(waits) if waits else "none")
     return 0
 
 
@@ -226,4 +241,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "due"
     sys.exit({"due": cmd_due, "prepare": lambda: cmd_prepare("--force" in sys.argv,
                                              [a for a in sys.argv[2:] if not a.startswith("--")]),
-              "publish": cmd_publish}[cmd]())
+              "publish": cmd_publish, "next": cmd_next}[cmd]())
