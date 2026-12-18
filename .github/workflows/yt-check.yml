@@ -17,27 +17,9 @@ env:
   FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
 
 jobs:
-  redes:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          sparse-checkout: |
-            src
-            scripts
-            requirements.txt
-            media/longos
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -q -r requirements.txt
-      - run: python3 scripts/post_pao.py redes
-
   youtube:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:

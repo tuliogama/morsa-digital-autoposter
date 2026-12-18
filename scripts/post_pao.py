@@ -176,3 +176,8 @@ if __name__ == "__main__":
             except Exception as e:
                 print(f"longo falhou ({tent+1}/3): {e}", flush=True); time.sleep(600)
         curto(lu, redes=("youtube",))
+        try:
+            tk = _api("GET", "/posts/6b254879eb49dc8df711bb3e").get("post", {})
+            print("TIKTOK", tk.get("status"), json.dumps(tk.get("platforms", []))[:400], flush=True)
+        except Exception as e:
+            print("TIKTOK erro", e, flush=True)
