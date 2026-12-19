@@ -1330,10 +1330,11 @@
     "lang": "pt",
     "cartao_text": "Quem estava assistindo The Last of Us na época e sentiu o coração apertar com essa cena?",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_cartao.mp4",
-    "caption": "Joel e Ellie: você lembra quando ele a chamou de \"meu amor\"?\n\nEssa cena ficou gravada na memória de muita gente.\nVer o relacionamento dos dois evoluir foi o ponto alto da jornada.\nA conexão entre eles sempre foi o coração da história.\n\nComenta aí qual foi o momento que mais te pegou.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBOMax #MorsaDigital",
+    "caption": "Joel chamando Ellie de \"meu amor\" ainda te arrepia?\n\nQuem acompanhou a jornada dos dois sabe que essa relação é o coração de tudo.\nVer o carinho dele transbordar em uma frase tão simples nunca para de emocionar.\n\nQual é a sua memória mais forte dessa cena?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Joel e Ellie: você lembra quando ele a chamou de \"meu amor\"?"
+      "detalhe sem base: Joel chamando Ellie de \"meu amor\"",
+      "detalhe sem base: Há 3 anos"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8.mp4",
     "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?"
@@ -2287,14 +2288,16 @@
     "theme": "natal",
     "layout": "vertical",
     "lang": "pt",
-    "caption": "O Scrooge de Johnny Depp é daquele tipo que te faz rir?\n\nRelembre esse clima natalino que a Paramount soltou. \nVer o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração. \nÉ daqueles personagens clássicos que a gente ama ver renovados.\n\nComenta aí o que achou dessa primeira impressão.\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #Natal #MorsaDigital",
+    "caption": "Ebenezer Scrooge de Johnny Depp: você já assistiu ou ainda tá na dúvida?\n\nO canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia.\nÉ o tipo de cena que faz a gente esperar ansiosamente por mais detalhes.\n\nComenta aí se você está ansioso pra ver o filme completo.\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#Ebenezer #FantasmasDoNatal #JohnnyDepp #ParamountBras #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: O Scrooge de Johnny Depp é daquele tipo que te faz rir?",
-      "detalhe sem base: Ver o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração."
+      "detalhe sem base: Ebenezer Scrooge de Johnny Depp",
+      "detalhe sem base: o canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac.mp4",
-    "ig_hook": "Johnny Depp já pronto pro Natal?"
+    "ig_hook": "Johnny Depp já pronto pro Natal?",
+    "cartao_text": "Johnny Depp já está pronto para assustar como Scrooge. Marca aquele amigo que vai chorar no cinema.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac_cartao.mp4"
   },
   {
     "video_id": "Wvu5SPPfGkk",
@@ -2305,7 +2308,7 @@
     "description": "O Chris deu aulas de como ser um irmão mais velho de respeito 😎 \n\nInscreva-se no canal do YouTube: https://bit.ly/35FaAo8 \n\nSobre o #PrimeVideo: Assine Prime Video para assistir a filmes e séries populares, incluindo Amazon Originals premiados. Além de um catálogo cheio de títulos, membros Prime têm acesso a benefícios, como frete GRÁTIS e rápido em milhares de produtos na Amazon.com.br, músicas sem anúncios na Amazon Music, Prime Gaming na Twitch e e-books e revistas no Prime Reading. Tudo na mesma assinatura, por apenas R$ 14,90/mês. Teste Grátis por 30 dias. \n\nSiga nossas redes sociais: \n\nInstagram: https://www.instagram.com/primevideobr/ \nFacebook: https://www.facebook.com/PrimeVideoBR/ ",
     "published": "2026-07-08",
     "youtube_url": "https://www.youtube.com/watch?v=Wvu5SPPfGkk",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk_ig.mp4",
     "added_at": "2026-10-09T21:21:21.286117-03:00",
     "posted": false,
     "kind": "cena",
@@ -2313,7 +2316,12 @@
     "scheduled_for": "2026-12-24",
     "theme": "natal",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "caption": "TodoMundoOdeiaOChris: esse presente de Natal foi o pior ou o melhor?\n\nAquele momento em que o Chris tenta ser o irmão mais velho de respeito e as coisas só pioram.\nÉ tipo, a gente ri na cara, mas no fundo sabe que é um caos total.\n\nComenta aí: você concorda que foi o pior presente ou vai defender o Chris?\n\nVídeo: Prime Video Brasil (canal oficial no YouTube)\n\n#TodoMundoOdeiaOChris #PrimeVideo #Comédia #Natal #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk.mp4",
+    "ig_hook": "Chris recebeu o pior presente?"
   },
   {
     "video_id": "ZAZuv3mUNfQ",

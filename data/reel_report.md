@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 18/12/2026 23:33 BRT
+# Fila de reels @morsadigital — 19/12/2026 01:33 BRT
 
 ## cenas — a partir das 11h
 
-76 na fila | legendas ok: 7 | a revisar: 3 | dias sem reel no calendário: 0
+76 na fila | legendas ok: 8 | a revisar: 3 | dias sem reel no calendário: 0
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
 Crunchyroll Brasil · vertical · pt · legenda: ok
@@ -22,20 +22,19 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel e Ellie: você lembra quando ele a chamou de "meu amor"?)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor"; detalhe sem base: Há 3 anos)
 
 ```
-Joel e Ellie: você lembra quando ele a chamou de "meu amor"?
+Joel chamando Ellie de "meu amor" ainda te arrepia?
 
-Essa cena ficou gravada na memória de muita gente.
-Ver o relacionamento dos dois evoluir foi o ponto alto da jornada.
-A conexão entre eles sempre foi o coração da história.
+Quem acompanhou a jornada dos dois sabe que essa relação é o coração de tudo.
+Ver o carinho dele transbordar em uma frase tão simples nunca para de emocionar.
 
-Comenta aí qual foi o momento que mais te pegou.
+Qual é a sua memória mais forte dessa cena?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
-#TheLastOfUs #Joel #Ellie #HBOMax #MorsaDigital
+#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital
 ```
 
 ### 21/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
@@ -62,27 +61,35 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: O Scrooge de Johnny Depp é daquele tipo que te faz rir?; detalhe sem base: Ver o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração.)
+Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: Ebenezer Scrooge de Johnny Depp; detalhe sem base: o canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia)
 
 ```
-O Scrooge de Johnny Depp é daquele tipo que te faz rir?
+Ebenezer Scrooge de Johnny Depp: você já assistiu ou ainda tá na dúvida?
 
-Relembre esse clima natalino que a Paramount soltou. 
-Ver o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração. 
-É daqueles personagens clássicos que a gente ama ver renovados.
+O canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia.
+É o tipo de cena que faz a gente esperar ansiosamente por mais detalhes.
 
-Comenta aí o que achou dessa primeira impressão.
+Comenta aí se você está ansioso pra ver o filme completo.
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #Natal #MorsaDigital
+#Ebenezer #FantasmasDoNatal #JohnnyDepp #ParamountBras #MorsaDigital
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
-Prime Video Brasil · vertical · pt · legenda: ainda não gerada
+Prime Video Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+TodoMundoOdeiaOChris: esse presente de Natal foi o pior ou o melhor?
+
+Aquele momento em que o Chris tenta ser o irmão mais velho de respeito e as coisas só pioram.
+É tipo, a gente ri na cara, mas no fundo sabe que é um caos total.
+
+Comenta aí: você concorda que foi o pior presente ou vai defender o Chris?
+
+Vídeo: Prime Video Brasil (canal oficial no YouTube)
+
+#TodoMundoOdeiaOChris #PrimeVideo #Comédia #Natal #MorsaDigital
 ```
 
 ### 25/12 — Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛
@@ -631,22 +638,7 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 18 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 18/12 — Vingadores: Doutor Destino | Teaser Oficial 3 Dublado
-Marvel Brasil · horizontal · pt · legenda: ok
-
-```
-Eu ainda tô trêmulo só de lembrar desse teaser, e você?
-
-A Marvel finalmente uniu as pontas soltas das últimas fases, e ver o Doutor Destino no centro de tudo muda completamente o peso da saga. É aquele encontro que a gente sentia que faltava para fechar o ciclo com a força que a franquia merece.
-
-Você já parou pra pensar em qual cena desse teaser ficou gravada na sua memória?
-
-Vídeo: Marvel Brasil (canal oficial no YouTube)
-
-#VingadoresDoutorDestino #Marvel #DoutorDestino #Vingadores #MCU
-```
+136 na fila | legendas ok: 19 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 19/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
 PlayStation Brasil · vertical · pt · legenda: ok
@@ -716,10 +708,18 @@ Vídeo: Paramount Brasil (canal oficial no YouTube)
 ```
 
 ### 24/12 — Gavião Arqueiro | Marvel Studios | Trailer Oficial Dublado | Disney+
-Marvel Brasil · horizontal · pt · legenda: ainda não gerada
+Marvel Brasil · horizontal · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Quem aqui sentiu um calafrio ao ver a seta de Clint Barton voltar ao foco?
+
+A série marcou a transição do personagem para um novo arco, trazendo uma vibe mais intimista e sombria que contrasta com as grandes batalhas dos Vingadores. É aquele tipo de história que a gente precisa rever para entender o peso de cada decisão.
+
+Qual foi a sua primeira reação ao ver o trailer original: hype total ou desconfiança?
+
+Vídeo: Marvel Brasil (canal oficial no YouTube)
+
+#GaviãoArqueiro #Marvel #DisneyPlus #MCU #NatalMorsa
 ```
 
 ### 25/12 — Noelle | Trailer Oficial Dublado | Disney+
@@ -1608,6 +1608,13 @@ Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 16/04 — Black Clover 2ª Temporada | TRAILER OFICIAL
 Crunchyroll Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 17/04 — Homem-Formiga e a Vespa: Quantumania | Trailer Oficial 2 Dublado
+Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
