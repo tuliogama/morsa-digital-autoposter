@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 19/12/2026 01:33 BRT
+# Fila de reels @morsadigital — 19/12/2026 03:33 BRT
 
 ## cenas — a partir das 11h
 
@@ -22,15 +22,15 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor"; detalhe sem base: Há 3 anos)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor" ainda te arrepia?)
 
 ```
 Joel chamando Ellie de "meu amor" ainda te arrepia?
 
-Quem acompanhou a jornada dos dois sabe que essa relação é o coração de tudo.
-Ver o carinho dele transbordar em uma frase tão simples nunca para de emocionar.
+Essa cena é a prova de que a relação dos dois foi além da sobrevivência.
+Ver essa conexão se desenvolver na tela é o que faz a série ser tão marcante.
 
-Qual é a sua memória mais forte dessa cena?
+Marca aquele amigo que chorou nessa parte:
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -61,19 +61,20 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: Ebenezer Scrooge de Johnny Depp; detalhe sem base: o canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia)
+Paramount Brasil · vertical · pt · legenda: revisar (trata vídeo antigo como novidade)
 
 ```
-Ebenezer Scrooge de Johnny Depp: você já assistiu ou ainda tá na dúvida?
+Ebenezer Scrooge com Johnny Depp: você acha que ele vai conquistar ou estragar o clássico?
 
-O canal do Estúdio Paramount Brasil liberou esse pouquinho da personalidade do personagem antes da estreia.
-É o tipo de cena que faz a gente esperar ansiosamente por mais detalhes.
+Aquele visual do vilão clássico já rende conversa entre os fãs.
+Ver o Depp nesse papel é uma mistura de nostalgia e expectativa única.
+E o especial de Natal da Morsa chegou com tudo.
 
-Comenta aí se você está ansioso pra ver o filme completo.
+Comenta aí: o que você mais curtiu nessa primeira impressão?
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#Ebenezer #FantasmasDoNatal #JohnnyDepp #ParamountBras #MorsaDigital
+#Ebenezer #JohnnyDepp #FantasmasDoNatal #MorsaDigital
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
