@@ -1330,10 +1330,10 @@
     "lang": "pt",
     "cartao_text": "Quem estava assistindo The Last of Us na época e sentiu o coração apertar com essa cena?",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_cartao.mp4",
-    "caption": "Joel chamando Ellie de \"meu amor\" ainda te dá arrepios?\n\nRelembre esse momento de conexão profunda entre os dois.\nÉ o tipo de cena que gruda na memória e mostra o quanto a relação deles evoluiu.\nMarca aquele amigo que precisa rever essa parte da série.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
+    "caption": "Joel e Ellie: você lembra quando ele a chamou de \"meu amor\"?\n\nEssa cena ficou gravada na memória de muita gente.\nVer o relacionamento dos dois evoluir foi o ponto alto da jornada.\nA conexão entre eles sempre foi o coração da história.\n\nComenta aí qual foi o momento que mais te pegou.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBOMax #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Joel chamando Ellie de \"meu amor\" ainda te dá arrepios?"
+      "detalhe sem base: Joel e Ellie: você lembra quando ele a chamou de \"meu amor\"?"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8.mp4",
     "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?"
@@ -2287,10 +2287,11 @@
     "theme": "natal",
     "layout": "vertical",
     "lang": "pt",
-    "caption": "Ebenezer Scrooge com Johnny Depp, você torce pra dar certo ou tá cético?\n\nAquele clássico de Dickens ganhando vida com a energia única do Depp é uma combinação que todo fã de cinema quer rever.\nVer como ele interpreta a personalidade do velho miserável deixa a gente empolgado pra mergulhar de novo nessa história.\n\nComenta aí o que você achou da atuação dele nesse papel.\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#JohnnyDepp #EbenezerScrooge #EbenezerEosFantasmasDoNatal #Cinema #MorsaDigital",
+    "caption": "O Scrooge de Johnny Depp é daquele tipo que te faz rir?\n\nRelembre esse clima natalino que a Paramount soltou. \nVer o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração. \nÉ daqueles personagens clássicos que a gente ama ver renovados.\n\nComenta aí o que achou dessa primeira impressão.\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #Natal #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "hashtag genérica"
+      "detalhe sem base: O Scrooge de Johnny Depp é daquele tipo que te faz rir?",
+      "detalhe sem base: Ver o Depp entregando a personalidade do Ebenezer Scrooge já aquece o coração."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac.mp4",
     "ig_hook": "Johnny Depp já pronto pro Natal?"
