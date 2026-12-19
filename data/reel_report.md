@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 19/12/2026 03:33 BRT
+# Fila de reels @morsadigital — 19/12/2026 05:32 BRT
 
 ## cenas — a partir das 11h
 
-76 na fila | legendas ok: 8 | a revisar: 3 | dias sem reel no calendário: 0
+76 na fila | legendas ok: 9 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 19/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
 Crunchyroll Brasil · vertical · pt · legenda: ok
@@ -22,15 +22,16 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor" ainda te arrepia?)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor"; detalhe sem base: há 3 anos)
 
 ```
 Joel chamando Ellie de "meu amor" ainda te arrepia?
 
-Essa cena é a prova de que a relação dos dois foi além da sobrevivência.
-Ver essa conexão se desenvolver na tela é o que faz a série ser tão marcante.
+É aquele tipo de momento que muda tudo na dinâmica dos dois.
+A forma como ele verbaliza o sentimento que guardava há tanto tempo.
+Simplesmente impacta a relação entre eles para sempre.
 
-Marca aquele amigo que chorou nessa parte:
+Comenta aí: qual cena de The Last of Us mais te marcou?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -61,20 +62,19 @@ Disney+ Brasil · vertical · pt · legenda: ainda não gerada
 ```
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: revisar (trata vídeo antigo como novidade)
+Paramount Brasil · vertical · pt · legenda: ok
 
 ```
-Ebenezer Scrooge com Johnny Depp: você acha que ele vai conquistar ou estragar o clássico?
+Ebenezer Scrooge convenceu você a ir ao cinema?
 
-Aquele visual do vilão clássico já rende conversa entre os fãs.
-Ver o Depp nesse papel é uma mistura de nostalgia e expectativa única.
-E o especial de Natal da Morsa chegou com tudo.
+Aquele olhar do Johnny Depp já entrega o quanto o personagem tem de personalidade.
+É a cara clássica do vilão que a gente ama odiar.
 
-Comenta aí: o que você mais curtiu nessa primeira impressão?
+Qual é a sua expectativa pra esse filme?
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#Ebenezer #JohnnyDepp #FantasmasDoNatal #MorsaDigital
+#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #MorsaDigital #NatalMorsa
 ```
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
