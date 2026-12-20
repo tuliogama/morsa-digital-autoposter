@@ -1330,11 +1330,10 @@
     "lang": "pt",
     "cartao_text": "Quem estava assistindo The Last of Us na época e sentiu o coração apertar com essa cena?",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_cartao.mp4",
-    "caption": "Joel chamando Ellie de \"meu amor\" ainda te arrepia?\n\nÉ aquele tipo de momento que muda tudo na dinâmica dos dois.\nA forma como ele verbaliza o sentimento que guardava há tanto tempo.\nSimplesmente impacta a relação entre eles para sempre.\n\nComenta aí: qual cena de The Last of Us mais te marcou?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
+    "caption": "Vocês lembram desse momento ou acham que foi exagero?\n\nEssa declaração de amor entre Joel e Ellrie sempre bateu forte no peito.\nÉ o tipo de conexão que gruda na memória desde o início da jornada.\n\nQual é a sua lembrança mais forte desta dupla?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Joel chamando Ellie de \"meu amor\"",
-      "detalhe sem base: há 3 anos"
+      "detalhe sem base: Essa declaração de amor entre Joel e Ellrie sempre bateu forte no peito."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8.mp4",
     "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?"
@@ -2318,7 +2317,9 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk.mp4",
-    "ig_hook": "Chris recebeu o pior presente?"
+    "ig_hook": "Chris recebeu o pior presente?",
+    "cartao_text": "TodoMundoOdeiaOChris: o pior presente de Natal é ser o irmão mais velho? Marca aquele fã que chora.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk_cartao.mp4"
   },
   {
     "video_id": "ZAZuv3mUNfQ",

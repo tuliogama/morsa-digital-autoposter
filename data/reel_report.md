@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 19/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 19/12/2026 23:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -22,16 +22,15 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 20/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamando Ellie de "meu amor"; detalhe sem base: há 3 anos)
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Essa declaração de amor entre Joel e Ellrie sempre bateu forte no peito.)
 
 ```
-Joel chamando Ellie de "meu amor" ainda te arrepia?
+Vocês lembram desse momento ou acham que foi exagero?
 
-É aquele tipo de momento que muda tudo na dinâmica dos dois.
-A forma como ele verbaliza o sentimento que guardava há tanto tempo.
-Simplesmente impacta a relação entre eles para sempre.
+Essa declaração de amor entre Joel e Ellrie sempre bateu forte no peito.
+É o tipo de conexão que gruda na memória desde o início da jornada.
 
-Comenta aí: qual cena de The Last of Us mais te marcou?
+Qual é a sua lembrança mais forte desta dupla?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
