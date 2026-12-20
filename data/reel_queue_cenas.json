@@ -1330,10 +1330,10 @@
     "lang": "pt",
     "cartao_text": "Quem estava assistindo The Last of Us na época e sentiu o coração apertar com essa cena?",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_cartao.mp4",
-    "caption": "Vocês lembram desse momento ou acham que foi exagero?\n\nEssa declaração de amor entre Joel e Ellrie sempre bateu forte no peito.\nÉ o tipo de conexão que gruda na memória desde o início da jornada.\n\nQual é a sua lembrança mais forte desta dupla?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
+    "caption": "Joel chamou Ellie de \"meu amor\" e você sentiu o peso disso?\n\nEssa cena de The Last of Us pegou muita gente de surpresa na época.\nVer o personagem mais endurecido da história demonstrar esse carinho é o que faz a conexão entre eles ser tão forte.\nA gente nunca esquece um momento assim.\n\nComenta aí: você chorou nessa cena?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Essa declaração de amor entre Joel e Ellrie sempre bateu forte no peito."
+      "detalhe sem base: Joel chamou Ellie de \"meu amor\""
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8.mp4",
     "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?"
@@ -2330,7 +2330,7 @@
     "description": "Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛 E o presente do Papai Noel deste ano vem direto da Fenda do Biquíni,  porque #BobEsponja: Em Busca da Calça Quadrada estreia HOJE nos cinemas!\n\nOs ingressos estão disponíveis no link: https://movieid.com/bobesponja4 🎟️",
     "published": "2025-12-25",
     "youtube_url": "https://www.youtube.com/watch?v=ZAZuv3mUNfQ",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ_ig.mp4",
     "added_at": "2026-10-09T21:22:41.572880-03:00",
     "posted": false,
     "kind": "cena",
@@ -2340,7 +2340,14 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "O Bob Esponja já chegou nos cinemas e o presente perfeito para você está aqui.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ_cartao.mp4",
+    "caption": "Bob Esponja, esse presente de Natal tá valendo a pena pra você?\n\nRelembrar a Fenda do Biquíni sempre coloca o clima de fim de ano no lugar.\nVer o Bob Esponja em busca da calça quadrada nos cinemas traz aquela nostalgia boa.\n\nMarca aquele amigo que precisava dessa dose de alegria hoje.\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#BobEsponja #BobEsponjaEmBuscaDaCalçaQuadrada #FendaDoBiquini #ParamountBrasil #MorsaDigital",
+    "caption_check": "revisar",
+    "caption_problems": [
+      "detalhe sem base: Ver o Bob Esponja em busca da calça quadrada nos cinemas traz aquela nostalgia boa."
+    ],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ.mp4",
+    "ig_hook": "Bob Esponja já fez seu Natal favorito?"
   },
   {
     "video_id": "S3TfYc8SNtE",
