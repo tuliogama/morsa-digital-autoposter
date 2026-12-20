@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 20/12/2026 01:33 BRT
+# Fila de reels @morsadigital — 20/12/2026 03:32 BRT
 
 ## cenas — a partir das 11h
 
-76 na fila | legendas ok: 9 | a revisar: 3 | dias sem reel no calendário: 0
+76 na fila | legendas ok: 11 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 20/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
 Crunchyroll Brasil · vertical · pt · legenda: ok
@@ -22,16 +22,15 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 21/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Joel chamou Ellie de "meu amor")
+HBO Brasil · vertical · pt · legenda: ok
 
 ```
-Joel chamou Ellie de "meu amor" e você sentiu o peso disso?
+Esse "meu amor" do Joel ainda ecoa na sua cabeça?
 
-Essa cena de The Last of Us pegou muita gente de surpresa na época.
-Ver o personagem mais endurecido da história demonstrar esse carinho é o que faz a conexão entre eles ser tão forte.
-A gente nunca esquece um momento assim.
+A química entre os dois é o coração da história.
+Ver essa troca de olhares e palavras pesa de um jeito que few cenas entregam.
 
-Comenta aí: você chorou nessa cena?
+Comenta aí: qual foi o momento que mais te pegou?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
@@ -87,19 +86,18 @@ Vídeo: Prime Video Brasil (canal oficial no YouTube)
 ```
 
 ### 25/12 — Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛
-Paramount Brasil · vertical · pt · legenda: revisar (detalhe sem base: Ver o Bob Esponja em busca da calça quadrada nos cinemas traz aquela nostalgia boa.)
+Paramount Brasil · vertical · pt · legenda: ok
 
 ```
-Bob Esponja, esse presente de Natal tá valendo a pena pra você?
+Qual calça quadrada combina mais com o Natal: a do Bob ou a sua?
 
-Relembrar a Fenda do Biquíni sempre coloca o clima de fim de ano no lugar.
-Ver o Bob Esponja em busca da calça quadrada nos cinemas traz aquela nostalgia boa.
+Quem crescou assistindo o Bob Esponja na TV, deve ter uma lembrança específica de como essa animação marcou sua infância.
 
-Marca aquele amigo que precisava dessa dose de alegria hoje.
+Comenta aí qual foi a sua festa de Natal mais "Bob Esponja"
 
 Vídeo: Paramount Brasil (canal oficial no YouTube)
 
-#BobEsponja #BobEsponjaEmBuscaDaCalçaQuadrada #FendaDoBiquini #ParamountBrasil #MorsaDigital
+#BobEsponja #FendaDoBiquini #BobEsponjaEmBuscaDaCalcaQuadrada #MorsaDigital
 ```
 
 ### 26/12 — Percy Jackson e os Olimpianos | Falando Grego | Disney+
