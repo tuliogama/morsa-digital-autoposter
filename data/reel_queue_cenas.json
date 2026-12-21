@@ -1299,7 +1299,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=5hEds2WX5-c",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c_ig.mp4",
     "added_at": "2026-10-07T04:45:48.934949-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 52,
     "layout": "vertical",
@@ -1310,7 +1310,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/5hEds2WX5-c.mp4",
-    "ig_hook": "SoloLeveling, as sombras vão te achar?"
+    "ig_hook": "SoloLeveling, as sombras vão te achar?",
+    "posted_at": "2026-12-21T11:01:52.926389-03:00",
+    "media_id": "18617030524068111",
+    "ig_format": "cartao",
+    "tiktok_id": "6b293151ddce0f7729f97ef9",
+    "tiktok_status": "published",
+    "tiktok_url": null,
+    "youtube_id": "6b2931768d4b9e789da7c8e3",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=n55xrHcKGeY"
   },
   {
     "video_id": "NW1XuNzvFM8",
