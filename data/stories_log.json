@@ -3407,37 +3407,42 @@
   "story_id": "18125770907321174",
   "at": "2026-12-20T09:11:01-03:00",
   "insights": {
-   "reach": 54,
-   "views": 68,
+   "reach": 61,
+   "views": 76,
    "replies": 0,
    "shares": 0,
    "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "swipe_forward": 3,
+   "tap_exit": 8,
+   "tap_forward": 53,
    "tap_back": 2,
-   "tap_forward": 48,
-   "tap_exit": 8
+   "swipe_forward": 5
   },
-  "insights_at": "2026-12-21T03:56:40-03:00"
+  "insights_at": "2026-12-21T09:11:00-03:00"
  },
  {
   "media_id": "18148259404723009",
   "story_id": "18095150687250903",
   "at": "2026-12-20T16:10:51-03:00",
   "insights": {
-   "reach": 32,
-   "views": 43,
+   "reach": 39,
+   "views": 50,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
    "follows": 0,
    "profile_visits": 2,
-   "tap_forward": 26,
+   "tap_forward": 31,
    "tap_exit": 6,
    "tap_back": 5,
-   "swipe_forward": 2
+   "swipe_forward": 4
   },
-  "insights_at": "2026-12-21T03:56:40-03:00"
+  "insights_at": "2026-12-21T09:11:00-03:00"
+ },
+ {
+  "media_id": "17895142782621121",
+  "story_id": "17962619067292578",
+  "at": "2026-12-21T09:10:44-03:00"
  }
 ]
