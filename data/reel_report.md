@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 21/12/2026 23:32 BRT
+# Fila de reels @morsadigital — 22/12/2026 01:31 BRT
 
 ## cenas — a partir das 11h
 
@@ -630,21 +630,6 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 ## main — a partir das 13h
 
 136 na fila | legendas ok: 20 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 21/12 — Esqueceram de Mim no Lar, Doce Lar | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: ok
-
-```
-Esqueceram de Mim no Lar Doce Lar, aquele clássico que a gente ama, mas que sempre deixa a gente com aquele fio de esperança de que ele não seja só mais um filme de Natal genérico.
-
-É o tipo de produção que entra na lista do Disney+ com a missão de quebrar os clichês da época mais charmosa do ano, trazendo uma abordagem mais moderna para a história de um garoto esquecido no lar doce lar.
-
-Qual cena desse trailer te fez suspirar ou ficou aquela dúvida sobre como a história vai resolver o mistério?
-
-Vídeo: Disney+ Brasil (canal oficial no YouTube)
-
-#EsqueceramDeMimNoLarDoceLar #DisneyPlus #FilmesDeNatal #NatalNaMorsa #Cinematografia
-```
 
 ### 22/12 — LEGO Star Wars: Especial de Festas | Trailer Oficial Dublado | Disney+
 Disney+ Brasil · horizontal · pt · legenda: ok
@@ -1614,6 +1599,13 @@ Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 19/04 — Star Wars: The Bad Batch | Trailer Oficial | Disney+
 Disney+ Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 20/04 — Coração de Ferro | Trailer 3 Oficial Dublado | Disney+
+Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)

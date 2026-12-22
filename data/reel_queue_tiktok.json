@@ -4791,7 +4791,8 @@
     "caption_check": "ok",
     "caption_problems": [],
     "posted_at": "2026-10-23T21:00:00",
-    "fb_reel_id": "2213431839253968"
+    "fb_reel_id": "2213431839253968",
+    "cartao_erro": "sem frase que passe na checagem"
   },
   {
     "video_id": "gGSqLdPKvIE",
@@ -4828,12 +4829,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=_2inhV9IP78",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/_2inhV9IP78.mp4",
     "added_at": "2026-10-15T13:03:33.817952-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 218,
     "hook_text": "Beyond the Wall surpreendeu você?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Ficou com saudades de Game of Thrones? Marca aquele amigo que ainda não viu os bastidores.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/_2inhV9IP78_cartao.mp4",
+    "caption": "Ficou com saudades dos bastidores de Game of Thrones?\n\nEssa cena de \"Beyond the Wall\" mostra a real dimensão da produção.\nVer o trabalho por trás das telas faz a gente lembrar do frio e da tensão que a série passava.\n\nComenta aí: qual foi a sua melhor lembrança dessa temporada?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #GoT #HBO #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b29fd63c04d0fbf524bed74",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-24T20:30:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-24T20:30:00"
   },
   {
     "video_id": "mBA0gMxMhc0",
