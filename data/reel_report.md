@@ -1,25 +1,8 @@
-# Fila de reels @morsadigital — 21/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 21/12/2026 23:32 BRT
 
 ## cenas — a partir das 11h
 
-76 na fila | legendas ok: 11 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 21/12 — Não tente correr, as sombras sempre surgirão para te encontrar 🔥 #SoloLeveling
-Crunchyroll Brasil · vertical · pt · legenda: ok
-
-```
-Solo Leveling: você acha que o Sung Jinwoo tá mais forte ou é só postura?
-
-Relembre essa cena que ficou na cabeça de todo mundo.
-As sombras surgindo atrás dele sempre dão aquele frio na barriga.
-É o tipo de momento que mostra o peso do título.
-
-Comenta aí: qual foi a primeira vez que você sentiu esse arrepio?
-
-Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
-
-#SoloLeveling #SungJinwoo #ShadowMonarch #Anime #MorsaDigital
-```
+75 na fila | legendas ok: 10 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 22/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
 HBO Brasil · vertical · pt · legenda: ok

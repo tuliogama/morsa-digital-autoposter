@@ -1401,7 +1401,9 @@
     "kind": "cena",
     "plan_order": 56,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Percy Jackson tentando falar grego é TUDO que você precisava ver hoje. Marca aquele amigo semideus.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/m2xka2DgQ2o_cartao.mp4"
   },
   {
     "video_id": "VeCL2xKSE8k",
