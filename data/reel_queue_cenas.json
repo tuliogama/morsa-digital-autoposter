@@ -1332,7 +1332,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=NW1XuNzvFM8",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8_ig.mp4",
     "added_at": "2026-10-07T04:47:53.414720-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 53,
     "layout": "vertical",
@@ -1343,7 +1343,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NW1XuNzvFM8.mp4",
-    "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?"
+    "ig_hook": "Joel e Ellie: esse \"meu amor\" te pegou de surpresa?",
+    "posted_at": "2026-12-22T11:02:01.700731-03:00",
+    "media_id": "18211956250372724",
+    "ig_format": "cartao",
+    "tiktok_id": "6b2a82da14bf2c7e96718177",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b2a84174c78e6115c6ea978",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=3b2fDB_VRNE"
   },
   {
     "video_id": "z5jh051eyl4",
