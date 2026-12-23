@@ -1,24 +1,8 @@
-# Fila de reels @morsadigital — 22/12/2026 05:31 BRT
+# Fila de reels @morsadigital — 22/12/2026 23:32 BRT
 
 ## cenas — a partir das 11h
 
-75 na fila | legendas ok: 10 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 22/12 — HÁ 3 ANOS, JOEL CHAMOU ELLIE DE "MEU AMOR" 💚 | THE LAST OF US
-HBO Brasil · vertical · pt · legenda: ok
-
-```
-Esse "meu amor" do Joel ainda ecoa na sua cabeça?
-
-A química entre os dois é o coração da história.
-Ver essa troca de olhares e palavras pesa de um jeito que few cenas entregam.
-
-Comenta aí: qual foi o momento que mais te pegou?
-
-Vídeo: HBO Brasil (canal oficial no YouTube)
-
-#TheLastOfUs #Joel #Ellie #HBO #MorsaDigital
-```
+74 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
 Paramount Brasil · vertical · pt · legenda: ok
