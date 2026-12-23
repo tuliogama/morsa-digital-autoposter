@@ -2298,7 +2298,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=2QhFGJGg7Ac",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac_ig.mp4",
     "added_at": "2026-10-09T21:19:53.430161-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 118,
     "scheduled_for": "2026-12-23",
@@ -2311,7 +2311,16 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac.mp4",
     "ig_hook": "Johnny Depp já pronto pro Natal?",
     "cartao_text": "Johnny Depp já está pronto para assustar como Scrooge. Marca aquele amigo que vai chorar no cinema.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/2QhFGJGg7Ac_cartao.mp4",
+    "posted_at": "2026-12-23T11:01:40.437185-03:00",
+    "media_id": "18181856632454175",
+    "ig_format": "cartao",
+    "tiktok_id": "6b2bd44519ab8348cca82e17",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b2bd581e6439b8c982e21d9",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=3irp_9dZZeM"
   },
   {
     "video_id": "Wvu5SPPfGkk",
