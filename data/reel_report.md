@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 22/12/2026 23:32 BRT
+# Fila de reels @morsadigital — 23/12/2026 01:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -614,21 +614,6 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 ## main — a partir das 13h
 
 136 na fila | legendas ok: 20 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 22/12 — LEGO Star Wars: Especial de Festas | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: ok
-
-```
-LEGO Star Wars Especial de Festas, aquele clássico de dezembro que guarda um lugar especial no coração de quem cresceu com a saga.
-
-Vale relembrar essa animação que mistura a piada certeira dos blocos com a nostalgia pura da galáxia muito, muito distante. É o tipo de conteúdo que fica gravado na memória, perfeito para assistir de novo e reviver aquele clima de fim de ano sem pressa.
-
-Qual foi a primeira cena que te fez rir alto ou matar a saudade da trilogia original?
-
-Vídeo: Disney+ Brasil (canal oficial no YouTube)
-
-#LEGOStarWars #StarWars #DisneyPlus #Nerd #CulturaPop
-```
 
 ### 23/12 — Ebenezer e os Fantasmas do Natal | Trailer Oficial 2 | DUB | Paramount Pictures 
 Paramount Brasil · horizontal · ? · legenda: ok
@@ -1590,6 +1575,13 @@ Disney+ Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 20/04 — Coração de Ferro | Trailer 3 Oficial Dublado | Disney+
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 21/04 — My Hero Academia: Missão Mundial de Heróis | Trailer Oficial | 6 de janeiro nos 
+Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)

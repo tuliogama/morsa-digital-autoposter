@@ -4876,12 +4876,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=4ovKTa0A3tM",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/4ovKTa0A3tM.mp4",
     "added_at": "2026-10-15T13:11:43.981451-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 220,
     "hook_text": "Gumball tem dias assim mesmo?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Marca aquele amigo que vive no mundo de Gumball e acha tudo isso normal.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/4ovKTa0A3tM_cartao.mp4",
+    "caption_problems": [],
+    "caption": "Seu dia em casa também é caótico assim?\n\nRelembre essa cena de O Incrível Mundo de Gumball e veja se a sua rotina não é igualzinha à da família.\n\nMarca aquele amigo que vive nessa bagunça.\n\nVídeo: HBO Max Brasil (canal oficial no YouTube)\n\n#OIncrívelMundoDeGumball #Gumball #Animação #HBO #MorsaDigital",
+    "caption_check": "ok",
+    "tiktok_id": "6b2b4f0b8f292c8e9dd96439",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-25T14:00:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-25T14:00:00"
   },
   {
     "video_id": "AZ07otdcqJc",
@@ -4899,7 +4909,15 @@
     "plan_order": 221,
     "hook_text": null,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Precisamos de mais músicas de rock do Lúcifer, alguém concorda?",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/AZ07otdcqJc_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Lúcifer cantando rock te pegou de surpresa?",
+      "detalhe sem base: A trilha sonora do Hazbin Hotel é insuperável e cada música nova do demônio só reforça por que ele é o favorito de muita gente.",
+      "detalhe sem base: É impossível não cantar junto com aquelas baladas e rock pesado."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "dxRYwVWrE00",
@@ -4912,12 +4930,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=dxRYwVWrE00",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dxRYwVWrE00.mp4",
     "added_at": "2026-10-15T13:18:08.813819-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 222,
     "hook_text": "Berserk: qual cena te marcou?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Os dubladores de Berserk cumprimentaram o público na CCXP como Guts e Griffith.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dxRYwVWrE00_cartao.mp4",
+    "caption": "Você lembra da voz do Guts ou do Griffith na dublagem?\n\nFoi uma das melhores sessões de gravação da CCXP.\nVer os dubladores entrarem no personagem para nos cumprimentar\né tipo um encontro com o apocalipse em forma de som.\n\nQual dos dois te deu mais arrepio no vídeo?\n\nVídeo: Crunchyroll Brasil (canal oficial no YouTube)\n\n#Berserk #Guts #Griffith #CrunchyrollBrasil #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b2b4f75d6c9d5a85526704f",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-25T20:30:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-25T20:30:00"
   },
   {
     "video_id": "T1BYeYtDL0c",
