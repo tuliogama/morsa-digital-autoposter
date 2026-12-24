@@ -4,9 +4,15 @@ name: Natal — carrosséis avulsos
 # Na main, este arquivo continua sendo o diagnóstico do YouTube.
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "loop publica nos horários; check só confere o que já saiu"
+        default: "loop"
+        type: choice
+        options: ["loop", "check"]
 
 concurrency:
-  group: morsa-natal-carrosseis
+  group: morsa-natal-${{ inputs.mode || 'loop' }}
   cancel-in-progress: false
 
 jobs:
@@ -27,7 +33,7 @@ jobs:
           cache: "pip"
       - run: pip install -q -r requirements.txt
       - id: loop
-        run: python scripts/natal_publish.py loop
+        run: python scripts/natal_publish.py ${{ inputs.mode || 'loop' }}
       - name: Continua em outro job
         if: steps.loop.outputs.again == 'true'
         env:
