@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 23/12/2026 23:33 BRT
+# Fila de reels @morsadigital — 24/12/2026 01:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -607,21 +607,6 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 ## main — a partir das 13h
 
 136 na fila | legendas ok: 20 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 23/12 — Ebenezer e os Fantasmas do Natal | Trailer Oficial 2 | DUB | Paramount Pictures 
-Paramount Brasil · horizontal · ? · legenda: ok
-
-```
-Tô sentindo o friozinho na espinha só de pensar no Scrooge de Johnny Depp. E você, já sentiu essa nostalgia maluca ou tá esperando a data pra conferir?
-
-O clássico do Dickens ganha vida com a cara do ator mais enigmático de Hollywood. É uma mistura perigosa de terror, comédia e aquele espírito natalino que a Paramount sabe explorar.
-
-Quem mais não consegue tirar a imagem do Depp caracterizado da cabeça?
-
-Vídeo: Paramount Brasil (canal oficial no YouTube)
-
-#Ebenezer #FantasmasDoNatal #JohnnyDepp #ParamountBrasil #Natal
-```
 
 ### 24/12 — Gavião Arqueiro | Marvel Studios | Trailer Oficial Dublado | Disney+
 Marvel Brasil · horizontal · pt · legenda: ok
@@ -1575,6 +1560,13 @@ Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 21/04 — My Hero Academia: Missão Mundial de Heróis | Trailer Oficial | 6 de janeiro nos 
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 22/04 — As Marvels | Trailer Oficial Dublado
+Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
