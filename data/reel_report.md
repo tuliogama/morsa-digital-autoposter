@@ -1,24 +1,8 @@
-# Fila de reels @morsadigital — 23/12/2026 05:31 BRT
+# Fila de reels @morsadigital — 23/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-74 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 23/12 — O Natal chegou mais cedo e o Johnny Depp já está preparado! 🎩❄️
-Paramount Brasil · vertical · pt · legenda: ok
-
-```
-Ebenezer Scrooge convenceu você a ir ao cinema?
-
-Aquele olhar do Johnny Depp já entrega o quanto o personagem tem de personalidade.
-É a cara clássica do vilão que a gente ama odiar.
-
-Qual é a sua expectativa pra esse filme?
-
-Vídeo: Paramount Brasil (canal oficial no YouTube)
-
-#EbenezerEosFantasmasDoNatal #JohnnyDepp #EbenezerScrooge #MorsaDigital #NatalMorsa
-```
+73 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
 Prime Video Brasil · vertical · pt · legenda: ok
@@ -68,10 +52,19 @@ Vídeo: Prime Video Brasil (canal oficial no YouTube)
 ```
 
 ### 27/12 — Percy Jackson e os Olimpianos | Falando Grego | Disney+
-Disney+ Brasil · vertical · pt · legenda: ainda não gerada
+Disney+ Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Percy Jackson: você lembra quando o "grego" era só desculpa pra zoar?
+
+Aquele momento em que os semideuses tentam falar a língua antiga e acabam soando mais como gente tentando pedir pizza em português.
+É o tipo de cena leve que alivia a tensão da série e mostra a dinâmica divertida entre o time.
+
+Marca aquele amigo que acha que saber grego é fácil.
+
+Vídeo: Disney+ Brasil (canal oficial no YouTube)
+
+#PercyJackson #DisneyPlus #AryanSimhadri #LeahJeffries #MorsaDigital
 ```
 
 ### 28/12 — CERSEI VENDO UM WHITE WALKER PELA PRIMEIRA VEZ! | GOT
