@@ -2338,7 +2338,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=Wvu5SPPfGkk",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk_ig.mp4",
     "added_at": "2026-10-09T21:21:21.286117-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 119,
     "scheduled_for": "2026-12-24",
@@ -2351,7 +2351,16 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk.mp4",
     "ig_hook": "Chris recebeu o pior presente?",
     "cartao_text": "TodoMundoOdeiaOChris: o pior presente de Natal é ser o irmão mais velho? Marca aquele fã que chora.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Wvu5SPPfGkk_cartao.mp4",
+    "posted_at": "2026-12-24T11:01:40.246044-03:00",
+    "media_id": "18062903177598035",
+    "ig_format": "cartao",
+    "tiktok_id": "6b2d25c42b447ff438b8d17b",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b2d2700a94988ee9ee88670",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=tVK8F10TX4c"
   },
   {
     "video_id": "ZAZuv3mUNfQ",
