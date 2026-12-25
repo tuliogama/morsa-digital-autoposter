@@ -103,4 +103,8 @@ if __name__ == "__main__":
             for m in get(p) or []:
                 if "Esse curta" in (m.get("description") or ""):
                     print("FBCURTA", json.dumps(m, ensure_ascii=False))
-        print("IGCURTA", ja_no_ig())
+        todos = get(f"{IG}/media?fields=id,timestamp,permalink,caption&limit=30")
+        print("IGLIDOS", None if todos is None else len(todos))
+        for m in todos or []:
+            if "Esse curta é o nosso presente" in (m.get("caption") or ""):
+                print("IGCURTA", m["id"], m["timestamp"], m["permalink"])
