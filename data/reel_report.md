@@ -1,24 +1,8 @@
-# Fila de reels @morsadigital — 24/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 24/12/2026 23:32 BRT
 
 ## cenas — a partir das 11h
 
-73 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 24/12 — Chris ganhou o pior presente de natal? #TodoMundoOdeiaOChris
-Prime Video Brasil · vertical · pt · legenda: ok
-
-```
-TodoMundoOdeiaOChris: esse presente de Natal foi o pior ou o melhor?
-
-Aquele momento em que o Chris tenta ser o irmão mais velho de respeito e as coisas só pioram.
-É tipo, a gente ri na cara, mas no fundo sabe que é um caos total.
-
-Comenta aí: você concorda que foi o pior presente ou vai defender o Chris?
-
-Vídeo: Prime Video Brasil (canal oficial no YouTube)
-
-#TodoMundoOdeiaOChris #PrimeVideo #Comédia #Natal #MorsaDigital
-```
+72 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 25/12 — Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛
 Paramount Brasil · vertical · pt · legenda: ok
@@ -68,10 +52,19 @@ Vídeo: Disney+ Brasil (canal oficial no YouTube)
 ```
 
 ### 28/12 — CERSEI VENDO UM WHITE WALKER PELA PRIMEIRA VEZ! | GOT
-HBO Brasil · vertical · pt · legenda: ainda não gerada
+HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Cersi encarando um White Walker pela primeira vez)
 
 ```
-(gerada na hora da publicação)
+Cersi encarando um White Walker pela primeira vez: qual a sua reação?
+
+Aquele momento em que a realidade de Westeros muda para sempre.
+É o tipo de cena que grava na memória de qualquer fã da série.
+
+Comenta aí como foi a sua primeira impressão dessa revelação.
+
+Vídeo: HBO Brasil (canal oficial no YouTube)
+
+#GameOfThrones #CerseiLannister #WhiteWalker #HBO #MorsaDigital
 ```
 
 ### 29/12 — O filho do Gru não é brincadeira!
