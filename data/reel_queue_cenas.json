@@ -1435,12 +1435,9 @@
     "plan_order": 57,
     "layout": "vertical",
     "lang": "pt",
-    "caption": "Cersi, você tava com medo ou só impressionada?\n\nEssa é a primeira vez que ela encara um White Walker de perto.\nA tensão muda completamente quando a realidade da ameaça chega até ela.\nO impacto visual e a reação dela marcaram época na série.\n\nComenta aí: qual foi a sua primeira impressão ao ver isso?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #CerseiLannister #WhiteWalker #HBO #MorsaDigital",
-    "caption_check": "revisar",
-    "caption_problems": [
-      "detalhe sem base: Essa é a primeira vez que ela encara um White Walker de perto.",
-      "detalhe sem base: O impacto visual e a reação dela marcaram época na série."
-    ],
+    "caption": "Cerseis teria dado conta de um White Walker?\n\nAquele momento em que o gelo encontra a realidade e o medo toma conta.\nÉ impossível não sentir o peso da tensão daquela cena.\n\nComenta aí: você sentiu frio só de ver?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #CerceiLannister #WhiteWalker #HBOBr #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k.mp4",
     "ig_hook": "Cersei ficou surpresa ao ver?"
   },

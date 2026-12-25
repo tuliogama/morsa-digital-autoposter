@@ -1,8 +1,8 @@
-# Fila de reels @morsadigital — 25/12/2026 01:32 BRT
+# Fila de reels @morsadigital — 25/12/2026 03:32 BRT
 
 ## cenas — a partir das 11h
 
-72 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
+72 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 25/12 — Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛
 Paramount Brasil · vertical · pt · legenda: ok
@@ -52,20 +52,19 @@ Vídeo: Disney+ Brasil (canal oficial no YouTube)
 ```
 
 ### 28/12 — CERSEI VENDO UM WHITE WALKER PELA PRIMEIRA VEZ! | GOT
-HBO Brasil · vertical · pt · legenda: revisar (detalhe sem base: Essa é a primeira vez que ela encara um White Walker de perto.; detalhe sem base: O impacto visual e a reação dela marcaram época na série.)
+HBO Brasil · vertical · pt · legenda: ok
 
 ```
-Cersi, você tava com medo ou só impressionada?
+Cerseis teria dado conta de um White Walker?
 
-Essa é a primeira vez que ela encara um White Walker de perto.
-A tensão muda completamente quando a realidade da ameaça chega até ela.
-O impacto visual e a reação dela marcaram época na série.
+Aquele momento em que o gelo encontra a realidade e o medo toma conta.
+É impossível não sentir o peso da tensão daquela cena.
 
-Comenta aí: qual foi a sua primeira impressão ao ver isso?
+Comenta aí: você sentiu frio só de ver?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
-#GameOfThrones #CerseiLannister #WhiteWalker #HBO #MorsaDigital
+#GameOfThrones #CerceiLannister #WhiteWalker #HBOBr #MorsaDigital
 ```
 
 ### 29/12 — O filho do Gru não é brincadeira!
