@@ -1,23 +1,5 @@
 [
  {
-  "media_id": "18095627501651859",
-  "story_id": "17974406784151016",
-  "at": "2026-10-11T21:01:24-03:00",
-  "insights": {
-   "reach": 32,
-   "views": 39,
-   "replies": 1,
-   "shares": 0,
-   "total_interactions": 2,
-   "follows": 0,
-   "profile_visits": 0,
-   "swipe_forward": 4,
-   "tap_forward": 31,
-   "tap_exit": 3
-  },
-  "insights_at": "2026-10-12T18:11:29-03:00"
- },
- {
   "media_id": "18078783065722164",
   "story_id": "18034045028847746",
   "at": "2026-10-11T21:02:33-03:00",
@@ -3649,26 +3631,26 @@
   "story_id": "18359079088249110",
   "at": "2026-12-25T08:01:02-03:00",
   "insights": {
-   "reach": 18,
-   "views": 19,
+   "reach": 21,
+   "views": 22,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 14,
-   "swipe_forward": 3,
-   "tap_exit": 1
+   "tap_exit": 1,
+   "swipe_forward": 4,
+   "tap_forward": 16
   },
-  "insights_at": "2026-12-25T14:52:07-03:00"
+  "insights_at": "2026-12-25T18:03:02-03:00"
  },
  {
   "media_id": "18112998299205401",
   "story_id": "18026432576732583",
   "at": "2026-12-25T12:00:57-03:00",
   "insights": {
-   "reach": 8,
-   "views": 10,
+   "reach": 14,
+   "views": 15,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -3676,8 +3658,13 @@
    "profile_visits": 0,
    "swipe_forward": 1,
    "tap_exit": 1,
-   "tap_forward": 5
+   "tap_forward": 11
   },
-  "insights_at": "2026-12-25T14:52:07-03:00"
+  "insights_at": "2026-12-25T18:03:02-03:00"
+ },
+ {
+  "media_id": "17922131466660500",
+  "story_id": "18176312098466644",
+  "at": "2026-12-25T18:02:15-03:00"
  }
 ]
