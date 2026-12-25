@@ -3624,7 +3624,7 @@
    "swipe_forward": 5,
    "tap_back": 2
   },
-  "insights_at": "2026-12-25T04:07:34-03:00"
+  "insights_at": "2026-12-25T04:27:38-03:00"
  },
  {
   "media_id": "18062903177598035",
@@ -3635,14 +3635,14 @@
    "views": 35,
    "replies": 1,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
    "swipe_forward": 2,
    "tap_forward": 22,
    "tap_exit": 6
   },
-  "insights_at": "2026-12-25T04:07:34-03:00"
+  "insights_at": "2026-12-25T04:27:38-03:00"
  },
  {
   "media_id": "18125862523744101",
@@ -3661,6 +3661,6 @@
    "tap_back": 1,
    "tap_exit": 2
   },
-  "insights_at": "2026-12-25T04:07:34-03:00"
+  "insights_at": "2026-12-25T04:27:38-03:00"
  }
 ]

@@ -24,12 +24,12 @@
     },
     "gta": {
       "n": 8,
-      "median": 19.5,
+      "median": 21.0,
       "adjust": -1
     },
     "marvel": {
       "n": 23,
-      "median": 22,
+      "median": 17,
       "adjust": -1
     },
     "movie": {
@@ -53,5 +53,5 @@
       "adjust": 0
     }
   },
-  "generated_at": "2026-12-24T04:06:45.320233-03:00"
+  "generated_at": "2026-12-25T04:27:38.726291-03:00"
 }
