@@ -672,3 +672,9 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   legenda datada, nome apagado e já na Página. `medir` guarda as views de cada reel no registro.
   Plano visual: https://claude.ai/artifact/5jzA2UWhoLjm4dvzYZ3uPu. O acervo dura até ~26/12 a esse
   ritmo: depois disso precisa de vídeo novo nosso (Voz do Brasil, vídeos do Tulio e do Pedro).
+- **Repasse sem repetir (24/12/2026, pedido do Tulio: "Resolve por favor"):** de 08 a 18/12 o
+  `ccxp_live.py` repetiu 12 reels no TikTok e no YouTube, porque os vídeos publicados por script
+  avulso (`post_shorts`, `post_pao`, fila com cruzamento) não estavam no `posts_log`. Agora ele
+  compara a legenda com o que já saiu ou está agendado na Zernio (`_ja_saiu`), rede por rede, e
+  espera 30 min depois do post no Instagram (`CCXP_CARENCIA_MIN`). Se a Zernio não responder, a
+  rodada para sem mandar nada.
