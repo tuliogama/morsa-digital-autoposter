@@ -1,0 +1,49 @@
+name: Clássicos do Morsa — reposta um vídeo
+
+# Reposta o vídeo descrito em data/classicos/pedido.json (ver scripts/classico_publicar.py)
+# e registra no posts_log da main, como os outros fluxos.
+on:
+  push:
+    branches: ["claude/project-thread-k8mogc"]
+    paths: ["data/classicos/pedido.json"]
+
+concurrency:
+  group: morsa-classicos
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+    env:
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - run: pip install -q -r requirements.txt
+      - run: python scripts/classico_publicar.py
+      - name: Registrar na main
+        run: |
+          cp logs/posts_log.json /tmp/meu_log.json
+          git config user.name "morsa-bot"
+          git config user.email "bot@morsadigital.com"
+          git checkout -q -- logs/posts_log.json
+          for i in 1 2 3 4; do
+            git fetch -q --depth 1 origin main && git checkout -q -f --detach FETCH_HEAD
+            python3 src/posts_log.py union /tmp/meu_log.json
+            git add -f logs/posts_log.json
+            git diff --staged --quiet && exit 0
+            git commit -qm "chore: clássico publicado [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i*10))
+          done
+          exit 1
