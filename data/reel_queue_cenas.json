@@ -2380,7 +2380,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=ZAZuv3mUNfQ",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ_ig.mp4",
     "added_at": "2026-10-09T21:22:41.572880-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 120,
     "scheduled_for": "2026-12-25",
@@ -2393,7 +2393,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/ZAZuv3mUNfQ.mp4",
-    "ig_hook": "Bob Esponja já fez seu Natal favorito?"
+    "ig_hook": "Bob Esponja já fez seu Natal favorito?",
+    "posted_at": "2026-12-25T11:02:25.781283-03:00",
+    "media_id": "18000664236060458",
+    "ig_format": "cartao",
+    "tiktok_id": "6b2e7772a9637b159139421a",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b2e78b1966b01bf5c7920c7",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=cLuMSWyAAwE"
   },
   {
     "video_id": "S3TfYc8SNtE",
