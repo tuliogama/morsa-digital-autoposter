@@ -58,3 +58,4 @@ for m in achados:
     print(m["timestamp"][:16], m["permalink"], "views", m["views"], "curtidas", m.get("like_count"),
           "arquivo", tem, "|", (m.get("caption") or "")[:160].replace("\n", " "))
 json.dump(achados, open("saida/lista.json", "w"), ensure_ascii=False, indent=1)
+# candidatos vão para media/natal-classicos na mesma branch

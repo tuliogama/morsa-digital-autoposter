@@ -7,7 +7,7 @@ on:
     paths: ["scripts/natal_classicos.py"]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   buscar:
@@ -21,9 +21,12 @@ jobs:
         env:
           FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: natal-classicos
-          path: saida/
-          retention-days: 3
+      - name: Guardar os candidatos na branch
+        run: |
+          mkdir -p media/natal-classicos
+          for d in 2024-12-25 2024-12-24 2025-12-24 2023-12-25 2023-12-24 2026-01-01; do cp saida/${d}_* media/natal-classicos/ || true; done
+          cp saida/lista.json media/natal-classicos/
+          git config user.name "morsa-bot"
+          git config user.email "bot@morsadigital.com"
+          git add -f media/natal-classicos
+          git commit -qm "natal: candidatos do histórico [skip ci]" && git push -q origin "HEAD:$GITHUB_REF_NAME"
