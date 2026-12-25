@@ -23,6 +23,7 @@ import tempfile
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -50,6 +51,11 @@ TETO_24H = {"tiktok": int(os.environ.get("CCXP_TETO_TIKTOK", "14")), "youtube": 
 FB_INTERVALO_H = float(os.environ.get("CCXP_FB_INTERVALO_H", "2"))
 AUTO_FB_DESDE = datetime(2026, 12, 7, 8, 0, tzinfo=BRT)
 REDES = ("tiktok", "youtube", "facebook")
+# 24/12: de 08 a 18/12 o repasse repetiu no TikTok e no YouTube os reels que o robô já tinha mandado
+# para lá direto (post_shorts, post_pao): eles não passam pelo posts_log. Agora, antes de mandar, a
+# legenda é comparada com o que já saiu pela Zernio, e o reel espera um pouco para o envio direto
+# (Instagram primeiro, as outras redes minutos depois) aparecer lá.
+CARENCIA_MIN = int(os.environ.get("CCXP_CARENCIA_MIN", "30"))
 INTERVALO_MIN = int(os.environ.get("CCXP_INTERVALO", "12"))  # entre um envio e outro
 HASHTAGS = "#CCXP26 #CCXP #MorsaDigital #SaoPauloExpo #CulturaPop"
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
@@ -184,6 +190,41 @@ def _hospedar(path: str, nome: str) -> str:
     return url
 
 
+def _miolo(texto: str) -> str:
+    """Legenda sem hashtag, @, link, emoji, pontuação e caixa, para comparar entre redes."""
+    texto = re.sub(r"https?://\S+|#\w+|(?<!\w)@[\w.]+", " ", texto or "")
+    return re.sub(r"[\W_]+", " ", texto.lower()).strip()
+
+
+def _mesma_legenda(a: str, b: str) -> bool:
+    a, b = sorted((_miolo(a), _miolo(b)), key=len)
+    if len(a) < 25:                       # curta demais para provar que é o mesmo vídeo
+        return False
+    return b.startswith(a[:300]) or SequenceMatcher(None, a[:300], b[:300], autojunk=False).ratio() >= 0.93
+
+
+def _na_zernio(desde: datetime) -> list[dict]:
+    """O que saiu ou está agendado no TikTok e no YouTube desde a data. Erro aqui derruba a
+    rodada de propósito: sem saber o que já saiu, é melhor não mandar nada."""
+    from publishers import tiktok
+    out = []
+    for pagina in range(1, 21):
+        posts = tiktok._api("GET", f"/posts?limit=100&page={pagina}").get("posts", [])
+        for p in posts:
+            for pl in p.get("platforms", []):
+                if pl.get("platform") in ("tiktok", "youtube") and "failed" not in (pl.get("status"), p.get("status")):
+                    out.append({"id": p.get("_id"), "rede": pl["platform"], "texto": p.get("content") or "",
+                                "url": pl.get("platformPostUrl")})
+        if len(posts) < 100 or min(_quando(p["createdAt"].replace("Z", "+00:00")) for p in posts) < desde:
+            break
+    return out
+
+
+def _ja_saiu(texto: str, zernio: list[dict], ignorar: set = frozenset()) -> dict:
+    """{rede: envio} do que já foi para lá com esta mesma legenda."""
+    return {z["rede"]: z for z in reversed(zernio) if z["id"] not in ignorar and _mesma_legenda(texto, z["texto"])}
+
+
 def _enviados_24h(st: dict, rede: str, quando: str) -> int:
     fim = datetime.fromisoformat(quando).replace(tzinfo=BRT)
     ini = fim - timedelta(hours=24)
@@ -225,7 +266,10 @@ def rodar(dry: bool = False) -> dict:
     st = _load()
     _conferir(st)
     _save(st)
-    cands = _candidatos()
+    agora = datetime.now(BRT)
+    cands = [c for c in _candidatos() if c["tipo"] != "reel" or agora - c["quando"] >= timedelta(minutes=CARENCIA_MIN)]
+    reels_novos = [c["quando"] for c in cands if c["tipo"] == "reel"]
+    zernio = _na_zernio(min(reels_novos) - timedelta(days=3)) if reels_novos else []
     resumo = {"tiktok": 0, "youtube": 0, "facebook": 0, "pulados": 0}
     duracoes_reels = [v.get("dur") for v in st.values() if v.get("tipo") == "reel" and v.get("dur")]
     proximo = datetime.now(BRT) + timedelta(minutes=2)
@@ -240,6 +284,15 @@ def rodar(dry: bool = False) -> dict:
             st[c["id"]] = item
             resumo["pulados"] += 1
             continue
+        repetido = _ja_saiu(c["texto"], zernio) if c["tipo"] == "reel" else {}
+        meus = st.get(c["id"], {})
+        if {"tiktok", "youtube"} <= set(repetido) and not any((meus.get(r) or {}).get("id") for r in REDES):
+            st[c["id"]] = {**item, "pulado": "já saiu direto no TikTok e no YouTube"}
+            resumo["pulados"] += 1
+            continue
+        for r, z in repetido.items():
+            if not (meus.get(r) or {}).get("id"):
+                item[r] = {"pulado": f"já saiu direto: {z['url'] or z['id']}"}
         with tempfile.TemporaryDirectory(prefix="ccxp_") as tmp:
             arq = os.path.join(tmp, "v.mp4")
             subprocess.run(["curl", "-sfL", "-o", arq, c["url"]], check=True, timeout=300)

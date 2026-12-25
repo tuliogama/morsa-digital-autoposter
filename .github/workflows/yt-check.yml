@@ -35,4 +35,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
-      - run: python3 scripts/curta_natal.py ${{ inputs.mode || 'check' }}
+      - run: python3 scripts/${{ inputs.mode == 'teste' && 'teste_repasse.py' || 'curta_natal.py check' }}
