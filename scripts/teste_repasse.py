@@ -4,7 +4,7 @@ import ccxp_live as c
 from datetime import datetime
 from publishers import tiktok
 p=tiktok._api("GET","/posts?limit=2&page=2"); print("PAG",{k:v for k,v in p.items() if k!="posts"},sorted(p["posts"][0]))
-c.sincronizar_baixar(); st=c._load()
+os.makedirs("data",exist_ok=True); c.sincronizar_baixar(); st=c._load()
 z=c._na_zernio(datetime(2026,12,1,tzinfo=c.BRT)); print("ZN",len(z))
 tok,ig=os.environ["FB_ACCESS_TOKEN"],os.environ["IG_USER_ID"]
 u=f"{c.GRAPH}/{ig}/media?fields=id,timestamp,media_product_type,caption&limit=100&access_token={tok}"

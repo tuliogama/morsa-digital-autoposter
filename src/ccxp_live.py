@@ -215,7 +215,7 @@ def _na_zernio(desde: datetime) -> list[dict]:
                 if pl.get("platform") in ("tiktok", "youtube") and "failed" not in (pl.get("status"), p.get("status")):
                     out.append({"id": p.get("_id"), "rede": pl["platform"], "texto": p.get("content") or "",
                                 "url": pl.get("platformPostUrl")})
-        if len(posts) < 100 or min(_quando(p["createdAt"].replace("Z", "+00:00")) for p in posts) < desde:
+        if len(posts) < 100 or max(_quando((p.get("scheduledFor") or p["createdAt"]).replace("Z", "+00:00")) for p in posts) < desde:
             break
     return out
 
