@@ -1435,10 +1435,11 @@
     "plan_order": 57,
     "layout": "vertical",
     "lang": "pt",
-    "caption": "Cersi encarando um White Walker pela primeira vez: qual a sua reação?\n\nAquele momento em que a realidade de Westeros muda para sempre.\nÉ o tipo de cena que grava na memória de qualquer fã da série.\n\nComenta aí como foi a sua primeira impressão dessa revelação.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #CerseiLannister #WhiteWalker #HBO #MorsaDigital",
+    "caption": "Cersi, você tava com medo ou só impressionada?\n\nEssa é a primeira vez que ela encara um White Walker de perto.\nA tensão muda completamente quando a realidade da ameaça chega até ela.\nO impacto visual e a reação dela marcaram época na série.\n\nComenta aí: qual foi a sua primeira impressão ao ver isso?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #CerseiLannister #WhiteWalker #HBO #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Cersi encarando um White Walker pela primeira vez"
+      "detalhe sem base: Essa é a primeira vez que ela encara um White Walker de perto.",
+      "detalhe sem base: O impacto visual e a reação dela marcaram época na série."
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k.mp4",
     "ig_hook": "Cersei ficou surpresa ao ver?"
