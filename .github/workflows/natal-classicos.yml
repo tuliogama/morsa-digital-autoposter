@@ -1,0 +1,29 @@
+name: Natal — achar vídeos clássicos
+
+# Só leitura: procura no histórico do @morsadigital os vídeos de Natal de anos anteriores.
+on:
+  push:
+    branches: ["claude/project-thread-k8mogc"]
+    paths: ["scripts/natal_classicos.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: python3 scripts/natal_classicos.py
+        env:
+          FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: natal-classicos
+          path: saida/
+          retention-days: 3
