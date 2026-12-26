@@ -1,23 +1,8 @@
-# Fila de reels @morsadigital — 25/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 25/12/2026 23:32 BRT
 
 ## cenas — a partir das 11h
 
-72 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
-
-### 25/12 — Bob Esponja deseja um FELIZ NATAL a todos os marujos online! 🎄💛
-Paramount Brasil · vertical · pt · legenda: ok
-
-```
-Qual calça quadrada combina mais com o Natal: a do Bob ou a sua?
-
-Quem crescou assistindo o Bob Esponja na TV, deve ter uma lembrança específica de como essa animação marcou sua infância.
-
-Comenta aí qual foi a sua festa de Natal mais "Bob Esponja"
-
-Vídeo: Paramount Brasil (canal oficial no YouTube)
-
-#BobEsponja #FendaDoBiquini #BobEsponjaEmBuscaDaCalcaQuadrada #MorsaDigital
-```
+71 na fila | legendas ok: 9 | a revisar: 1 | dias sem reel no calendário: 0
 
 ### 26/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
 Prime Video Brasil · vertical · pt · legenda: ok
@@ -68,10 +53,19 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 29/12 — O filho do Gru não é brincadeira!
-Netflix Brasil · vertical · pt · legenda: ainda não gerada
+Netflix Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Seu filho do Gru é mais perigoso que o próprio vilão?
+
+Todo mundo acha que é só mais um bebê fofo, mas quem viu sabe que a bagunça começa ali.
+Esse moleque tem um potencial de caos que ninguém esperava e pega o pai de surpresa.
+
+Comenta aí qual foi a sua reação quando percebeu que ele não era tão inofensivo assim.
+
+Vídeo: Netflix Brasil (canal oficial no YouTube)
+
+#MeuMalvadoFavorito4 #Gru #DespicableMe #NetflixBrasil #MorsaDigital
 ```
 
 ### 30/12 — Zootopia 2 | Elenco de Dublagem

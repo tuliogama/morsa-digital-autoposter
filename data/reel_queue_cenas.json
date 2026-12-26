@@ -1450,13 +1450,18 @@
     "description": "Adotariam esse bebê comportadinho? O filme Meu Malvado Favorito 4 está disponível.\n\nAssista na Netflix: https://www.netflix.com\n\nInscreva-se: https://bit.ly/31ynwtw\n\nSobre a Netflix:\nA Netflix é um dos principais serviços de entretenimento do mundo com um vasto catálogo de séries, filmes, jogos e eventos ao vivo disponíveis em diversos idiomas. Nossos assinantes podem assistir, pausar e voltar a um título quantas vezes quiserem, onde quer que estejam, e alterar o plano a qualquer momento.\n\nO filho do Gru não é brincadeira!\nhttps://www.youtube.com/@NetflixBrasil",
     "published": "2026-06-06",
     "youtube_url": "https://www.youtube.com/watch?v=NmWrSPeXFec",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NmWrSPeXFec.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NmWrSPeXFec_ig.mp4",
     "added_at": "2026-10-07T13:36:37.595213-03:00",
     "posted": false,
     "kind": "cena",
     "plan_order": 58,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "caption": "Seu filho do Gru é mais perigoso que o próprio vilão?\n\nTodo mundo acha que é só mais um bebê fofo, mas quem viu sabe que a bagunça começa ali.\nEsse moleque tem um potencial de caos que ninguém esperava e pega o pai de surpresa.\n\nComenta aí qual foi a sua reação quando percebeu que ele não era tão inofensivo assim.\n\nVídeo: Netflix Brasil (canal oficial no YouTube)\n\n#MeuMalvadoFavorito4 #Gru #DespicableMe #NetflixBrasil #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NmWrSPeXFec.mp4",
+    "ig_hook": "Seu filho do Gru é mais perigoso que o próprio vilão?"
   },
   {
     "video_id": "0mFMfBFcjCo",
