@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 25/12/2026 23:32 BRT
+# Fila de reels @morsadigital — 26/12/2026 01:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -593,9 +593,9 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ## main — a partir das 13h
 
-136 na fila | legendas ok: 20 | a revisar: 2 | dias sem reel no calendário: 0
+136 na fila | legendas ok: 21 | a revisar: 2 | dias sem reel no calendário: 0
 
-### 25/12 — Noelle | Trailer Oficial Dublado | Disney+
+### 26/12 — Noelle | Trailer Oficial Dublado | Disney+
 Disney+ Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -608,21 +608,6 @@ Em qual momento do trailer você sentiu mais vontade de ficar acordado até o Na
 Vídeo: Disney+ Brasil (canal oficial no YouTube)
 
 #Noelle #PapaiNatal #BillHader #BillyEichner #Dis
-```
-
-### 26/12 — Gavião Arqueiro | Marvel Studios | Trailer Oficial Dublado | Disney+
-Marvel Brasil · horizontal · pt · legenda: ok
-
-```
-Quem aqui sentiu um calafrio ao ver a seta de Clint Barton voltar ao foco?
-
-A série marcou a transição do personagem para um novo arco, trazendo uma vibe mais intimista e sombria que contrasta com as grandes batalhas dos Vingadores. É aquele tipo de história que a gente precisa rever para entender o peso de cada decisão.
-
-Qual foi a sua primeira reação ao ver o trailer original: hype total ou desconfiança?
-
-Vídeo: Marvel Brasil (canal oficial no YouTube)
-
-#GaviãoArqueiro #Marvel #DisneyPlus #MCU #NatalMorsa
 ```
 
 ### 27/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
@@ -687,10 +672,18 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 ```
 
 ### 31/12 — Superman l Trailer Oficial Dublado
-Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
+Warner Bros. Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Superman, aquele herói que a gente ama, voltou e esse trailer dublado ainda bate diferente no coração, né?
+
+É o primeiro longa da DC Studios sob a batuta de James Gunn, trazendo um Homem de Aço movido pela compaixão e pela crença na bondade da humanidade. A combinação de ação épica com humor e coração promete redefinir o super-herói original no novo imaginário da franquia.
+
+Relembre essa vibe e me diz: qual cena ou momento desse trailer te deixou mais empolgado pra rever nos cinemas?
+
+Vídeo: Warner Bros. Pictures Brasil (canal oficial no YouTube)
+
+#Superman #DCStudios #JamesGunn #WarnerBros #DCComics
 ```
 
 ### 01/01 — Homem-Aranha: Um Novo Dia - Trailer Final (A Jornada de Peter) - Dublado
@@ -1554,6 +1547,13 @@ Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 23/04 — As Marvels | Trailer Oficial Dublado
 Marvel Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 24/04 — Jumanji: Mundo Real | Trailer Oficial | Dublado
+Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
