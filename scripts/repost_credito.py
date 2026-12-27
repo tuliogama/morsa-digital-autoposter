@@ -1,7 +1,8 @@
 """
 Reposta no Instagram do Morsa um reel de outro perfil, com crédito (data/repost/pedido.json):
-  {"fase": "baixar" ou "publicar", "perfil", "codigo", "titulo", "legenda", "chave"}
-O vídeo vem da própria API da Meta (business_discovery), que só funciona com conta profissional.
+  {"fase": "baixar" ou "publicar", "perfil", "codigo", "titulo", "legenda", "chave", "video" (opcional)}
+O vídeo vem do arquivo "video" do repositório ou, sem ele, da API da Meta (business_discovery), que só
+funciona com conta profissional e não entrega o arquivo de todo reel.
 "baixar" só guarda o MP4 e uma folha de quadros em /tmp/repost para conferência.
 "publicar" posta, a menos que um dos 30 últimos posts já tenha a "chave" na legenda.
 """
@@ -47,13 +48,17 @@ def achar(perfil, codigo):
 
 def main():
     p = json.loads((ROOT / "data/repost/pedido.json").read_text(encoding="utf-8"))
-    m = achar(p["perfil"], p["codigo"])
-    print("achado:", m["permalink"], m["media_type"], m["timestamp"], "| vídeo liberado:", "media_url" in m)
-    if "media_url" not in m:
-        raise SystemExit("a Meta não libera o arquivo deste reel")
+    origem = f"https://www.instagram.com/reel/{p['codigo']}/"
     SAIDA.mkdir(exist_ok=True)
-    video = SAIDA / "video.mp4"
-    urllib.request.urlretrieve(m["media_url"], video)
+    if p.get("video"):
+        video = ROOT / p["video"]
+    else:
+        m = achar(p["perfil"], p["codigo"])
+        print("achado:", m["permalink"], m["media_type"], m["timestamp"], "| vídeo liberado:", "media_url" in m)
+        if "media_url" not in m:
+            raise SystemExit("a Meta não libera o arquivo deste reel")
+        video = SAIDA / "video.mp4"
+        urllib.request.urlretrieve(m["media_url"], video)
     if p["fase"] == "baixar":
         print(subprocess.run(["ffprobe", "-v", "error", "-show_entries",
                               "format=duration,size:stream=codec_name,width,height", "-of", "json", str(video)],
@@ -68,7 +73,7 @@ def main():
     from publishers.instagram import publish_video_reel
     media_id = publish_video_reel(str(video), p["legenda"])["id"]
     record_post(media_id, "instagram_reel",
-                {"title": p["titulo"], "source": f"repost de @{p['perfil']}", "url": m["permalink"]}, p["legenda"])
+                {"title": p["titulo"], "source": f"repost de @{p['perfil']}", "url": origem}, p["legenda"])
     print("publicado:", api(media_id, fields="permalink")["permalink"])
 
 
