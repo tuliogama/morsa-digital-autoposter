@@ -1,6 +1,6 @@
 {
   "baseline_median": 11,
-  "sample": 79,
+  "sample": 81,
   "categories": {
     "anime": {
       "n": 1,
@@ -38,13 +38,13 @@
       "adjust": 0
     },
     "other": {
-      "n": 24,
-      "median": 10.0,
+      "n": 27,
+      "median": 10,
       "adjust": 0
     },
     "series": {
-      "n": 5,
-      "median": 10,
+      "n": 4,
+      "median": 18.0,
       "adjust": 0
     },
     "starwars": {
@@ -53,5 +53,5 @@
       "adjust": 0
     }
   },
-  "generated_at": "2026-12-26T04:00:39.117325-03:00"
+  "generated_at": "2026-12-27T03:53:47.315671-03:00"
 }
