@@ -3701,7 +3701,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=r8o2guXpLB4",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/r8o2guXpLB4.mp4",
     "added_at": "2026-11-22T07:26:17.110116-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "fresh",
     "hook_text": null,
     "layout": "vertical",
@@ -3709,7 +3709,10 @@
     "caption_style": "padrao",
     "caption": "GTA 6 saindo com tudo no PS5 e eu ainda tô processando essa vibração.\n\nA Rockstar não brincou em relação à imersão, entregando resposta tátil de alta fidelidade no DualSense e áudio espacial que aproveita o Tempest 3D a fundo. Além disso, os tempos de carregamento mais rápidos prometem uma experiência fluida que vai mudar o padrão pra toda a geração.\n\nVai ser o jogo da década ou a pressão vai pesar na entrega?\n\nVídeo: PlayStation Brasil (canal oficial no YouTube)\n\n#GTA6 #GrandTheftAuto #PlayStation5 #PS5 #Rockstar",
     "caption_check": "ok",
-    "caption_problems": []
+    "caption_problems": [],
+    "posted_at": "2026-12-28T13:02:28.345674-03:00",
+    "media_id": "18060483950813258",
+    "ig_format": "cru"
   },
   {
     "video_id": "OCvR-nay2K0",
