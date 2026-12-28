@@ -1365,7 +1365,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=z5jh051eyl4",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/z5jh051eyl4_ig.mp4",
     "added_at": "2026-10-07T04:50:29.120395-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 54,
     "layout": "vertical",
@@ -1376,7 +1376,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/z5jh051eyl4.mp4",
-    "ig_hook": "Esse Homem-Aranha passando perrengue te pegou de surpresa?"
+    "ig_hook": "Esse Homem-Aranha passando perrengue te pegou de surpresa?",
+    "posted_at": "2026-12-28T11:02:05.930267-03:00",
+    "media_id": "18023404904959142",
+    "ig_format": "cartao",
+    "tiktok_id": "6b326bdf1c754f4d466e5266",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b326d1b20768bc0e0405915",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=jRPQbS4pPs8"
   },
   {
     "video_id": "bHjW0xq8oSg",
