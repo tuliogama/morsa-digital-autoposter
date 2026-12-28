@@ -1,10 +1,10 @@
-# Fila de reels @morsadigital — 27/12/2026 23:32 BRT
+# Fila de reels @morsadigital — 28/12/2026 01:32 BRT
 
 ## cenas — a partir das 11h
 
 71 na fila | legendas ok: 10 | a revisar: 1 | dias sem reel no calendário: 0
 
-### 27/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
+### 28/12 — Vazou o Homem-Aranha passando perrengue desde o dia 1 🗣️ #OEspetacularHomemAranh
 Prime Video Brasil · vertical · pt · legenda: ok
 
 ```
@@ -20,7 +20,7 @@ Vídeo: Prime Video Brasil (canal oficial no YouTube)
 #HomemAranha #PrimeVideo #MorsaDigital #SpiderVerse #Sondra
 ```
 
-### 28/12 — Percy Jackson e os Olimpianos | Falando Grego | Disney+
+### 29/12 — Percy Jackson e os Olimpianos | Falando Grego | Disney+
 Disney+ Brasil · vertical · pt · legenda: ok
 
 ```
@@ -36,7 +36,7 @@ Vídeo: Disney+ Brasil (canal oficial no YouTube)
 #PercyJackson #DisneyPlus #AryanSimhadri #LeahJeffries #MorsaDigital
 ```
 
-### 29/12 — CERSEI VENDO UM WHITE WALKER PELA PRIMEIRA VEZ! | GOT
+### 30/12 — CERSEI VENDO UM WHITE WALKER PELA PRIMEIRA VEZ! | GOT
 HBO Brasil · vertical · pt · legenda: ok
 
 ```
@@ -52,7 +52,7 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 #GameOfThrones #CerceiLannister #WhiteWalker #HBOBr #MorsaDigital
 ```
 
-### 30/12 — O filho do Gru não é brincadeira!
+### 31/12 — O filho do Gru não é brincadeira!
 Netflix Brasil · vertical · pt · legenda: ok
 
 ```
@@ -66,13 +66,6 @@ Comenta aí qual foi a sua reação quando percebeu que ele não era tão inofen
 Vídeo: Netflix Brasil (canal oficial no YouTube)
 
 #MeuMalvadoFavorito4 #Gru #DespicableMe #NetflixBrasil #MorsaDigital
-```
-
-### 31/12 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: ainda não gerada
-
-```
-(gerada na hora da publicação)
 ```
 
 ### 01/01 — Feliz ano novo!! 🎉
@@ -91,301 +84,308 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 #MissKobayashisDragonMaid #CrunchyrollBrasil #Anime #MorsaDigital
 ```
 
-### 02/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
+### 02/01 — Zootopia 2 | Elenco de Dublagem
+Walt Disney Studios BR · vertical · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 03/01 — O que o Omini-man e o Invencível têm em comum? 👀 #Invencível
+### 04/01 — O que o Omini-man e o Invencível têm em comum? 👀 #Invencível
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/01 — QUANDO PERCEBEMOS QUE GOT NÃO ERA UMA SÉRIE COMUM!
+### 05/01 — QUANDO PERCEBEMOS QUE GOT NÃO ERA UMA SÉRIE COMUM!
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/01 — AVISA: hoje é um ótimo dia pra ser fã de Resident Evil 🌂 #RE5Retribuição
+### 06/01 — AVISA: hoje é um ótimo dia pra ser fã de Resident Evil 🌂 #RE5Retribuição
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/01 — O PRIMEIRO DRACARYS DA RHAENYRA EM A CASA DO DRAGÃO! 👌
+### 07/01 — O PRIMEIRO DRACARYS DA RHAENYRA EM A CASA DO DRAGÃO! 👌
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/01 — Acho que não é uma boa perder um dinossauro 🦕😰 #JurassicWorldOMundoDosDinossauro
+### 08/01 — Acho que não é uma boa perder um dinossauro 🦕😰 #JurassicWorldOMundoDosDinossauro
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/01 — RHAENYRA ACALMANDO O VERMITHOR! 🔥
+### 09/01 — RHAENYRA ACALMANDO O VERMITHOR! 🔥
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/01 — Demolidor: Renascido | Jessica Jones | Disney+
+### 10/01 — Demolidor: Renascido | Jessica Jones | Disney+
 Marvel Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/01 — Peter Dinklage nasceu para fazer história em Game Of Thrones, e eu posso provar!
+### 11/01 — Peter Dinklage nasceu para fazer história em Game Of Thrones, e eu posso provar!
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/01 — O Brabo tem nome: #BatmanCruzadoEncapuzado 🦇💥
+### 12/01 — O Brabo tem nome: #BatmanCruzadoEncapuzado 🦇💥
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/01 — A PRIMEIRA MESA DE LEITURA DE GAME OF THRONES! ⚔️
+### 13/01 — A PRIMEIRA MESA DE LEITURA DE GAME OF THRONES! ⚔️
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/01 — Quem é igual ao Donatello e queria ver o BTS ao vivo? ✨💜#AsTartarugasNinja: Caos
+### 14/01 — Quem é igual ao Donatello e queria ver o BTS ao vivo? ✨💜#AsTartarugasNinja: Caos
 Paramount Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 14/01 — Já se passaram 2 décadas e a gente ainda não viu uma transição mais CINEMA que e
+### 15/01 — Já se passaram 2 décadas e a gente ainda não viu uma transição mais CINEMA que e
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/01 — Demolidor: Renascido | Recap Episódico | Disney+
+### 16/01 — Demolidor: Renascido | Recap Episódico | Disney+
 Marvel Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 16/01 — Scooby-Doo é revelado #netflix
+### 17/01 — Scooby-Doo é revelado #netflix
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 17/01 — CHAVES: O MAIOR FÃ DO PELÉ
+### 18/01 — CHAVES: O MAIOR FÃ DO PELÉ
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 18/01 — ONE PIECE OU NARUTO NO DATE?
+### 19/01 — ONE PIECE OU NARUTO NO DATE?
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 19/01 — A DAENERYS SOU EU IRRITADO: DRACARYS! 🔥
+### 20/01 — A DAENERYS SOU EU IRRITADO: DRACARYS! 🔥
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 20/01 — TODAS AS VEZES QUE O JACK BLACK FALA COISAS DE MINECRAFT NO FILME!
+### 21/01 — TODAS AS VEZES QUE O JACK BLACK FALA COISAS DE MINECRAFT NO FILME!
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 21/01 — O Dean chegou bem na hora certa... 😮‍💨 #Sobrenatural #Supernatural
+### 22/01 — O Dean chegou bem na hora certa... 😮‍💨 #Sobrenatural #Supernatural
 Prime Video Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 22/01 — NARUTO VERSÃO SÓ SOM FILÉ
+### 23/01 — NARUTO VERSÃO SÓ SOM FILÉ
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 23/01 — JAIME E BRAIN SE REENCONTRAM EM #GOT! ❤️‍🔥
+### 24/01 — JAIME E BRAIN SE REENCONTRAM EM #GOT! ❤️‍🔥
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 24/01 — Já pensou um BLUE LOCK no país do futebol? ⚽️
+### 25/01 — Já pensou um BLUE LOCK no país do futebol? ⚽️
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 25/01 — ESTOU VICIADA EM VER O STEVE CANTANDO EM UM FILME MINECRAFT.
+### 26/01 — ESTOU VICIADA EM VER O STEVE CANTANDO EM UM FILME MINECRAFT.
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 26/01 — Como eu vou ser normal se eu assistia ISSO quando era criança?? 👀#CoragemOCaoCov
+### 27/01 — Como eu vou ser normal se eu assistia ISSO quando era criança?? 👀#CoragemOCaoCov
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 27/01 — JUJUTSU KAISEN ESCONDEU ESSES EASTER EGGS?
+### 28/01 — JUJUTSU KAISEN ESCONDEU ESSES EASTER EGGS?
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 28/01 — JOFFREY CITA SOR DUNCAN EM GAME OF THRONES! 💪
+### 29/01 — JOFFREY CITA SOR DUNCAN EM GAME OF THRONES! 💪
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 29/01 — Não estava esperando essa surra... I That Time I Got Reincarnated as a Slime 4ª 
+### 30/01 — Não estava esperando essa surra... I That Time I Got Reincarnated as a Slime 4ª 
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 30/01 — Loki | Loki invadiu o Brasil | Disney+
+### 31/01 — Loki | Loki invadiu o Brasil | Disney+
 Marvel Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 31/01 — Marvel’s Wolverine – Trailer de Gameplay Estendido | PS5
+### 01/02 — Marvel’s Wolverine – Trailer de Gameplay Estendido | PS5
 PlayStation Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 01/02 — Velma representou todas as fãs do Sam Winchester aqui. ☝️🤓 #Supernatural #Scooby
+### 02/02 — Velma representou todas as fãs do Sam Winchester aqui. ☝️🤓 #Supernatural #Scooby
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 02/02 — NUNCA APERTEI "PRÓXIMO EPISÓDIO" EM JUJUTSU KAISEN
+### 03/02 — NUNCA APERTEI "PRÓXIMO EPISÓDIO" EM JUJUTSU KAISEN
 Netflix Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 03/02 — JAIME LANNISTER RELEMBRA PRIMEIRO EPISÓDIO DE GOT! 🥹
+### 04/02 — JAIME LANNISTER RELEMBRA PRIMEIRO EPISÓDIO DE GOT! 🥹
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/02 — O quão fã de My Hero Academia você é??
+### 05/02 — O quão fã de My Hero Academia você é??
 Crunchyroll Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/02 — Liu Kang Vs Kung Lao em Mortal Kombat II. 🔥😮‍💨  #MortalKombat
+### 06/02 — Liu Kang Vs Kung Lao em Mortal Kombat II. 🔥😮‍💨  #MortalKombat
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/02 — Essa família é muito unida 🎶  #Superman #Supergirl
+### 07/02 — Essa família é muito unida 🎶  #Superman #Supergirl
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/02 — SE VOCÊ PRECISA DIZER QUE É REI, VOCÊ NÃO É UM REI DE VERDADE | GOT
+### 08/02 — SE VOCÊ PRECISA DIZER QUE É REI, VOCÊ NÃO É UM REI DE VERDADE | GOT
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 08/02 — A CORAGEM DE JON SNOW
+### 09/02 — A CORAGEM DE JON SNOW
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 09/02 — ELENCO DE GOT CANTANDO PARABÉNS PARA EMILIA CLARKE! 👑
+### 10/02 — ELENCO DE GOT CANTANDO PARABÉNS PARA EMILIA CLARKE! 👑
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 10/02 — A CASA DO DRAGÃO É DE TIRAR O FÔLEGO
+### 11/02 — A CASA DO DRAGÃO É DE TIRAR O FÔLEGO
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 11/02 — Chego, FAÇO HISTÓRIA com o Dracarys mais bonito da temporada, vou embora. 🔥  #AC
+### 12/02 — Chego, FAÇO HISTÓRIA com o Dracarys mais bonito da temporada, vou embora. 🔥  #AC
 HBO Max Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 12/02 — O AMOR FLORESCENDO EM THE LAST OF US
+### 13/02 — O AMOR FLORESCENDO EM THE LAST OF US
 HBO Brasil · vertical · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 13/02 — Walt nos Bastidores de Mary Poppins - Trailer Oficial
+### 14/02 — Walt nos Bastidores de Mary Poppins - Trailer Oficial
 Walt Disney Studios BR · horizontal · pt · legenda: ok
 
 ```
@@ -401,14 +401,14 @@ Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 #MaryPoppins #WaltDisney #BastidoresDisney #MagiaDisney #MorsaDigital
 ```
 
-### 14/02 — Monstros vs. Alienígenas core.
+### 15/02 — Monstros vs. Alienígenas core.
 Netflix Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 15/02 — A Bela e a Fera - Bastidores Ariana Grande e John Legend
+### 16/02 — A Bela e a Fera - Bastidores Ariana Grande e John Legend
 Walt Disney Studios BR · horizontal · pt · legenda: revisar (detalhe sem base: Ariana Grande e John Legend cantando nos bastidores de A Bela e a Fera; detalhe sem base: Ver quem dá vida a essas canções icônicas é outro nível de conexão com a história)
 
 ```
@@ -424,7 +424,7 @@ Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 #ABelaEFera #ArianaGrande #JohnLegend #DisneyLiveAction #MorsaDigital
 ```
 
-### 16/02 — Homem-Formiga -  Clipe: Teste de Fogo
+### 17/02 — Homem-Formiga -  Clipe: Teste de Fogo
 Marvel Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -440,14 +440,14 @@ Vídeo: Marvel Brasil (canal oficial no YouTube)
 #HomemFormiga #AntMan #Marvel #ScottLang #PaulRudd #MorsaDigital
 ```
 
-### 17/02 — Nos bastidores de Moana - Um Mar de Aventuras- Lin
+### 18/02 — Nos bastidores de Moana - Um Mar de Aventuras- Lin
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 18/02 — Game Of Thrones | Ygritte dispara em Jon Snow | #MomentoHBO
+### 19/02 — Game Of Thrones | Ygritte dispara em Jon Snow | #MomentoHBO
 HBO Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -463,14 +463,14 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 #GameOfThrones #JonSnow #Ygritte #HBO #MomentoHBO #MorsaDigital
 ```
 
-### 19/02 — Curta de Natal: O Menino e o Polvo | Bastidores
+### 20/02 — Curta de Natal: O Menino e o Polvo | Bastidores
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 20/02 — Sonic 3: O Filme | Bastidores: O Doutor Está De Volta | Paramount Pictures Brasi
+### 21/02 — Sonic 3: O Filme | Bastidores: O Doutor Está De Volta | Paramount Pictures Brasi
 Paramount Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -486,14 +486,14 @@ Vídeo: Paramount Brasil (canal oficial no YouTube)
 #Sonic3 #JimCarrey #DoutorEggman #SonicTheHedgehog #ParamountBrazil #MorsaDigital
 ```
 
-### 21/02 — Bastidores de Moana - Um Mar de Aventuras - Dwayne e Lin
+### 22/02 — Bastidores de Moana - Um Mar de Aventuras - Dwayne e Lin
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 22/02 — THE FLASH | CENA EXCLUSIVA
+### 23/02 — THE FLASH | CENA EXCLUSIVA
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -509,91 +509,91 @@ Vídeo: Warner Bros. Pictures Brasil (canal oficial no YouTube)
 #TheFlash #DC #BarryAllen #Batman #GeneralZod #MorsaDigital
 ```
 
-### 23/02 — Cruella: Featurette | Walt Disney Studios
+### 24/02 — Cruella: Featurette | Walt Disney Studios
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 24/02 — O Quebra-Nozes e os Quatro Reinos - Bastidores
+### 25/02 — O Quebra-Nozes e os Quatro Reinos - Bastidores
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 25/02 — Horas Decisivas - Bastidores do Filme
+### 26/02 — Horas Decisivas - Bastidores do Filme
 Walt Disney Studios BR · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 26/02 — The Last of Us | Bastidores | HBO Max
+### 27/02 — The Last of Us | Bastidores | HBO Max
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 27/02 — Dunkirk - Especial de Bastidores: Realidade (leg) [HD]
+### 28/02 — Dunkirk - Especial de Bastidores: Realidade (leg) [HD]
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 28/02 — Interestelar - Bastidores | Matthew McConaughey
+### 01/03 — Interestelar - Bastidores | Matthew McConaughey
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 01/03 — De Onde Eu Te Vejo - Bastidores com Domingos Montagner
+### 02/03 — De Onde Eu Te Vejo - Bastidores com Domingos Montagner
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 02/03 — Círculo de Fogo - Vídeo de Bastidores "Arte Digital" (leg) [HD]
+### 03/03 — Círculo de Fogo - Vídeo de Bastidores "Arte Digital" (leg) [HD]
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 03/03 — Harry Potter e as Relíquias da Morte: Parte 2 - Bastidores - A História (leg) [H
+### 04/03 — Harry Potter e as Relíquias da Morte: Parte 2 - Bastidores - A História (leg) [H
 Warner Bros. Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 04/03 — A Casa do Dragão | Segunda Temporada | Bastidores
+### 05/03 — A Casa do Dragão | Segunda Temporada | Bastidores
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 05/03 — Bastidores | O Esquadrão Suicida | HBO Max
+### 06/03 — Bastidores | O Esquadrão Suicida | HBO Max
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 06/03 — Os Muitos Santos de Newark | Bastidores | HBO Max
+### 07/03 — Os Muitos Santos de Newark | Bastidores | HBO Max
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)
 ```
 
-### 07/03 — King Richard: Criando Campeãs | Bastidores | HBO Max
+### 08/03 — King Richard: Criando Campeãs | Bastidores | HBO Max
 HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
@@ -603,21 +603,6 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 ## main — a partir das 13h
 
 136 na fila | legendas ok: 22 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 27/12 — Noelle | Trailer Oficial Dublado | Disney+
-Disney+ Brasil · horizontal · pt · legenda: ok
-
-```
-Relembre esse trailer de Noelle, que me pegou de surpresa com Anna Kendrick vivendo a filha do Papai Natal.
-
-É um original do Disney+ que mistura o clássico natalino com o toque irreverente da Disney. O filme já está no catálogo e vale rever para entrar no espírito da época.
-
-Em qual momento do trailer você sentiu mais vontade de ficar acordado até o Natal?
-
-Vídeo: Disney+ Brasil (canal oficial no YouTube)
-
-#Noelle #PapaiNatal #BillHader #BillyEichner #Dis
-```
 
 ### 28/12 — Grand Theft Auto VI - Trailer de Recursos | PS5
 PlayStation Brasil · vertical · pt · legenda: ok
@@ -1571,6 +1556,13 @@ Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 25/04 — Jumanji: Mundo Real | Trailer Oficial | Dublado
 Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 26/04 — Hazbin Hotel - Temporada 2 Trailer Oficial | Prime Video
+Prime Video Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)

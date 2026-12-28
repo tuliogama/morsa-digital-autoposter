@@ -5295,12 +5295,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=k86o9hju0Ms",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/k86o9hju0Ms.mp4",
     "added_at": "2026-10-18T12:55:07.409598-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 235,
     "hook_text": "Thragg ficou sem reação?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Thragg não está nem um pouco impressionado com a situação. Marca aquele amigo que ama Invencível",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/k86o9hju0Ms_cartao.mp4",
+    "caption": "Thragg te intimidou ou você acha que ele tá só fingindo calma?\n\nAquele olhar de quem não se impressiona com nada é a cara do vilão.\nÉ dá pra sentir o peso da ameaça só de ver a postura dele.\nQuem mais ficou com medo dessa interação?\n\nComenta aí se você aguentou a tensão ou se pulou pra frente.\n\nVídeo: Prime Video Brasil (canal oficial no YouTube)\n\n#Invencível #Thragg #Omniman #Viltrumita #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b31e6853530c3da39085ab3",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-30T14:00:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-30T14:00:00"
   },
   {
     "video_id": "qANqOW4I4vY",
@@ -5337,7 +5347,14 @@
     "plan_order": 237,
     "hook_text": "Sonic, quem vai viajar pra Tóquio?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Quem já quer fazer um tour em Tóquio com o Time Sonic? Marca aquele amigo que vai junto no cinema.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/cqqxbpdXiBg_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Você lembra da vibe de Tóquio no Sonic 3?",
+      "detalhe sem base: Aquele clima de cidade japonesa sempre dá um upgrade no visual do ouriço azul."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "_5qwMc18ykA",
@@ -5369,12 +5386,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=wGyTOPfG9y0",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/wGyTOPfG9y0.mp4",
     "added_at": "2026-10-18T16:50:06.926165-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 239,
     "hook_text": "Bella Ramsey já teve outro emprego?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Bella Ramsey começou em Game Of Thrones. Marca quem não sabia disso",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/wGyTOPfG9y0_cartao.mp4",
+    "caption": "Bella Ramsey em Game of Thrones: você lembra dessa versão dela?\n\nPouca gente pra lá de fora sabe, mas antes de Ellie em The Last of Us, ela já tinha estreado na TV.\nVer a trajetória dela desde os primeiros passos na indústria sempre impressiona qualquer fã.\n\nComenta aí: qual foi a primeira vez que você viu a Bella Ramsey?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#BellaRamsey #GameOfThrones #TheLastOfUs #Ellie #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b31e6f9ad225a140f9b8b85",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-30T20:30:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-30T20:30:00"
   },
   {
     "video_id": "JqGpKtvCU6M",
