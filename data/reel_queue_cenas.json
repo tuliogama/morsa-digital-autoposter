@@ -1483,7 +1483,7 @@
     "description": "Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2 e saíram especialistas em terapia animal.",
     "published": "2025-10-27",
     "youtube_url": "https://www.youtube.com/watch?v=0mFMfBFcjCo",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_ig.mp4",
     "added_at": "2026-10-07T13:38:29.459094-03:00",
     "posted": false,
     "kind": "cena",
@@ -1491,7 +1491,16 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Rodrigo Lombardi e Monica Iozzi voltam em Zootopia 2. Marca quem amou a dublagem brasileira.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4",
+    "caption": "Quem mais ficou chocado com essa dublagem?\n\nRodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram as vozes em Zootopia 2.\nVer esses dubladores virarem especialistas em terapia animal para o filme é pura nostalgia.\n\nComenta aí: qual a sua reação ao ver esse time reunido?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodaLombardi #MonicaIozzi #DantonMello #MorsaDigital",
+    "caption_check": "revisar",
+    "caption_problems": [
+      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2",
+      "detalhe sem base: saíram especialistas em terapia animal",
+      "detalhe sem base: Ver esses dubladores virarem especialistas em terapia animal para o filme é pura nostalgia"
+    ],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
+    "ig_hook": "Quem mais ficou chocado com essa dublagem?"
   },
   {
     "video_id": "uvLtkthCE5A",
