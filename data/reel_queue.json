@@ -3752,7 +3752,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=87186gsZbO4",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/87186gsZbO4.mp4",
     "added_at": "2026-12-04T23:47:14.771427-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "fresh",
     "hook_text": null,
     "layout": "horizontal",
@@ -3760,7 +3760,10 @@
     "caption_style": "padrao",
     "caption": "Homem de Ferro tem jogo solo e o trailer já deixou a gente sem fôlego.\n\nNão é só mais um título da Marvel no PS5, é a chance de vestir a armadura e sentir o peso da responsabilidade de Tony Stark. A promessa de forjar, voar e lutar com uma história inédita cheia de vilões lendários é o que faz o hype disparar.\n\nVocê prefere focar na customização da armadura ou no combate aéreo?\n\nVídeo: PlayStation Brasil (canal oficial no YouTube)\n\n#IronMan #MarvelsIronMan #PS5 #GamerBR #Marvel",
     "caption_check": "ok",
-    "caption_problems": []
+    "caption_problems": [],
+    "posted_at": "2026-12-29T13:02:39.169892-03:00",
+    "media_id": "17917535367604904",
+    "ig_format": "cru"
   },
   {
     "video_id": "GBmLNRQM9xs",
