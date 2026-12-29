@@ -1,26 +1,70 @@
 name: Diagnóstico — YouTube no runner
 
-# Nesta branch: só leitura, o que já saiu hoje (antes de publicar o Harry Potter).
+# Nesta branch: publica o Harry Potter da HBO (longo no YouTube + 3 curtos nas 4 redes),
+# aprovado pelo Túlio em 29/12/2026 para sair no mesmo dia.
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: harry-potter-29-12
 
 env:
   ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
 
 jobs:
-  diag:
+  longo:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
+    outputs:
+      link: ${{ steps.pub.outputs.link }}
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             src
             scripts
-      - run: python3 scripts/hp_diag.py
+            config
+            requirements.txt
+            media/longos
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - id: pub
+        run: python3 scripts/post_hp.py longo
+
+  curto:
+    needs: longo
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { n: "1", hora: "18:30" }
+          - { n: "2", hora: "20:00" }
+          - { n: "3", hora: "21:30" }
+    env:
+      LONGO_URL: ${{ needs.longo.outputs.link }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src
+            scripts
+            config
+            requirements.txt
+            media/reels
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python3 scripts/post_hp.py curto ${{ matrix.n }} ${{ matrix.hora }}
