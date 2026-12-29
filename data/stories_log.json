@@ -1,24 +1,5 @@
 [
  {
-  "media_id": "18000813236812731",
-  "story_id": "18156643030523469",
-  "at": "2026-10-14T18:07:38-03:00",
-  "insights": {
-   "reach": 26,
-   "views": 28,
-   "replies": 1,
-   "shares": 0,
-   "total_interactions": 2,
-   "follows": 0,
-   "profile_visits": 0,
-   "tap_back": 1,
-   "swipe_forward": 1,
-   "tap_exit": 4,
-   "tap_forward": 20
-  },
-  "insights_at": "2026-10-15T17:25:02-03:00"
- },
- {
   "media_id": "18387920506232320",
   "story_id": "18117460060960272",
   "at": "2026-10-15T09:38:04-03:00",
@@ -3628,39 +3609,58 @@
   "story_id": "18077535410780311",
   "at": "2026-12-28T12:01:27-03:00",
   "insights": {
-   "reach": 21,
-   "views": 24,
+   "reach": 30,
+   "views": 32,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 18,
-   "tap_exit": 3
+   "swipe_forward": 2,
+   "tap_exit": 3,
+   "tap_forward": 25
   },
-  "insights_at": "2026-12-29T08:01:38-03:00"
+  "insights_at": "2026-12-29T12:01:07-03:00"
  },
  {
   "media_id": "18060483950813258",
   "story_id": "18011248878046605",
   "at": "2026-12-28T18:36:32-03:00",
   "insights": {
-   "reach": 12,
-   "views": 17,
+   "reach": 21,
+   "views": 25,
    "replies": 0,
    "shares": 0,
    "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "tap_forward": 8,
-   "tap_exit": 5,
-   "tap_back": 1
+   "tap_forward": 16,
+   "tap_exit": 6,
+   "tap_back": 2
   },
-  "insights_at": "2026-12-29T08:01:38-03:00"
+  "insights_at": "2026-12-29T12:01:07-03:00"
  },
  {
   "media_id": "18202219771360153",
   "story_id": "17896771833460313",
-  "at": "2026-12-29T08:01:21-03:00"
+  "at": "2026-12-29T08:01:21-03:00",
+  "insights": {
+   "reach": 15,
+   "views": 15,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "tap_exit": 3,
+   "tap_forward": 9,
+   "swipe_forward": 1
+  },
+  "insights_at": "2026-12-29T12:01:07-03:00"
+ },
+ {
+  "media_id": "18115767290186563",
+  "story_id": "17957122260049993",
+  "at": "2026-12-29T12:00:51-03:00"
  }
 ]
