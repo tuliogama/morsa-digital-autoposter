@@ -1415,7 +1415,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=m2xka2DgQ2o",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/m2xka2DgQ2o_ig.mp4",
     "added_at": "2026-10-07T13:33:23.621721-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 56,
     "layout": "vertical",
@@ -1426,7 +1426,16 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/m2xka2DgQ2o.mp4",
-    "ig_hook": "Percy Jackson já leu o mito grego?"
+    "ig_hook": "Percy Jackson já leu o mito grego?",
+    "posted_at": "2026-12-29T11:02:14.400465-03:00",
+    "media_id": "18348720442273365",
+    "ig_format": "cartao",
+    "tiktok_id": "6b33bd676787efba5c542b08",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b33bea8823d2a1307336543",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=9RWcRVFnBhc"
   },
   {
     "video_id": "VeCL2xKSE8k",
