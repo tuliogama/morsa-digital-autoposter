@@ -5207,7 +5207,13 @@
     "plan_order": 240,
     "hook_text": null,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Se você ainda não viu, esse é o sinal. O Volume 2 de Stranger Things já está disponível.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/jNyhH1yx7pY_cartao.mp4",
+    "caption_problems": [
+      "trata vídeo antigo como novidade"
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "FbMF_w2nhhc",
@@ -5225,7 +5231,13 @@
     "plan_order": 241,
     "hook_text": "Gumball, quem te faz rir mais?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Essa cena de Gumball e Penny é pura emoção. Marca aquele amigo que vai chorar junto.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/FbMF_w2nhhc_cartao.mp4",
+    "caption_problems": [
+      "1ª linha não é pergunta"
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "jHMVqawT0gM",
@@ -5433,12 +5445,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=Tk-ujZjjX10",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Tk-ujZjjX10.mp4",
     "added_at": "2026-10-18T16:55:57.092630-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 244,
     "hook_text": "Leonardo merece a nova sombra?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Leonardo tá de volta em As Tartarugas Ninja 2. Marca aquele amigo que não vive sem essas cenas.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/Tk-ujZjjX10_cartao.mp4",
+    "caption": "Quem mais sentiu falta do Leo liderando a equipe?\n\nEsse cinemagraph de As Tartarugas Ninja: Fora das Sombras traz aquele clima tenso que a franquia costuma ter.\nÉ impossível não lembrar da época em que a gente esperava ansiosamente por essas cenas nos cinemas.\nA energia do líder das tartarugas continua sendo o ponto forte da história.\n\nQual é a sua lembrança mais marcante dessa fase da equipe?\n\nVídeo: Paramount Brasil (canal oficial no YouTube)\n\n#TartarugasNinja #Leonardo #ForaDasSombras #TMNT #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b33382d420dbf2748d409b5",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-31T14:00:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-31T14:00:00"
   },
   {
     "video_id": "504TVvlUsLA",
@@ -5470,12 +5492,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=OkJb5WXagLg",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/OkJb5WXagLg.mp4",
     "added_at": "2026-10-18T23:35:08.047549-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 246,
     "hook_text": "Pedro Pascal lembra das falas de Oberyn?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Pedro Pascal ainda se lembra das falas do Oberyn de Game of Thrones. Marca o amigo que ficou chocado.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/OkJb5WXagLg_cartao.mp4",
+    "caption": "Pedro Pascal ainda decorou as falas do Oberyn?\n\nQuem não ficou de coração partido com a performance dele em Game of Thrones?\nÉ o tipo de cena que grava na memória e não sai mais da cabeça.\n\nComenta aí se você ainda chora quando lembra desse momento.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #PedroPascal #OberynMartell #TheLastOfUs #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b333851d020258135320dba",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2026-12-31T20:30:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2026-12-31T20:30:00"
   },
   {
     "video_id": "XmXn1OElw_Q",
