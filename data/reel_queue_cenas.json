@@ -1448,7 +1448,9 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k.mp4",
-    "ig_hook": "Cersei ficou surpresa ao ver?"
+    "ig_hook": "Cersei ficou surpresa ao ver?",
+    "cartao_text": "Cersei vendo um White Walker pela primeira vez e o pânico no rosto dela. Marca aquele amigo que trava nessa cena.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k_cartao.mp4"
   },
   {
     "video_id": "NmWrSPeXFec",
@@ -1517,7 +1519,9 @@
     "kind": "cena",
     "plan_order": 60,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Hal Jordan indo resolver problemas em Lanternas. Marca aquele amigo que precisava ver isso agora.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A_cartao.mp4"
   },
   {
     "video_id": "8LaTiMAcU8w",
