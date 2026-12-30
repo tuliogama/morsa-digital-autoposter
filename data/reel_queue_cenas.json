@@ -1448,7 +1448,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=VeCL2xKSE8k",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k_ig.mp4",
     "added_at": "2026-10-07T13:34:56.334112-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 57,
     "layout": "vertical",
@@ -1459,7 +1459,16 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k.mp4",
     "ig_hook": "Cersei ficou surpresa ao ver?",
     "cartao_text": "Cersei vendo um White Walker pela primeira vez e o pânico no rosto dela. Marca aquele amigo que trava nessa cena.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/VeCL2xKSE8k_cartao.mp4",
+    "posted_at": "2026-12-30T11:02:47.504438-03:00",
+    "media_id": "18217870720366468",
+    "ig_format": "cartao",
+    "tiktok_id": "6b350f087d188aead23d5ae7",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b3510475ece88cf1b21e41b",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=5I2mxOqw01Q"
   },
   {
     "video_id": "NmWrSPeXFec",
