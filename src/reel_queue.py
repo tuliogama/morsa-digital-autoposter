@@ -763,8 +763,19 @@ def is_due() -> tuple[bool, str]:
         return False, f"{tag} trailers parados até {QUARANTINE_UNTIL} (quarentena de repost)"
     if REEL_WEEKDAYS_ONLY and now.weekday() >= 5 and os.environ.get("REEL_FORCE") != "true":
         return False, f"{tag} fim de semana, sem reel"
-    if now.hour < REEL_SLOT_BRT:
-        return False, f"{tag} {now:%H:%M} BRT, antes das {REEL_SLOT_BRT}h"
+    slot_h = REEL_SLOT_BRT
+    from slot_gate import em_teste_volume, TESTE_REEL_BRT
+    teste_volume = em_teste_volume(now)
+    pick = _pick_next(queue, branded_only=True) or {}
+    if teste_volume and pick.get("kind") != "proprio":
+        # Teste de volume (ver slot_gate): 1 reel automático por dia, no fim da tarde, e só
+        # se nenhum outro reel saiu no dia. Vídeo próprio e item com a data de hoje mantêm o horário.
+        if STREAM == "main":
+            return False, f"{tag} teste de volume: trailers parados"
+        if pick.get("scheduled_for") != now.date().isoformat():
+            slot_h = TESTE_REEL_BRT
+    if now.hour < slot_h:
+        return False, f"{tag} {now:%H:%M} BRT, antes das {slot_h}h"
     if any(q.get("posted_at", "")[:10] == now.date().isoformat() for q in queue):
         return False, f"{tag} já saiu hoje"
     try:
@@ -777,7 +788,9 @@ def is_due() -> tuple[bool, str]:
         return False, f"{tag} último reel há {gap:.0f} min (mínimo {MIN_GAP_MIN})"
     # 27/11/2026: a publicação estourou o tempo depois de o reel sair, a fila não marcou e o
     # watchdog publicou de novo. Reel no Instagram depois do horário deste fluxo = já saiu.
-    slot = now.replace(hour=REEL_SLOT_BRT, minute=0, second=0, microsecond=0)
+    if teste_volume and pick.get("kind") != "proprio" and gap < now.hour * 60 + now.minute:
+        return False, f"{tag} teste de volume: já saiu reel hoje (há {gap:.0f} min)"
+    slot = now.replace(hour=slot_h, minute=0, second=0, microsecond=0)
     if gap < (now - slot).total_seconds() / 60:
         return False, f"{tag} já tem reel no Instagram hoje depois das {REEL_SLOT_BRT}h (há {gap:.0f} min)"
     return True, f"{tag} reel devido ({n} na fila)"

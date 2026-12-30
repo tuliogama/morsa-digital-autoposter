@@ -678,3 +678,8 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   compara a legenda com o que já saiu ou está agendado na Zernio (`_ja_saiu`), rede por rede, e
   espera 30 min depois do post no Instagram (`CCXP_CARENCIA_MIN`). Se a Zernio não responder, a
   rodada para sem mandar nada.
+- **Teste de volume (31/12/2026 a 13/01/2027, ok do Tulio em 30/12):** no máximo 2 posts automáticos
+  por dia no Instagram: 1 notícia às 16h e 1 reel às 18h (seg a sex), só se nenhum reel saiu no dia.
+  Trailers (fluxo main) parados. Vídeo próprio, item com data do dia, releases e post manual seguem
+  normais. Motivo: em dezembro foram ~5 posts por dia, saíam ~283 seguidores em 28 dias e entravam
+  ~193. Regra em `slot_gate.em_teste_volume`; termina sozinho. Comparar saídas em 14/01/2027.

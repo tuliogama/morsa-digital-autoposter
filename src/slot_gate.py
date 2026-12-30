@@ -27,6 +27,18 @@ if "2026-12-04" <= datetime.now(BRT).strftime("%Y-%m-%d") <= "2026-12-06":
     SLOTS_BRT = sorted(set(CCXP_FIXOS) | set(range(10, 23)))
     MIN_GAP_MIN = 50
 
+# Teste de volume (ok do Tulio em 30/12/2026): 14 dias com no máximo 2 posts automáticos por
+# dia, 1 notícia (16h) e 1 reel (18h, ver reel_queue.is_due), para medir se o volume é o que
+# faz seguidor sair. Fora da janela tudo volta sozinho ao ritmo anterior.
+TESTE_VOLUME = (os.environ.get("TESTE_VOLUME_DE", "2026-12-31"),
+                os.environ.get("TESTE_VOLUME_ATE", "2027-01-13"))
+TESTE_NOTICIA_BRT, TESTE_REEL_BRT = 16, 18
+
+
+def em_teste_volume(now=None) -> bool:
+    d = (now or datetime.now(BRT)).strftime("%Y-%m-%d")
+    return TESTE_VOLUME[0] <= d <= TESTE_VOLUME[1]
+
 
 def _release_ids() -> set:
     """Posts de release das distribuidoras (src/release_queue.py) não ocupam slot de feed."""
@@ -57,7 +69,8 @@ def decide(media: list[dict], now: datetime) -> tuple[bool, str]:
         reverse=True,
     )
     posted_today = sum(1 for t in feed_times if t.date() == now.date())
-    slots_due = sum(1 for h in SLOTS_BRT if now.hour >= h)
+    slots = [TESTE_NOTICIA_BRT] if em_teste_volume(now) else SLOTS_BRT
+    slots_due = sum(1 for h in slots if now.hour >= h)
     state = f"{now:%H:%M} BRT | slots vencidos: {slots_due} | feed hoje: {posted_today}"
 
     if posted_today >= slots_due:
