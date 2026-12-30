@@ -1,0 +1,21 @@
+name: Corrigir legenda agendada (uso único)
+
+# Só roda nesta branch; não vai para a main.
+on:
+  push:
+    branches: ["claude/corrige-legenda-pascal"]
+
+permissions:
+  contents: read
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - run: python3 scripts/corrige_legenda_agendada.py
