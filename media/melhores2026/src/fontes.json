@@ -1,0 +1,306 @@
+{
+  "aranha": {
+    "titulo": "SPIDER-MAN: BRAND NEW DAY – New Trailer (4K)",
+    "canal": "Sony Pictures Entertainment",
+    "canal_url": "https://www.youtube.com/channel/UCz97F7dMxBNOfGYu3rx8aCw",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=62bIsvRcPv0",
+    "resolucao": "3840x2160",
+    "imagem_sem_tarja_y": [
+      275,
+      1885
+    ],
+    "arquivos": [
+      "aranha_1.jpg",
+      "aranha_2.jpg",
+      "aranha_3.jpg",
+      "aranha_4.jpg",
+      "aranha_5.jpg",
+      "aranha_6.jpg",
+      "aranha_7.jpg"
+    ]
+  },
+  "odisseia": {
+    "titulo": "The Odyssey | Official New Trailer",
+    "canal": "Universal Pictures",
+    "canal_url": "https://www.youtube.com/channel/UCq0OueAsdxH6b8nyAspwViw",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=f_bKjZeJBBI",
+    "resolucao": "3840x2160",
+    "imagem_sem_tarja_y": [
+      276,
+      1884
+    ],
+    "arquivos": [
+      "odisseia_1.jpg",
+      "odisseia_2.jpg",
+      "odisseia_3.jpg",
+      "odisseia_4.jpg",
+      "odisseia_5.jpg",
+      "odisseia_6.jpg",
+      "odisseia_7.jpg"
+    ]
+  },
+  "doom": {
+    "titulo": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
+    "canal": "Marvel Entertainment",
+    "canal_url": "https://www.youtube.com/channel/UCvC4D8onUfXzvjTOM-dBfEA",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "resolucao": "3840x1608",
+    "imagem_sem_tarja_y": [
+      0,
+      1608
+    ],
+    "arquivos": [
+      "doom_1.jpg",
+      "doom_2.jpg",
+      "doom_3.jpg",
+      "doom_4.jpg",
+      "doom_5.jpg",
+      "doom_6.jpg",
+      "doom_7.jpg",
+      "doom_8.jpg"
+    ]
+  },
+  "toystory": {
+    "titulo": "Toy Story 5 | Official Trailer | In Theaters June 19",
+    "canal": "Pixar",
+    "canal_url": "https://www.youtube.com/channel/UC_IRYSp4auq7hKLvziWVH6w",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+    "resolucao": "3840x2072",
+    "imagem_sem_tarja_y": [
+      0,
+      2072
+    ],
+    "arquivos": [
+      "toystory_1.jpg",
+      "toystory_2.jpg",
+      "toystory_3.jpg",
+      "toystory_4.jpg",
+      "toystory_5.jpg",
+      "toystory_6.jpg",
+      "toystory_7.jpg"
+    ]
+  },
+  "michael": {
+    "titulo": "Michael (2026) Official Trailer - Jaafar Jackson",
+    "canal": "Lionsgate Movies",
+    "canal_url": "https://www.youtube.com/channel/UCJ6nMHaJPZvsJ-HmUmj1SeA",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=mbtgEE6rkxw",
+    "resolucao": "3840x2160",
+    "imagem_sem_tarja_y": [
+      42,
+      2118
+    ],
+    "arquivos": [
+      "michael_1.jpg",
+      "michael_2.jpg",
+      "michael_3.jpg",
+      "michael_4.jpg",
+      "michael_5.jpg",
+      "michael_6.jpg",
+      "michael_7.jpg"
+    ]
+  },
+  "mario": {
+    "titulo": "The Super Mario Galaxy Movie – Final Trailer",
+    "canal": "Nintendo of America",
+    "canal_url": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=LX9kXRRJlPw",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      140,
+      940
+    ],
+    "arquivos": [
+      "mario_1.jpg",
+      "mario_2.jpg",
+      "mario_3.jpg",
+      "mario_4.jpg",
+      "mario_5.jpg",
+      "mario_6.jpg",
+      "mario_7.jpg",
+      "mario_8.jpg"
+    ]
+  },
+  "obsessao": {
+    "titulo": "Obsession | Official Trailer",
+    "canal": "Blumhouse",
+    "canal_url": "https://www.youtube.com/channel/UCCEfOHkckMXnoZQAjUZsMig",
+    "canal_verificado": null,
+    "url": "https://www.youtube.com/watch?v=gMC8kkwbIQQ",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      0,
+      1080
+    ],
+    "arquivos": [
+      "obsessao_1.jpg",
+      "obsessao_2.jpg",
+      "obsessao_3.jpg",
+      "obsessao_4.jpg",
+      "obsessao_5.jpg",
+      "obsessao_6.jpg",
+      "obsessao_7.jpg"
+    ],
+    "observacao": "Filme em 3:2: há tarja preta nas laterais. Imagem útil aproximada em x de 155 a 1755."
+  },
+  "amiga": {
+    "titulo": "Minha Melhor Amiga | Trailer Oficial",
+    "canal": "ParisFilmes",
+    "canal_url": "https://www.youtube.com/channel/UCJmCTfaqgP5AWqfQCF21fPg",
+    "canal_verificado": null,
+    "url": "https://www.youtube.com/watch?v=nf6OxQNIOeM",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      40,
+      1040
+    ],
+    "arquivos": [
+      "amiga_1.jpg",
+      "amiga_2.jpg",
+      "amiga_3.jpg",
+      "amiga_4.jpg",
+      "amiga_5.jpg",
+      "amiga_6.jpg",
+      "amiga_7.jpg"
+    ],
+    "observacao": "Marca d'água fixa do vídeo: logo do filme no canto superior direito. Cortar ou enquadrar fora dela."
+  },
+  "cavaleiro": {
+    "titulo": "A Knight of the Seven Kingdoms | Official Final Trailer | HBO Max",
+    "canal": "HBO Max",
+    "canal_url": "https://www.youtube.com/channel/UCx-KWLTKlB83hDI6UKECtJQ",
+    "canal_verificado": null,
+    "url": "https://www.youtube.com/watch?v=sItUCKJQLTU",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      60,
+      1020
+    ],
+    "arquivos": [
+      "cavaleiro_1.jpg",
+      "cavaleiro_2.jpg",
+      "cavaleiro_3.jpg",
+      "cavaleiro_4.jpg",
+      "cavaleiro_5.jpg",
+      "cavaleiro_6.jpg",
+      "cavaleiro_7.jpg",
+      "cavaleiro_8.jpg"
+    ],
+    "observacao": "Marca d'água fixa do vídeo: logo HBO Max no canto superior direito. Cortar ou enquadrar fora dela."
+  },
+  "encontrar": {
+    "titulo": "I Will Find You | Official Trailer | Netflix",
+    "canal": "Netflix",
+    "canal_url": "https://www.youtube.com/channel/UCWOA1ZGywLbqmigxE4Qlvuw",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=mObRUsA7dPY",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      60,
+      1020
+    ],
+    "arquivos": [
+      "encontrar_1.jpg",
+      "encontrar_2.jpg",
+      "encontrar_3.jpg",
+      "encontrar_4.jpg",
+      "encontrar_5.jpg",
+      "encontrar_6.jpg",
+      "encontrar_7.jpg"
+    ],
+    "observacao": "Marca d'água fixa do vídeo: logo Netflix no canto superior direito (nos dois últimos também há o título no canto superior esquerdo). Cortar ou enquadrar fora dela."
+  },
+  "widow": {
+    "titulo": "Widow's Bay — Official Teaser Trailer | Apple TV",
+    "canal": "Apple TV",
+    "canal_url": "https://www.youtube.com/channel/UC1Myj674wRVXB9I4c6Hm5zA",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=Nmc2RYm6PUE",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      21,
+      1059
+    ],
+    "arquivos": [
+      "widow_1.jpg",
+      "widow_2.jpg",
+      "widow_3.jpg",
+      "widow_4.jpg",
+      "widow_5.jpg",
+      "widow_6.jpg",
+      "widow_7.jpg",
+      "widow_8.jpg"
+    ],
+    "observacao": "Marca d'água fixa do vídeo: logo Apple TV no canto superior direito. Cortar ou enquadrar fora dela."
+  },
+  "gta": {
+    "titulo": "Grand Theft Auto VI Trailer 2",
+    "canal": "Rockstar Games",
+    "canal_url": "https://www.youtube.com/channel/UC6VcWc1rAoWdBCM0JxrRQ3A",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+    "resolucao": "3840x2160",
+    "imagem_sem_tarja_y": [
+      216,
+      1944
+    ],
+    "arquivos": [
+      "gta_1.jpg",
+      "gta_2.jpg",
+      "gta_3.jpg",
+      "gta_4.jpg",
+      "gta_5.jpg",
+      "gta_6.jpg",
+      "gta_7.jpg",
+      "gta_8.jpg"
+    ]
+  },
+  "requiem": {
+    "titulo": "Resident Evil Requiem - 4th Trailer",
+    "canal": "Resident Evil",
+    "canal_url": "https://www.youtube.com/channel/UCS2iGSouOopNHXFBcWtBQiA",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=fXVy4mALHLY",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      0,
+      1080
+    ],
+    "arquivos": [
+      "requiem_1.jpg",
+      "requiem_2.jpg",
+      "requiem_3.jpg",
+      "requiem_4.jpg",
+      "requiem_5.jpg",
+      "requiem_6.jpg"
+    ]
+  },
+  "tomodachi": {
+    "titulo": "Tomodachi Life: Living the Dream – Overview Trailer – Nintendo Switch",
+    "canal": "Nintendo of America",
+    "canal_url": "https://www.youtube.com/channel/UCGIY_O-8vW4rfX98KlMkvRg",
+    "canal_verificado": true,
+    "url": "https://www.youtube.com/watch?v=_xY0XuGOWJs",
+    "resolucao": "1920x1080",
+    "imagem_sem_tarja_y": [
+      0,
+      1080
+    ],
+    "arquivos": [
+      "tomodachi_1.jpg",
+      "tomodachi_2.jpg",
+      "tomodachi_3.jpg",
+      "tomodachi_4.jpg",
+      "tomodachi_5.jpg",
+      "tomodachi_6.jpg",
+      "tomodachi_7.jpg",
+      "tomodachi_8.jpg"
+    ]
+  }
+}
