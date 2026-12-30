@@ -1503,12 +1503,11 @@
     "lang": "pt",
     "cartao_text": "Rodrigo Lombardi e Monica Iozzi voltam em Zootopia 2. Marca quem amou a dublagem brasileira.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4",
-    "caption": "Quem mais ficou chocado com essa dublagem?\n\nRodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram as vozes em Zootopia 2.\nVer esses dubladores virarem especialistas em terapia animal para o filme é pura nostalgia.\n\nComenta aí: qual a sua reação ao ver esse time reunido?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodaLombardi #MonicaIozzi #DantonMello #MorsaDigital",
+    "caption": "Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala: quem mais ficou impressionado?\n\nO elenco de dublagem de Zootopia 2 virou especialistas em terapia animal.\nÉ impossível não pensar nas vozes que a gente ama ao ver esses rostos.\n\nQual desses atores você mais curtiu na dublagem?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #ThailaAyala #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2",
-      "detalhe sem base: saíram especialistas em terapia animal",
-      "detalhe sem base: Ver esses dubladores virarem especialistas em terapia animal para o filme é pura nostalgia"
+      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayal\n\na 🐨 emprestaram suas vozes em Zootopia 2",
+      "detalhe sem base: O elenco de dublagem de Zootopia 2 virou especialistas em terapia animal"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
     "ig_hook": "Quem mais ficou chocado com essa dublagem?"
@@ -1547,7 +1546,9 @@
     "kind": "cena",
     "plan_order": 61,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Você sabia que o Omini-man e o Invencível têm mais em comum do que parece?",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/8LaTiMAcU8w_cartao.mp4"
   },
   {
     "video_id": "Yt7_rewy9_c",
