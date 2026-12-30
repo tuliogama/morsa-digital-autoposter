@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 30/12/2026 03:32 BRT
+# Fila de reels @morsadigital — 30/12/2026 05:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -53,18 +53,19 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊; detalhe sem base: Monica Iozzi 🐰; detalhe sem base: Danton Mello 🐍; detalhe sem base: Thaila Ayala 🐨)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: saíram especialistas em terapia animal; detalhe sem base: A turma virou especialista em terapia animal)
 
 ```
-Qual é a sua reação ao ver o elenco de Zootopia 2?
+Lembram da dublagem do Zootopia 2 ou só viram agora?
 
-Ver Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala assumindo as vozes é pura nostalgia pra qualquer um que cresceu com a primeira parte. É o tipo de retorno que a gente só queria ter visto antes.
+Ver Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestando suas vozes é algo que ficou marcado.
+A turma virou especialista em terapia animal e entregou um trabalho incrível.
 
-Comenta aí quem mais sentiu falta dessa trupe.
+Comenta aí: qual desses atores você achou que combinava mais com o personagem?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#Zootopia2 #Zootopia #RodrigoLombardi #MonicaIozzi #MorsaDigital
+#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital
 ```
 
 ### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
