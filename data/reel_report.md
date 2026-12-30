@@ -8,7 +8,7 @@
 HBO Brasil · vertical · pt · legenda: ok
 
 ```
-Cerseis teria dado conta de um White Walker?
+Cersei teria dado conta de um White Walker?
 
 Aquele momento em que o gelo encontra a realidade e o medo toma conta.
 É impossível não sentir o peso da tensão daquela cena.
@@ -17,14 +17,14 @@ Comenta aí: você sentiu frio só de ver?
 
 Vídeo: HBO Brasil (canal oficial no YouTube)
 
-#GameOfThrones #CerceiLannister #WhiteWalker #HBOBr #MorsaDigital
+#GameOfThrones #CerseiLannister #WhiteWalker #HBOBr #MorsaDigital
 ```
 
 ### 31/12 — O filho do Gru não é brincadeira!
 Netflix Brasil · vertical · pt · legenda: ok
 
 ```
-Seu filho do Gru é mais perigoso que o próprio vilão?
+O filho do Gru é mais perigoso que o próprio vilão?
 
 Todo mundo acha que é só mais um bebê fofo, mas quem viu sabe que a bagunça começa ali.
 Esse moleque tem um potencial de caos que ninguém esperava e pega o pai de surpresa.
@@ -40,7 +40,7 @@ Vídeo: Netflix Brasil (canal oficial no YouTube)
 Crunchyroll Brasil · vertical · pt · legenda: ok
 
 ```
-Qual foi o anime que mais te salvou em 2025?
+Qual foi o anime que mais te salvou em 2026?
 
 Aquele momento de abraço que todo fã de Miss Kobayashi's Dragon Maid já sentiu.
 Relembre a virada de ano com a gente e com essa energia boa.
@@ -593,7 +593,7 @@ Vai ser um alívio ver ele resolver tudo isso ou a gente vai chorar com o desfec
 
 Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
 
-#SpiderManAcrossTheSpiderVerse #MilesMorales #SonyPicturesAnimation #Aranhaverso #SpiderMan
+#SpiderManBeyondTheSpiderVerse #MilesMorales #SonyPicturesAnimation #Aranhaverso #SpiderMan
 ```
 
 ### 31/12 — Superman l Trailer Oficial Dublado
