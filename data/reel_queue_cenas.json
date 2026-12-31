@@ -1481,7 +1481,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=NmWrSPeXFec",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NmWrSPeXFec_ig.mp4",
     "added_at": "2026-10-07T13:36:37.595213-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 58,
     "layout": "vertical",
@@ -1492,7 +1492,16 @@
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/NmWrSPeXFec.mp4",
     "ig_hook": "Seu filho do Gru é mais perigoso que o próprio vilão?",
     "cartao_text": "O filho do Gru não é brincadeira. Marca quem adotaria esse bebê comportadinho do Meu Malvado Favorito 4.",
-    "asset_url_cartao": "https://raw.githubusercontent.com/tuliogama/morsa-digital-autoposter/main/media/reels/NmWrSPeXFec_cartao.mp4"
+    "asset_url_cartao": "https://raw.githubusercontent.com/tuliogama/morsa-digital-autoposter/main/media/reels/NmWrSPeXFec_cartao.mp4",
+    "posted_at": "2026-12-31T18:02:00.603637-03:00",
+    "media_id": "17920864722583130",
+    "ig_format": "cartao",
+    "tiktok_id": "6b36c2c94a289153e60d028b",
+    "tiktok_status": "publishing",
+    "tiktok_url": null,
+    "youtube_id": "6b36c40919cbaccc9c5f4fd9",
+    "youtube_status": "published",
+    "youtube_short_url": "https://www.youtube.com/watch?v=vkTMGXQk1HI"
   },
   {
     "video_id": "0mFMfBFcjCo",
