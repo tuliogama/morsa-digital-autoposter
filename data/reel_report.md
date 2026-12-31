@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 31/12/2026 01:32 BRT
+# Fila de reels @morsadigital — 31/12/2026 03:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -37,19 +37,19 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi como Nick Wilde?; detalhe sem base: Ver o elenco nacional se tornando especialistas em terapia animal)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: Eles realmente saíram como especialistas em terapia animal)
 
 ```
-Rodrigo Lombardi como Nick Wilde? Concorda ou discorda?
+Quem mais ficou impressionado com a dublagem de Zootopia 2?
 
-Ver o elenco nacional se tornando especialistas em terapia animal é um baita detalhe.
-É tipo quando o dublador entra de cabeça no personagem e a gente sente isso na voz.
+Ver Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala vozes dos personagens foi um acerto de mão.
+Eles realmente saíram como especialistas em terapia animal, o que dá um peso único às falas.
 
-Qual foi a dublagem que mais te pegou?
+Comenta aqui qual personagem você mais gostou de ouvir.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#Zootopia2 #NickWilde #JudyHopps #RodrigoLombardi #MorsaDigital
+#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital
 ```
 
 ### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
