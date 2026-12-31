@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 31/12/2026 03:32 BRT
+# Fila de reels @morsadigital — 31/12/2026 05:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -37,19 +37,19 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: Eles realmente saíram como especialistas em terapia animal)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi emprestando a voz do lobo; detalhe sem base: Monica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla; detalhe sem base: Quem mais sentiu que o Zé do Caixão virou o Fox?)
 
 ```
-Quem mais ficou impressionado com a dublagem de Zootopia 2?
+Quem mais sentiu que o Zé do Caixão virou o Fox?
 
-Ver Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala vozes dos personagens foi um acerto de mão.
-Eles realmente saíram como especialistas em terapia animal, o que dá um peso único às falas.
+Rodrigo Lombardi emprestando a voz do lobo é aquele tipo de escolha que só funciona na cabeça de quem ama o personagem.
+Monica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla, né?
 
-Comenta aqui qual personagem você mais gostou de ouvir.
+Comenta aí: qual dublagem brasileira de filme de animação você considera a melhor até hoje?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital
+#Zootopia2 #RodrigoLombardi #MonicaIozzi #ThailaAyala #MorsaDigital
 ```
 
 ### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
