@@ -40,8 +40,19 @@ def publicar(p: dict) -> None:
             raise SystemExit(f"o Instagram já tem um post sobre {p['chave']}: {m['permalink']}")
 
     base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/"
-    filhos = [_post(f"{GRAPH_URL}/{ig}/media", {"image_url": base + s, "is_carousel_item": "true",
-                                              "access_token": token}, timeout=60)["id"] for s in p["slides"]]
+
+    def filho(s: str) -> str:
+        # a Meta às vezes demora a baixar a imagem (erro 2207003); aqui nada foi publicado, pode repetir
+        for i in range(4):
+            try:
+                return _post(f"{GRAPH_URL}/{ig}/media", {"image_url": base + s, "is_carousel_item": "true",
+                                                         "access_token": token}, timeout=60)["id"]
+            except OSError:
+                if i == 3:
+                    raise
+                time.sleep(10)
+
+    filhos = [filho(s) for s in p["slides"]]
     pai = _post(f"{GRAPH_URL}/{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(filhos),
                                           "caption": legenda, "access_token": token}, timeout=60)["id"]
     for _ in range(24):
