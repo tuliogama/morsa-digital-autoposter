@@ -3856,6 +3856,27 @@
     "kind": "fresh",
     "hook_text": null,
     "layout": "horizontal",
+    "lang": "pt",
+    "caption_style": "eu",
+    "caption": "Homem de Ferro, o trailer oficial do jogo que vai me fazer sentir a vibração dos repulsores na pele. Qual parte da armadura você já tá ansioso pra pilotar?\n\nVestir a armadura de Tony Stark não é só sobre lutar, é sobre viver a experiência de forjar e voar como o gênio que a gente ama. A expectativa tá lá no teto porque finalmente vamos colocar as mãos (ou melhor, os dedos) no controle dessa lenda.\n\nVocê vai jogar focado na estratégia de combate ou deixa o modo frenético de voo te dominar?\n\nVídeo: Marvel Brasil (canal oficial no YouTube)\n\n#HomemDeFerro #MarvelGames #TonyStark #JogosMarvel #MarvelBrasil",
+    "caption_check": "ok",
+    "caption_problems": []
+  },
+  {
+    "video_id": "s3wTOD5H7GA",
+    "title": "Marvel's Wolverine – Trailer da atualização do jogo (dezembro de 2026) | PS5",
+    "channel": "PlayStation Brasil",
+    "channel_id": "UC6i4mzH3OPrZV0p64zoz-Ww",
+    "category": "marvel",
+    "description": "Conheça a atualização de dezembro do jogo Marvel's Wolverine, que traz a \"Garra Óssea Animada\", os novos “Provocações do Pesadelo”, “Punição Infinita” e o modo de morte permanente \"A Morte de Wolverine\", combate aprimorado e outras melhorias de qualidade de vida! Baixe a atualização mais recente para ter acesso a esse conteúdo sem custo adicional.\n\nPara mais informações, acesse: https://www.playstation.com/pt-br/games/marvels-wolverine\n\n#ps5 #jogosPS5 #wolverineps5",
+    "published": "2026-12-11T19:17:18+00:00",
+    "youtube_url": "https://www.youtube.com/watch?v=s3wTOD5H7GA",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/s3wTOD5H7GA.mp4",
+    "added_at": "2026-12-30T23:31:54.716743-03:00",
+    "posted": false,
+    "kind": "fresh",
+    "hook_text": null,
+    "layout": "horizontal",
     "lang": "pt"
   }
 ]

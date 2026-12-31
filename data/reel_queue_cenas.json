@@ -1512,12 +1512,12 @@
     "lang": "pt",
     "cartao_text": "Rodrigo Lombardi e Monica Iozzi voltam em Zootopia 2. Marca quem amou a dublagem brasileira.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4",
-    "caption": "Lembram da dublagem do Zootopia 2 ou só viram agora?\n\nVer Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestando suas vozes é algo que ficou marcado.\nA turma virou especialista em terapia animal e entregou um trabalho incrível.\n\nComenta aí: qual desses atores você achou que combinava mais com o personagem?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital",
+    "caption": "Qual foi a sua primeira reação ao ver Rodrigo Lombardi como o Nick?\n\nVer o time de dublagem do Brasil se tornando especialistas em terapia animal para Zootopia 2 é o tipo de detalhe que só quem acompanha de perto percebe.\nÉ incrível como Monic Iozzi, Danton Mello e Thaila Ayala se entregaram tanto ao processo para dar vida a Judy, Gazelle e Flash.\n\nComenta aí qual foi a cena que mais te marcou no filme.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2",
-      "detalhe sem base: saíram especialistas em terapia animal",
-      "detalhe sem base: A turma virou especialista em terapia animal"
+      "detalhe sem base: Rodrigo Lombardi como o Nick",
+      "detalhe sem base: Monic Iozzi, Danton Mello e Thaila Ayala se entregaram tanto ao processo para dar vida a Judy, Gazelle e Flash",
+      "detalhe sem base: se tornando especialistas em terapia animal para Zootopia 2"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
     "ig_hook": "Quem mais ficou chocado com essa dublagem?"
@@ -1531,7 +1531,7 @@
     "description": "#Lanternas está disponível na HBO Max.",
     "published": "2026-08-18",
     "youtube_url": "https://www.youtube.com/watch?v=uvLtkthCE5A",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A_ig.mp4",
     "added_at": "2026-10-07T13:39:52.590333-03:00",
     "posted": false,
     "kind": "cena",
@@ -1539,7 +1539,12 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Hal Jordan indo resolver problemas em Lanternas. Marca aquele amigo que precisava ver isso agora.",
-    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A_cartao.mp4"
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A_cartao.mp4",
+    "caption": "Hal Jordan resolvendo problemas sozinho? Você concorda ou acha que ele tava sendo arrogante?\n\nEssa cena mostra por que o Tocha Verde é tão amado pelo público.\nÉ aquele momento puro de ação que faz a gente revirar os olhos e sorrir ao mesmo tempo.\n\nComenta aí: foi ousadia ou falta de noção?\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#LanternaVerde #HalJordan #Lanternas #HBO #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/uvLtkthCE5A.mp4",
+    "ig_hook": "Hal Jordan resolve o que?"
   },
   {
     "video_id": "8LaTiMAcU8w",
