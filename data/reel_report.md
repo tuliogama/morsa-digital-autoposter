@@ -1,24 +1,8 @@
-# Fila de reels @morsadigital — 31/12/2026 05:32 BRT
+# Fila de reels @morsadigital — 31/12/2026 23:33 BRT
 
 ## cenas — a partir das 11h
 
-68 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 31/12 — O filho do Gru não é brincadeira!
-Netflix Brasil · vertical · pt · legenda: ok
-
-```
-O filho do Gru é mais perigoso que o próprio vilão?
-
-Todo mundo acha que é só mais um bebê fofo, mas quem viu sabe que a bagunça começa ali.
-Esse moleque tem um potencial de caos que ninguém esperava e pega o pai de surpresa.
-
-Comenta aí qual foi a sua reação quando percebeu que ele não era tão inofensivo assim.
-
-Vídeo: Netflix Brasil (canal oficial no YouTube)
-
-#MeuMalvadoFavorito4 #Gru #DespicableMe #NetflixBrasil #MorsaDigital
-```
+67 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 01/01 — Feliz ano novo!! 🎉
 Crunchyroll Brasil · vertical · pt · legenda: ok
@@ -37,19 +21,19 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi emprestando a voz do lobo; detalhe sem base: Monica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla; detalhe sem base: Quem mais sentiu que o Zé do Caixão virou o Fox?)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: Rodrigo Lombardi, Monica Iozzi e companhia entregaram uma dublagem que pegou leve no tom; detalhe sem base: Zootopia 2)
 
 ```
-Quem mais sentiu que o Zé do Caixão virou o Fox?
+Você se arrepende de não ter visto Zootopia 2 no cinema?
 
-Rodrigo Lombardi emprestando a voz do lobo é aquele tipo de escolha que só funciona na cabeça de quem ama o personagem.
-Monica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla, né?
+Rodrigo Lombardi, Monica Iozzi e companhia entregaram uma dublagem que pegou leve no tom.
+Relembre o elenco brasileiro que deu vida aos favoritos da animação.
 
-Comenta aí: qual dublagem brasileira de filme de animação você considera a melhor até hoje?
+Comenta aí: qual foi a sua reação ao ver essa lista?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#Zootopia2 #RodrigoLombardi #MonicaIozzi #ThailaAyala #MorsaDigital
+#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital
 ```
 
 ### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
@@ -69,10 +53,20 @@ Vídeo: HBO Brasil (canal oficial no YouTube)
 ```
 
 ### 04/01 — O que o Omni-Man e o Invencível têm em comum? 👀 #Invencível
-Prime Video Brasil · vertical · pt · legenda: ainda não gerada
+Prime Video Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Omni-Man ou Invencível: qual dos dois te fez mais chorar?
+
+A relação entre pai e filho nessa série é o que mais prende a atenção.
+Ver a dinâmica entre os dois em diferentes universos é pura emoção.
+É impossível não sentir aquela dor na hora de assistir.
+
+Qual é a sua memória mais marcante dessa dupla?
+
+Vídeo: Prime Video Brasil (canal oficial no YouTube)
+
+#Invencível #OmniMan #PrimeVideo #MorsaDigital #SériesAmazon
 ```
 
 ### 05/01 — QUANDO PERCEBEMOS QUE GOT NÃO ERA UMA SÉRIE COMUM!

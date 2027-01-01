@@ -1521,12 +1521,12 @@
     "lang": "pt",
     "cartao_text": "Rodrigo Lombardi e Monica Iozzi voltam em Zootopia 2. Marca quem amou a dublagem brasileira.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4",
-    "caption": "Quem mais sentiu que o Zé do Caixão virou o Fox?\n\nRodrigo Lombardi emprestando a voz do lobo é aquele tipo de escolha que só funciona na cabeça de quem ama o personagem.\nMonica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla, né?\n\nComenta aí: qual dublagem brasileira de filme de animação você considera a melhor até hoje?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #ThailaAyala #MorsaDigital",
+    "caption": "Você se arrepende de não ter visto Zootopia 2 no cinema?\n\nRodrigo Lombardi, Monica Iozzi e companhia entregaram uma dublagem que pegou leve no tom.\nRelembre o elenco brasileiro que deu vida aos favoritos da animação.\n\nComenta aí: qual foi a sua reação ao ver essa lista?\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Rodrigo Lombardi emprestando a voz do lobo",
-      "detalhe sem base: Monica Iozzi e Thaila Ayala no papo de terapia animal dão um peso diferente à dupla",
-      "detalhe sem base: Quem mais sentiu que o Zé do Caixão virou o Fox?"
+      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2",
+      "detalhe sem base: Rodrigo Lombardi, Monica Iozzi e companhia entregaram uma dublagem que pegou leve no tom",
+      "detalhe sem base: Zootopia 2"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
     "ig_hook": "Quem mais ficou chocado com essa dublagem?"
@@ -1564,7 +1564,7 @@
     "description": "esses dois são mais parecidos do que a gente pode esperar... em algum dos universos existentes 🤪\n\nInscreva-se no canal do YouTube: https://bit.ly/35FaAo8 \n\nSobre o #PrimeVideo: Assine Prime Video para assistir a filmes e séries populares, incluindo Amazon Originals premiados. Além de um catálogo cheio de títulos, membros Prime têm acesso a benefícios, como frete GRÁTIS e rápido em milhares de produtos na Amazon.com.br, músicas sem anúncios na Amazon Music, Prime Gaming na Twitch e e-books e revistas no Prime Reading. Tudo na mesma assinatura, por apenas R$ 19,90/mês. Teste Grátis por 30 dias. \n\nSiga nossas redes sociais: \n\nInstagram: https://www.instagram.com/primevideobr/ \n\nFacebook: https:",
     "published": "2026-10-02",
     "youtube_url": "https://www.youtube.com/watch?v=8LaTiMAcU8w",
-    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/8LaTiMAcU8w.mp4",
+    "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/8LaTiMAcU8w_ig.mp4",
     "added_at": "2026-10-07T13:41:17.014514-03:00",
     "posted": false,
     "kind": "cena",
@@ -1572,7 +1572,12 @@
     "layout": "vertical",
     "lang": "pt",
     "cartao_text": "Você sabia que o Omni-Man e o Invencível têm mais em comum do que parece?",
-    "asset_url_cartao": "https://raw.githubusercontent.com/tuliogama/morsa-digital-autoposter/main/media/reels/8LaTiMAcU8w_cartao.mp4"
+    "asset_url_cartao": "https://raw.githubusercontent.com/tuliogama/morsa-digital-autoposter/main/media/reels/8LaTiMAcU8w_cartao.mp4",
+    "caption": "Omni-Man ou Invencível: qual dos dois te fez mais chorar?\n\nA relação entre pai e filho nessa série é o que mais prende a atenção.\nVer a dinâmica entre os dois em diferentes universos é pura emoção.\nÉ impossível não sentir aquela dor na hora de assistir.\n\nQual é a sua memória mais marcante dessa dupla?\n\nVídeo: Prime Video Brasil (canal oficial no YouTube)\n\n#Invencível #OmniMan #PrimeVideo #MorsaDigital #SériesAmazon",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/8LaTiMAcU8w.mp4",
+    "ig_hook": "Omni-Man ou Invencível: qual dos dois te fez mais chorar?"
   },
   {
     "video_id": "Yt7_rewy9_c",
@@ -1606,7 +1611,9 @@
     "kind": "cena",
     "plan_order": 63,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Avisa aquele amigo que precisa de um motivo pra maratonar Resident Evil hoje.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/dQ4hgRcEINE_cartao.mp4"
   },
   {
     "video_id": "3tf2VqITEYg",
