@@ -1,4 +1,4 @@
-# Fila de reels @morsadigital — 01/01/2027 03:32 BRT
+# Fila de reels @morsadigital — 01/01/2027 05:32 BRT
 
 ## cenas — a partir das 11h
 
@@ -21,15 +21,15 @@ Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
 ```
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Ver o Rodrigo Lombardi e a Monica Iozzi virarem especialistas em terapia animal é surreal.; detalhe sem base: A química do time brasileiro nessa sequência de bastidores é outro nível.; detalhe sem base: Quem mais ficou de queixo com essa dublagem?)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.; detalhe sem base: Ver esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer.)
 
 ```
-Quem mais ficou de queixo com essa dublagem?
+Zootopia 2: quem você acha que se encaixa melhor na terapia?
 
-Ver o Rodrigo Lombardi e a Monica Iozzi virarem especialistas em terapia animal é surreal.
-A química do time brasileiro nessa sequência de bastidores é outro nível.
+Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.
+Ver esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer.
 
-Comenta aí qual foi a cena que mais te pegou no filme.
+Comenta aí qual desses atores você mais gostou de ouvir.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
