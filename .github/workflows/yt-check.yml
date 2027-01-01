@@ -1,6 +1,6 @@
 name: Diagnóstico — YouTube no runner
 
-# Nesta branch: só leitura, estado e links dos posts do Harry Potter.
+# Nesta branch: só leitura, números do Harry Potter depois de 48 h.
 on:
   workflow_dispatch:
 
@@ -23,4 +23,4 @@ jobs:
           sparse-checkout: |
             src
             scripts
-      - run: python3 scripts/hp_links.py
+      - run: python3 scripts/hp_numeros.py
