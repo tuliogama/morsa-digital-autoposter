@@ -42,7 +42,7 @@ HBO Brasil · vertical · pt · legenda: ok
 ```
 Hal Jordan resolvendo problemas sozinho? Você concorda ou acha que ele tava sendo arrogante?
 
-Essa cena mostra por que o Tocha Verde é tão amado pelo público.
+Essa cena mostra por que o Lanterna Verde é tão amado pelo público.
 É aquele momento puro de ação que faz a gente revirar os olhos e sorrir ao mesmo tempo.
 
 Comenta aí: foi ousadia ou falta de noção?
