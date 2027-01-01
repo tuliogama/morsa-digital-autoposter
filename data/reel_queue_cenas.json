@@ -2484,7 +2484,7 @@
     "youtube_url": "https://www.youtube.com/watch?v=S3TfYc8SNtE",
     "asset_url": "https://raw.githubusercontent.com/tuliogama/morsa-digital-autoposter/main/media/reels/S3TfYc8SNtE_ig.mp4",
     "added_at": "2026-10-09T21:24:07.594580-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 121,
     "scheduled_for": "2027-01-01",
@@ -2495,7 +2495,10 @@
     "caption_check": "ok",
     "caption_problems": [],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/S3TfYc8SNtE.mp4",
-    "ig_hook": "Qual foi o anime que mais te salvou em 2026?"
+    "ig_hook": "Qual foi o anime que mais te salvou em 2026?",
+    "posted_at": "2027-01-01T11:01:34.936382-03:00",
+    "media_id": "18136349575879181",
+    "ig_format": "pergunta"
   },
   {
     "video_id": "D1tXfOz3kgg",
