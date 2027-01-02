@@ -1,35 +1,19 @@
-# Fila de reels @morsadigital — 01/01/2027 05:32 BRT
+# Fila de reels @morsadigital — 01/01/2027 23:32 BRT
 
 ## cenas — a partir das 11h
 
-67 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
-
-### 01/01 — Feliz ano novo!! 🎉
-Crunchyroll Brasil · vertical · pt · legenda: ok
-
-```
-Qual foi o anime que mais te salvou em 2026?
-
-Aquele momento de abraço que todo fã de Miss Kobayashi's Dragon Maid já sentiu.
-Relembre a virada de ano com a gente e com essa energia boa.
-
-Comenta aí qual foi o seu favorito do ano.
-
-Vídeo: Crunchyroll Brasil (canal oficial no YouTube)
-
-#MissKobayashisDragonMaid #CrunchyrollBrasil #Anime #MorsaDigital
-```
+66 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.; detalhe sem base: Ver esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer.)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens)
 
 ```
-Zootopia 2: quem você acha que se encaixa melhor na terapia?
+Qual desses atores você mais esperava ver em Zootopia 2?
 
 Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.
-Ver esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer.
+Aqui na Morsa a gente adora ver esse encontro do cinema com a animação.
 
-Comenta aí qual desses atores você mais gostou de ouvir.
+Comenta aí quem foi o seu favorito nessa dublagem.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
@@ -70,10 +54,19 @@ Vídeo: Prime Video Brasil (canal oficial no YouTube)
 ```
 
 ### 05/01 — QUANDO PERCEBEMOS QUE GOT NÃO ERA UMA SÉRIE COMUM!
-HBO Brasil · vertical · pt · legenda: ainda não gerada
+HBO Brasil · vertical · pt · legenda: ok
 
 ```
-(gerada na hora da publicação)
+Game of Thrones: você lembra quando percebeu que era diferente?
+
+Aquele momento em que a tensão subiu de nível e ninguém mais saiu ileso.
+É o tipo de cena que marca o fã pra sempre, né?
+
+Comenta aí qual foi o seu momento "uau" na série.
+
+Vídeo: HBO Brasil (canal oficial no YouTube)
+
+#GameOfThrones #HBO #Westeros #MorsaDigital
 ```
 
 ### 06/01 — AVISA: hoje é um ótimo dia pra ser fã de Resident Evil 🌂 #RE5Retribuição

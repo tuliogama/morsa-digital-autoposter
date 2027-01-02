@@ -1521,11 +1521,11 @@
     "lang": "pt",
     "cartao_text": "Rodrigo Lombardi e Monica Iozzi voltam em Zootopia 2. Marca quem amou a dublagem brasileira.",
     "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo_cartao.mp4",
-    "caption": "Zootopia 2: quem você acha que se encaixa melhor na terapia?\n\nRodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.\nVer esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer.\n\nComenta aí qual desses atores você mais gostou de ouvir.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital",
+    "caption": "Qual desses atores você mais esperava ver em Zootopia 2?\n\nRodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.\nAqui na Morsa a gente adora ver esse encontro do cinema com a animação.\n\nComenta aí quem foi o seu favorito nessa dublagem.\n\nVídeo: Walt Disney Studios BR (canal oficial no YouTube)\n\n#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital",
     "caption_check": "revisar",
     "caption_problems": [
-      "detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.",
-      "detalhe sem base: Ver esse quarteto de dubladores virando especialistas em terapia animal é algo que só Zootopia sabe fazer."
+      "detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2",
+      "detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens"
     ],
     "asset_url_orig": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/0mFMfBFcjCo.mp4",
     "ig_hook": "Quem mais ficou chocado com essa dublagem?"
@@ -1593,7 +1593,10 @@
     "kind": "cena",
     "plan_order": 62,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "caption": "Game of Thrones: você lembra quando percebeu que era diferente?\n\nAquele momento em que a tensão subiu de nível e ninguém mais saiu ileso.\nÉ o tipo de cena que marca o fã pra sempre, né?\n\nComenta aí qual foi o seu momento \"uau\" na série.\n\nVídeo: HBO Brasil (canal oficial no YouTube)\n\n#GameOfThrones #HBO #Westeros #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": []
   },
   {
     "video_id": "dQ4hgRcEINE",
@@ -1647,7 +1650,9 @@
     "kind": "cena",
     "plan_order": 66,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Marca aquele amigo que gritou o primeiro dragarys da Rhaenyra em A Casa do Dragão",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/3pKY5L80Ufo_cartao.mp4"
   },
   {
     "video_id": "JJBuP7ljvHA",
