@@ -5932,7 +5932,8 @@
     "plan_order": 267,
     "hook_text": "Dracarys sem dragões, o que acha?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_erro": "sem frase que passe na checagem"
   },
   {
     "video_id": "S5JjSYeE6Xo",
@@ -5969,7 +5970,16 @@
     "plan_order": 269,
     "hook_text": "Eagly e o gato: quem aguenta mais?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Seu gato te ignora e agora o Eagly também? O Pacificador é a dor que você sentia.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/_-Yi2BFzUhQ_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Eagly é mais preguiçoso que o seu gato?",
+      "detalhe sem base: Relembre esse momento de Pacificador onde o passarinho decide que qualquer coisa é melhor do que estar acordado",
+      "detalhe sem base: É a prova de que nem super‑herói escapa da preguiça extrema",
+      "detalhe sem base: Marca aquele amigo que fica o dia todo no modo avião"
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "drAU-HnLpjg",
@@ -5982,12 +5992,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=drAU-HnLpjg",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/drAU-HnLpjg.mp4",
     "added_at": "2026-10-19T06:03:19.219382-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 270,
     "hook_text": null,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Angel Dust não podia ir embora assim! Olha a carinha do Husk",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/drAU-HnLpjg_cartao.mp4",
+    "caption": "Angel Dust foi embora e o Husk ficou assim?\n\nA cena de Angel Dust saindo de Hazbin Hotel sempre bate forte no coração.\nVer a reação do Husk nesse momento é o que faz a dor da despedida parecer real.\nNão tem como não sentir aquele aperto no peito assistindo isso.\n\nComenta aí: qual foi a sua primeira reação ao ver a carinha dele?\n\nVídeo: Prime Video Brasil (canal oficial no YouTube)\n\n#HazbinHotel #AngelDust #Husk #Vivzie #MorsaDigital",
+    "caption_check": "ok",
+    "caption_problems": [],
+    "tiktok_id": "6b389a4cd28214a9066cba86",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2027-01-04T14:00:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2027-01-04T14:00:00"
   },
   {
     "video_id": "fyOWtSk5_3g",
@@ -6000,12 +6020,22 @@
     "youtube_url": "https://www.youtube.com/watch?v=fyOWtSk5_3g",
     "asset_url": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/fyOWtSk5_3g.mp4",
     "added_at": "2026-10-19T06:06:31.144582-03:00",
-    "posted": false,
+    "posted": true,
     "kind": "cena",
     "plan_order": 271,
     "hook_text": "Overlord vale a pena em 1 minuto?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Dá uma chance para Overlord, você vai se surpreender com essa história",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/fyOWtSk5_3g_cartao.mp4",
+    "caption_problems": [],
+    "caption": "Aquele momento em que um anime \"mau\" vira vício e você não consegue parar?\n\nOverlord é o tipo de proposta que divide opiniões, mas a premissa de Ainz Ooal Gown no controle de tudo prende a atenção de muita gente.\nSe você curtiu a ideia, vale muito a pena dar uma revisada na Crunchyroll.\n\nQual foi a primeira impressão que essa animação te deu?\n\nVídeo: Crunchyroll Brasil (canal oficial no YouTube)\n\n#Overlord #Ainz #Crunchyroll #Anime #MorsaDigital",
+    "caption_check": "ok",
+    "tiktok_id": "6b389a92c0392e219d29144f",
+    "tiktok_status": "scheduled",
+    "tiktok_scheduled_for": "2027-01-04T20:30:00",
+    "tiktok_format": "cartao",
+    "posted_at": "2027-01-04T20:30:00"
   },
   {
     "video_id": "0wcJxxZUv3Y",
