@@ -1035,6 +1035,14 @@ def _upcoming(queue: list[dict], days: int) -> list[dict]:
     return out
 
 
+def _a_preparar(queue: list[dict], days: int) -> list[dict]:
+    """`_upcoming` do Instagram mais o do YouTube, que anda na frente quando a cena sai só lá
+    (`publish_youtube`). Sem item adiantado, as duas listas são iguais."""
+    yt = _upcoming([q for q in queue if q.get("posted") or not q.get("youtube_id")], days)
+    ids = {q["video_id"] for q in yt}
+    return yt + [q for q in _upcoming(queue, days) if q["video_id"] not in ids]
+
+
 def prepare_captions(days: int = 6, limit: int = 4) -> dict:
     """
     Gera, audita e guarda a legenda dos próximos dias (até 3 tentativas cada).
@@ -1044,7 +1052,7 @@ def prepare_captions(days: int = 6, limit: int = 4) -> dict:
     guarda legenda que o modelo não escreveu.
     """
     queue = load_queue()
-    todo = [q for q in _upcoming(queue, days) if q.get("caption_check") != "ok"][:limit]
+    todo = [q for q in _a_preparar(queue, days) if q.get("caption_check") != "ok"][:limit]
     stats = {"ok": 0, "revisar": 0}
     for item in todo:
         best, best_problems = None, None
@@ -1189,6 +1197,7 @@ def publish() -> int:
         try:
             yt = youtube.post_short(asset, caption, item.get("cartao_text") or caption.split("\n")[0])
             item.update(youtube_id=yt["id"], youtube_status=yt["status"], youtube_short_url=yt["url"])
+            item.pop("youtube_so_em", None)      # saiu com o reel, não adiantado
             logger.info(f"YouTube: {yt['status']} {yt['url'] or ''}")
         except Exception as e:
             item["youtube_status"] = f"erro: {str(e)[:200]}"
@@ -1215,6 +1224,95 @@ def publish() -> int:
                         "--repo", REPO, "--yes"], capture_output=True)
     logger.info(f"Reel publicado: {result['id']} | restam {len(pending(queue))} na fila")
     return 0
+
+
+# Cena das 11h só no YouTube (ok do Tulio em 01/01/2027: "Sim, mantém a cena"). O teste de volume
+# (slot_gate) segura o reel automático do Instagram, e o Short só saía junto com ele. Aqui a
+# próxima cena com Cartão vai só para o YouTube: não publica nada no Instagram nem no TikTok e
+# não marca `posted`, então o item continua na fila do Instagram. Quando o reel dele sair lá, o
+# `youtube_id` já gravado impede o Short repetido. Depois do teste segue enquanto houver cena
+# adiantada, senão os dias em que o Instagram usa uma delas ficariam sem Short. `YT_CENA=off` desliga.
+YT_CENA = os.environ.get("YT_CENA", "on") == "on"
+YT_CENA_DESDE = os.environ.get("YT_CENA_DESDE", "2027-01-04")
+YT_CENA_HORAS = (11, 17)     # das 11h às 16h59; às 18h entram os cortes do Tulio
+
+
+def _pick_youtube(queue: list[dict], today=None) -> dict | None:
+    """A próxima cena do calendário que já tem Cartão e ainda não foi ao YouTube."""
+    return _pick_next([q for q in queue if q.get("posted") or (
+        q.get("kind") == "cena" and q.get("asset_url_cartao") and not q.get("youtube_id"))], today)
+
+
+def youtube_due(now=None) -> tuple[bool, str]:
+    """Uma cena por dia útil no YouTube. Uma tentativa por dia: erro não vira Short repetido."""
+    from slot_gate import em_teste_volume
+    now = now or datetime.now(BRT)
+    hoje, tag = now.date().isoformat(), "[youtube]"
+    if not YT_CENA or hoje < YT_CENA_DESDE:
+        return False, f"{tag} cena só no YouTube desligada ou antes de {YT_CENA_DESDE}"
+    if REEL_WEEKDAYS_ONLY and now.weekday() >= 5:
+        return False, f"{tag} fim de semana, sem cena"
+    if not YT_CENA_HORAS[0] <= now.hour < YT_CENA_HORAS[1]:
+        return False, f"{tag} {now:%H:%M} BRT, fora das {YT_CENA_HORAS[0]}h às {YT_CENA_HORAS[1]}h"
+    queue = load_queue()
+
+    def saiu_hoje(q):
+        return q.get("posted_at", "")[:10] == hoje
+    if any(q.get("youtube_so_em") == hoje or (saiu_hoje(q) and q.get("youtube_id") and not q.get("youtube_so_em"))
+           for q in queue):
+        return False, f"{tag} já foi hoje"
+    adiantada = any(q.get("youtube_so_em") and q.get("youtube_id") and (not q.get("posted") or saiu_hoje(q))
+                    for q in queue)
+    if not em_teste_volume(now) and not adiantada:
+        return False, f"{tag} fora do teste de volume: o Short sai junto com o reel"
+    if _pick_youtube(queue, now.date()) is None:
+        return False, f"{tag} nenhuma cena com Cartão pronta"
+    return True, f"{tag} cena devida, só no YouTube"
+
+
+def publish_youtube() -> bool:
+    """Publica a cena do dia só no YouTube. Nunca levanta erro: o reel do Instagram não depende disto."""
+    due, reason = youtube_due()
+    logger.info(reason)
+    if not due:
+        return False
+    from publishers import youtube
+    if not youtube.enabled():
+        logger.warning("[youtube] canal não conectado na Zernio, nada a publicar")
+        return False
+    queue = load_queue()
+    item = _pick_youtube(queue)
+    now = datetime.now(BRT)
+    try:
+        caption = item.get("caption") or _caption(item)
+        problems = lint_caption(item, caption)
+        if any(p.startswith(("contém o molde", "sem crédito", "tamanho")) for p in problems):
+            logger.error(f"[youtube] legenda reprovada, o próximo gatilho tenta outra: {problems}")
+            item.pop("caption", None)
+            item.pop("caption_check", None)
+            save_queue(queue)
+            return False
+        # Dois gatilhos próximos leem a mesma fila antiga: quem decide é o que já está na Zernio.
+        from ccxp_live import _ja_saiu, _na_zernio
+        ja = _ja_saiu(caption, _na_zernio(now - timedelta(days=7))).get("youtube")
+    except Exception as e:
+        logger.error(f"[youtube] não deu para preparar a cena, o próximo gatilho tenta de novo: {e}")
+        return False
+    item.update(youtube_so_em=now.date().isoformat(), caption=caption)
+    if ja:
+        item.update(youtube_id=ja["id"], youtube_status="published", youtube_short_url=ja["url"])
+        save_queue(queue)
+        logger.info(f"[youtube] esta cena já estava lá, não repete: {ja['url'] or ja['id']}")
+        return False
+    try:
+        yt = youtube.post_short(item["asset_url_cartao"], caption, item.get("cartao_text") or caption.split("\n")[0])
+        item.update(youtube_id=yt["id"], youtube_status=yt["status"], youtube_short_url=yt["url"])
+        logger.info(f"[youtube] {yt['status']} {yt['url'] or ''} | {item['title'][:60]}")
+    except Exception as e:
+        item["youtube_status"] = f"erro: {str(e)[:200]}"
+        logger.error(f"[youtube] falhou, a cena fica para o próximo dia útil: {e}")
+    save_queue(queue)
+    return bool(item.get("youtube_id"))
 
 
 # ── TikTok: fila própria, agendada por horário exato ────────────────────────
@@ -1674,7 +1772,7 @@ def cartao(days: int = 8, limit: int = 5) -> int:
         return 0
     queue = load_queue()
     done = 0
-    for item in _upcoming(queue, days):
+    for item in _a_preparar(queue, days):
         if item.get("asset_url_cartao") or item.get("kind") == "proprio" or done >= limit:
             continue
         text = item.get("cartao_text") or _cartao_text(item)
@@ -1778,6 +1876,9 @@ def main():
         for name in streams:
             use_stream(name)
             publish()
+        if "cenas" in streams:
+            use_stream("cenas")
+            publish_youtube()
     elif cmd == "audit":
         problems = []
         for name in streams:
@@ -1792,6 +1893,11 @@ def main():
         for name in streams:
             use_stream(name)
             due, reason = is_due()
+            any_due = any_due or due
+            print(reason)
+        if "cenas" in streams:
+            use_stream("cenas")
+            due, reason = youtube_due()
             any_due = any_due or due
             print(reason)
         if os.environ.get("GITHUB_OUTPUT"):
