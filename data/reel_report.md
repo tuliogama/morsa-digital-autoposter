@@ -1,19 +1,19 @@
-# Fila de reels @morsadigital — 02/01/2027 03:32 BRT
+# Fila de reels @morsadigital — 02/01/2027 05:32 BRT
 
 ## cenas — a partir das 11h
 
 66 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: entraram no clima e viraram especialistas em terapia animal; detalhe sem base: É impossível não rir com a química deles em Zootopia 2)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi como o Nick; detalhe sem base: Ver o elenco de dublagem do Zootopia 2 se envolvendo tanto na preparação é de dar orgulho; detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala saíram como especialistas em terapia animal)
 
 ```
-Quem mais vibrou com essa dublagem?
+Rodrigo Lombardi como o Nick é insubstituível pra você?
 
-Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala entraram no clima e viraram especialistas em terapia animal.
-É impossível não rir com a química deles em Zootopia 2.
+Ver o elenco de dublagem do Zootopia 2 se envolvendo tanto na preparação é de dar orgulho.
+Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala saíram como especialistas em terapia animal.
 
-Comenta aí qual foi a sua reação ao ver esse elenco:
+Qual foi a reação de vocês quando souberam desses nomes?
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
