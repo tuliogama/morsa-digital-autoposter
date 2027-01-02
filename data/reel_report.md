@@ -1,23 +1,24 @@
-# Fila de reels @morsadigital — 01/01/2027 23:32 BRT
+# Fila de reels @morsadigital — 02/01/2027 01:32 BRT
 
 ## cenas — a partir das 11h
 
 66 na fila | legendas ok: 8 | a revisar: 2 | dias sem reel no calendário: 0
 
 ### 02/01 — Zootopia 2 | Elenco de Dublagem
-Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Rodrigo Lombardi 🦊, Monica Iozzi 🐰, Danton Mello 🐍 e Thaila Ayala 🐨 emprestaram suas vozes em Zootopia 2; detalhe sem base: Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens)
+Walt Disney Studios BR · vertical · pt · legenda: revisar (detalhe sem base: Quem mais não esperava ver Rodrigo Lombardi como o Nick Wilde?; detalhe sem base: Ver o quarteto de dubladores virando especialistas em terapia animal é demais.)
 
 ```
-Qual desses atores você mais esperava ver em Zootopia 2?
+Quem mais não esperava ver Rodrigo Lombardi como o Nick Wilde?
 
-Rodrigo Lombardi, Monica Iozzi, Danton Mello e Thaila Ayala emprestaram suas vozes para os personagens.
-Aqui na Morsa a gente adora ver esse encontro do cinema com a animação.
+Ver o quarteto de dubladores virando especialistas em terapia animal é demais.
+A mistura de nomes tão conhecidos com esses bichinhos cria uma conexão especial.
+A gente só lembra do quão engraçado é ouvir essas vozes nos personagens.
 
-Comenta aí quem foi o seu favorito nessa dublagem.
+Comenta aí qual desses atores você mais curtiu na pele do personagem.
 
 Vídeo: Walt Disney Studios BR (canal oficial no YouTube)
 
-#Zootopia2 #RodrigoLombardi #MonicaIozzi #DantonMello #MorsaDigital
+#Zootopia2 #NickWilde #JudyHopps #RodrigoLombardi #MorsaDigital
 ```
 
 ### 03/01 — HAL JORDAN INDO RESOLVER PROBLEMAS
@@ -561,7 +562,7 @@ HBO Max Brasil · horizontal · pt · legenda: ainda não gerada
 
 136 na fila | legendas ok: 22 | a revisar: 2 | dias sem reel no calendário: 0
 
-### 01/01 — Homem-Aranha: Um Novo Dia - Trailer Final (A Jornada de Peter) - Dublado
+### 02/01 — Homem-Aranha: Um Novo Dia - Trailer Final (A Jornada de Peter) - Dublado
 Sony Pictures Brasil · horizontal · pt · legenda: ok
 
 ```
@@ -574,21 +575,6 @@ Qual momento desse filme ficou marcado na sua memória durante o ano?
 Vídeo: Sony Pictures Brasil (canal oficial no YouTube)
 
 #HomemAranha #TomHolland #Zendaya #Marvel #MorsaDigital
-```
-
-### 02/01 — Superman l Trailer Oficial Dublado
-Warner Bros. Pictures Brasil · horizontal · pt · legenda: ok
-
-```
-Superman, aquele herói que a gente ama, voltou e esse trailer dublado ainda bate diferente no coração, né?
-
-É o primeiro longa da DC Studios sob a batuta de James Gunn, trazendo um Homem de Aço movido pela compaixão e pela crença na bondade da humanidade. A combinação de ação épica com humor e coração promete redefinir o super-herói original no novo imaginário da franquia.
-
-Relembre essa vibe e me diz: qual cena ou momento desse trailer te deixou mais empolgado pra rever nos cinemas?
-
-Vídeo: Warner Bros. Pictures Brasil (canal oficial no YouTube)
-
-#Superman #DCStudios #JamesGunn #WarnerBros #DCComics
 ```
 
 ### 03/01 — Seu Amigão da Vizinhança Homem-Aranha | Trailer Oficial Dublado | Disney+
@@ -1522,6 +1508,13 @@ Sony Pictures Brasil · horizontal · pt · legenda: ainda não gerada
 
 ### 30/04 — Hazbin Hotel - Temporada 2 Trailer Oficial | Prime Video
 Prime Video Brasil · horizontal · pt · legenda: ainda não gerada
+
+```
+(gerada na hora da publicação)
+```
+
+### 01/05 — Teaser Trailer - Doutor Estranho - 2 de Novembro Nos Cinemas
+Marvel Brasil · horizontal · pt · legenda: ainda não gerada
 
 ```
 (gerada na hora da publicação)

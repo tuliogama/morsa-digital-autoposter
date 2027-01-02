@@ -5637,7 +5637,15 @@
     "plan_order": 252,
     "hook_text": "Rochelle fez a patrulha do bairro?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Todo mundo odeia a Rochelle de Todo Mundo Odeia O Chris por ser tão intensa na vizinhança",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/tSeurS9H35Q_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Rochelle é a vizinha que mais te irrita ou a que te representa?",
+      "detalhe sem base: Quem nunca sentiu a necessidade de dar um \"olá\" bem intencional e sair monitorando a rotina alheia?",
+      "detalhe sem base: Essa energia de vigilância barrial é tão real que parece que a gente já conhece ela no prédio."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "01LNtdusTtg",
@@ -5674,7 +5682,14 @@
     "plan_order": 254,
     "hook_text": "Stranger Things: o que mudou?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Se você ainda não viu, os primeiros 30 segundos de Stranger Things 5 já mudaram tudo pra mim.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/U60jYhDSpLs_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Essa revelação do Vecna te pegou de surpresa ou já esperava?",
+      "detalhe sem base: Ver o motivo por trás das escolhas dele muda completamente a forma como a gente enxerga a temporada."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "TL--GxGiBRU",
@@ -5711,7 +5726,15 @@
     "plan_order": 256,
     "hook_text": "Niffty vai ganhar a guerra?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "A Niffty com uma faca quer guerra com geral. Marca quem acha essa cena hilária.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/imNLv9nUcRg_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Niffty com faca na mão: você concorda ou acha que ela tá exagerando?",
+      "detalhe sem base: Essa energia de \"vou resolver tudo com uma navalha\" é o que faz a Niffty ser tão caótica e divertida.",
+      "detalhe sem base: Ver ela pronta pra guerra contra o general é o tipo de cena que fica na cabeça do fã."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "vnTfMk9V1ws",
@@ -5729,7 +5752,14 @@
     "plan_order": 257,
     "hook_text": null,
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Esse bolo de pote de One Piece Film: Red está mais lindo que qualquer sobremesa do anime",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/vnTfMk9V1ws_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: Esse bolo de pote de One Piece Film: Red te deu vontade de chamar o Luffy pra dividir?",
+      "detalhe sem base: Aquele visual colorido é puro hype da obra."
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "ZsXOK2MCo3I",
@@ -5784,7 +5814,8 @@
     "plan_order": 260,
     "hook_text": "Qual o item favorito da Sophie Turner?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_erro": "sem frase que passe na checagem"
   },
   {
     "video_id": "yv7-li2vClE",
@@ -5821,7 +5852,13 @@
     "plan_order": 263,
     "hook_text": "Abel merece esse corte?",
     "layout": "vertical",
-    "lang": "pt"
+    "lang": "pt",
+    "cartao_text": "Abel cortou o cabelo e eu já tô apaixonada. Marca aquele fã de Hazbin Hotel que vai surtar com essa mudança.",
+    "asset_url_cartao": "https://github.com/tuliogama/morsa-digital-autoposter/releases/download/reel-queue/8sBdLZoGSFE_cartao.mp4",
+    "caption_problems": [
+      "detalhe sem base: corte do Abel em Hazbin Hotel"
+    ],
+    "caption_check": "revisar"
   },
   {
     "video_id": "6nxRhnPEGQ4",
