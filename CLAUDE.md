@@ -683,3 +683,9 @@ Então o download é local e a publicação é do CI. Tudo em `src/reel_queue.py
   Trailers (fluxo main) parados. Vídeo próprio, item com data do dia, releases e post manual seguem
   normais. Motivo: em dezembro foram ~5 posts por dia, saíam ~283 seguidores em 28 dias e entravam
   ~193. Regra em `slot_gate.em_teste_volume`; termina sozinho. Comparar saídas em 14/01/2027.
+- **Cena das 11h só no YouTube (01/01/2027, ok do Tulio: "Sim, mantém a cena"):** o teste de volume
+  segurava também o Short, que só saía junto com o reel. De 04/01 em diante, em dia útil,
+  `reel_queue.publish_youtube` manda às 11h a próxima cena com Cartão só para o YouTube. Não publica no
+  Instagram nem no TikTok e não marca `posted`: o item segue na fila, e o `youtube_id` evita o Short
+  repetido quando o reel sair. Depois de 13/01 continua enquanto houver cena adiantada. Uma tentativa
+  por dia; antes de mandar, confere na Zernio se a cena já está lá. Desligar: `YT_CENA=off`.
