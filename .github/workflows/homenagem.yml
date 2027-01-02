@@ -1,0 +1,40 @@
+name: Homenagem — carrossel avulso
+
+# Publica data/homenagem/pedido.json (ver src/homenagem.py) e grava o registro na mesma branch.
+on:
+  push:
+    branches: ["claude/project-thread-1dfxsx"]
+    paths: ["data/homenagem/pedido.json"]
+
+concurrency:
+  group: morsa-homenagem
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+      - run: python src/homenagem.py
+        env:
+          FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: Gravar registro
+        if: always()
+        run: |
+          git config user.name "morsa-bot"
+          git config user.email "bot@morsadigital.com"
+          git add data/homenagem
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: homenagem publicada [skip ci]"
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
